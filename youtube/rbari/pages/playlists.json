@@ -1,7 +1,7 @@
 [
   {
     "kind": "youtube#playlistListResponse",
-    "etag": "tZQDoSd8nHmUEp0PJQ4eA5vhFiQ",
+    "etag": "6E5Cec-3pifCyv3ZTuPK1ZohmjQ",
     "nextPageToken": "CDIQAA",
     "pageInfo": {
       "totalResults": 117,
@@ -114,10 +114,10 @@
       },
       {
         "kind": "youtube#playlist",
-        "etag": "3yt00VUwpwN2G-ohniuLQy9Wc48",
+        "etag": "bdV9WcxyvLAHyw6WUeiWAwcvbS8",
         "id": "PLQzIANYbzEIY",
         "snippet": {
-          "publishedAt": "2026-11-26T01:32:27.658971731Z",
+          "publishedAt": "2026-11-26T01:32:27.658971Z",
           "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
           "title": "[EN] Vayetze",
           "description": "Rav Eliyahu Bari explores Vayetze and the theme of thanksgiving in the Zohar.\n\nIn this playlist: The Throne Stands on Thanksgiving.",
