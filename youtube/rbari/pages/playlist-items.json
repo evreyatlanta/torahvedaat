@@ -9660,7 +9660,7 @@
     "pages": [
       {
         "kind": "youtube#playlistItemListResponse",
-        "etag": "GEEKBx0huAr8pdwJfy6B-dLhNqI",
+        "etag": "hgyrxvnDA9UVUscuVFZOg3WA9O0",
         "items": [
           {
             "kind": "youtube#playlistItem",
@@ -10042,7 +10042,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "heBFFszR5pGIFxc-V7ydm6yIWsg",
+            "etag": "16WlZ0dx-_pEbvbUzT9JjAOv-2s",
             "id": "UExkNzg4V2tDSi1JNC5DQUNERDQ2NkIzRUQxNTY1",
             "snippet": {
               "publishedAt": "2026-07-24T20:45:25Z",
@@ -10096,7 +10096,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "YoWD7MQN0zFaVSviJca5AwbWtto",
+            "etag": "9n_Tfcq-xDtVDLmCSVsMBMAO1JA",
             "id": "UExkNzg4V2tDSi1JNC45NDk1REZENzhEMzU5MDQz",
             "snippet": {
               "publishedAt": "2026-07-24T20:46:43Z",
@@ -12648,7 +12648,7 @@
     "pages": [
       {
         "kind": "youtube#playlistItemListResponse",
-        "etag": "Q49mL3N4h8qPNRASN1RD6_2kdSA",
+        "etag": "_qa9YrCV-1Mmk6BBBGrh8aw81ck",
         "nextPageToken": "EAAaHlBUOkNESWlFRFUyUWpRMFJqWkVNVEExTlRkRFF6WQ",
         "items": [
           {
@@ -15299,7 +15299,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "n0u50HYkjpckyiDpZ6Jl7JdBHpI",
+            "etag": "vdbqYCdzdYJz2zE9f0Y-jo-sVdk",
             "id": "UExVSVhRWXgwcGNwTS4yODlGNEE0NkRGMEEzMEQy",
             "snippet": {
               "publishedAt": "2026-06-15T23:08:07Z",
@@ -15359,7 +15359,7 @@
       },
       {
         "kind": "youtube#playlistItemListResponse",
-        "etag": "FSQs-IdMKWrGh-L9GynaklKqfkA",
+        "etag": "Q-iuZleXKOsDuv4x-VWW0rRnSMM",
         "prevPageToken": "EAEaHlBUOkNESWlFRFUyUWpRMFJqWkVNVEExTlRkRFF6WQ",
         "items": [
           {
@@ -16228,7 +16228,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "xAubzmMd2HuwJWJKe3OfwVxuwPM",
+            "etag": "FsHb4eITn1Mceqpisr4_OzqXzCg",
             "id": "UExVSVhRWXgwcGNwTS45NDlDQUFFOThDMTAxQjUw",
             "snippet": {
               "publishedAt": "2026-07-24T20:46:43Z",
