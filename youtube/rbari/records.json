@@ -1,6 +1,60 @@
 [
   {
     "kind": "youtube#playlistItem",
+    "etag": "Ls8Y8IwO_B4jkGuuF1VIyPBjS5A",
+    "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLjl3M1NubjlqTVVV",
+    "snippet": {
+      "publishedAt": "2026-12-02T01:25:38Z",
+      "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+      "title": "Врата Реинкарнации 27.3–4 |  Первое воплощение души и царь Давид | Рав Элиягу Бари",
+      "description": "Как душа готовится к первому воплощению и почему её духовная борьба может быть особенно трудной? В уроке по «Шаар аГилгулим» 27.3–4 Рав Элиягу Бари разбирает объяснение Аризаля о выходе души из клипот и о царе Давиде.\n\nВ разделе 27.3 описаны три последовательных включения души в окружающий свет людей из общего корня до её первого воплощения как внутреннего света. Также рассматривается, как предыдущие души могут присоединиться к этому воплощению для завершения своего исправления.\n\nРаздел 27.4 посвящён трудностям нового воплощения, борьбе с дурным началом и тому, как Аризаль объясняет испытания царя Давида. Урок призывает к осторожности в суждениях: внешние обстоятельства не раскрывают всей глубины духовного пути человека.\n\nВ уроке:\n• Смешение добра и зла и очищение души от клипот.\n• Три стадии окружающего света перед первым воплощением.\n• Души-гости и общий корень.\n• Первое воплощение, внутреннее испытание и царь Давид.\n\nИсточник: «Шаар аГилгулим», Начало 27, разделы 3–4. Урок на русском языке по учению Аризаля.\n\n#ШаарГилгулим #Аризаль #Каббала #ЦарьДавид #РавЭлиягуБари",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/9w3Snn9jMUU/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/9w3Snn9jMUU/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/9w3Snn9jMUU/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/9w3Snn9jMUU/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/9w3Snn9jMUU/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Rabbi Eliyahu Bari",
+      "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
+      "position": 0,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "9w3Snn9jMUU"
+      },
+      "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+      "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
+    },
+    "contentDetails": {
+      "videoId": "9w3Snn9jMUU",
+      "videoPublishedAt": "2026-12-02T01:25:38Z"
+    },
+    "status": {
+      "privacyStatus": "public"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
     "etag": "6kjhv0vpdXCl2DBijbWSr3IYQKk",
     "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLkJFdjdHR01pd3FN",
     "snippet": {

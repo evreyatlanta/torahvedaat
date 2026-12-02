@@ -132,7 +132,7 @@
     "pages": [
       {
         "kind": "youtube#playlistItemListResponse",
-        "etag": "4fxIOaCzMosbPZf6KtWJg2yqRP8",
+        "etag": "uh8Yzypzt7xnlGuX2cRUUFqklt8",
         "items": [
           {
             "kind": "youtube#playlistItem",
@@ -195,7 +195,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "p6-_6lij8p4sbN0v_Z_QyzCSrnw",
+            "etag": "zZQlqAali6dlVpV64rYtiaxTRNc",
             "id": "UExkVGtfakVISFVNSS4yODlGNEE0NkRGMEEzMEQy",
             "snippet": {
               "publishedAt": "2026-11-27T02:11:24Z",
@@ -5405,7 +5405,7 @@
     "pages": [
       {
         "kind": "youtube#playlistItemListResponse",
-        "etag": "0o7vfm6hYSFiGuoKN-acoiIy8H4",
+        "etag": "QD-2YKl5yzafAWYyLue8PvhclVU",
         "items": [
           {
             "kind": "youtube#playlistItem",
@@ -5517,7 +5517,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "exwuPP_3PRd5H50zblIzzdbk69s",
+            "etag": "lWj4U11iVBsT6tFEPqYfSkImrXs",
             "id": "UExYSTFnSGdPekJvcy4yODlGNEE0NkRGMEEzMEQy",
             "snippet": {
               "publishedAt": "2026-10-18T23:54:03Z",
@@ -6672,7 +6672,7 @@
     "pages": [
       {
         "kind": "youtube#playlistItemListResponse",
-        "etag": "-uuXzTaKWageUUqTKk1BT5PF0Hw",
+        "etag": "cNKDgnTjK7d-sQumHLJGr6WV73o",
         "items": [
           {
             "kind": "youtube#playlistItem",
@@ -6784,7 +6784,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "Vx85Y8Rk8ShibfWiqO3fGr3iSkE",
+            "etag": "avN72XqtBuOotqp6sBZyS8Y-3mE",
             "id": "UExMQmIxdWlVTVdzVS4wMTcyMDhGQUE4NTIzM0Y5",
             "snippet": {
               "publishedAt": "2026-10-18T19:25:11Z",
@@ -9660,7 +9660,7 @@
     "pages": [
       {
         "kind": "youtube#playlistItemListResponse",
-        "etag": "CsdrIjZR1244VLuYFKambHBUiwI",
+        "etag": "37w4SCmZzd2ReXjyPhnNmtbGTYY",
         "items": [
           {
             "kind": "youtube#playlistItem",
@@ -9826,7 +9826,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "zlLW4CuZqZhgs1nOrUn0QucGvcI",
+            "etag": "R1IY8tgaWACmyF4W4CRQ6je-jrc",
             "id": "UExkNzg4V2tDSi1JNC41MjE1MkI0OTQ2QzJGNzNG",
             "snippet": {
               "publishedAt": "2026-07-24T20:36:17Z",
@@ -9880,7 +9880,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "IElCdbiKwfBQsuSBaxT1tZgz8Po",
+            "etag": "zcf_R0gHH3wvnI5wV72zBM-dY34",
             "id": "UExkNzg4V2tDSi1JNC4wOTA3OTZBNzVEMTUzOTMy",
             "snippet": {
               "publishedAt": "2026-07-24T20:39:27Z",
@@ -10150,7 +10150,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "oIH1EJBYytxwDJqEL5z6cC9q1tk",
+            "etag": "H05a1gaF_69rP3tpREj51xosmR0",
             "id": "UExkNzg4V2tDSi1JNC5GNjNDRDREMDQxOThCMDQ2",
             "snippet": {
               "publishedAt": "2026-07-24T20:48:06Z",
@@ -15359,7 +15359,7 @@
       },
       {
         "kind": "youtube#playlistItemListResponse",
-        "etag": "oOsyXmaG-_eiDeLzqHEyawffoCo",
+        "etag": "v5CLKOxcGORs1ZFAS3Dn42j1xEs",
         "prevPageToken": "EAEaHlBUOkNESWlFRFUyUWpRMFJqWkVNVEExTlRkRFF6WQ",
         "items": [
           {
@@ -15904,7 +15904,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "9UFWeI4gLqte90wh6m6pHBzh-ik",
+            "etag": "nWtpmBxwU02-LRik2QrNkgNvZyY",
             "id": "UExVSVhRWXgwcGNwTS40MDNEMzA0QTBFRThFMzBE",
             "snippet": {
               "publishedAt": "2026-07-24T20:36:17Z",
@@ -16066,7 +16066,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "D8Zh2f6OkSK8ylZ34RFMYFsBO0U",
+            "etag": "ZkoXVCnHpEbAPrSKT4iJMiyOD-w",
             "id": "UExVSVhRWXgwcGNwTS42RTNCOEMxREI3Q0VDMjU2",
             "snippet": {
               "publishedAt": "2026-07-24T20:39:27Z",
@@ -16174,7 +16174,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "KC7g595CjCA7Z4gXZO0-moXFoQA",
+            "etag": "VxgsTFTG89_beH9nv30aCvdhojQ",
             "id": "UExVSVhRWXgwcGNwTS4xN0Y2QjVBOEI2MzQ5OUM5",
             "snippet": {
               "publishedAt": "2026-07-24T20:48:06Z",
@@ -17549,7 +17549,7 @@
     "pages": [
       {
         "kind": "youtube#playlistItemListResponse",
-        "etag": "zNhh-xsPt9Yc1KXQnAPM-wXR1vM",
+        "etag": "FaFk8MREzymVhlLWuqeRF6bCn10",
         "nextPageToken": "EAAaHlBUOkNESWlFREpDTmtWR1FURkNNVVk0T1RkRlFVTQ",
         "items": [
           {
@@ -20284,13 +20284,13 @@
           }
         ],
         "pageInfo": {
-          "totalResults": 115,
+          "totalResults": 116,
           "resultsPerPage": 50
         }
       },
       {
         "kind": "youtube#playlistItemListResponse",
-        "etag": "m_vwQ5_wv9ucYhPrtI6etfnFL6M",
+        "etag": "8-kVUg1LqXaywhpfqaqgH51IK-4",
         "nextPageToken": "EAAaHlBUOkNHUWlFRGM0TURZd05VSkROamxETmtNeU5UQQ",
         "prevPageToken": "EAEaHlBUOkNESWlFREpDTmtWR1FURkNNVVk0T1RkRlFVTQ",
         "items": [
@@ -22864,7 +22864,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "yzjIQxGMoZ0_14X8NYa839awh6k",
+            "etag": "paQ06UIYliCnaj74_6SFXyuSc2g",
             "id": "UExFcFhSVGNrdzZndy44QjNCNkRENjNFQTBEMUND",
             "snippet": {
               "publishedAt": "2026-10-18T19:05:08Z",
@@ -22972,13 +22972,13 @@
           }
         ],
         "pageInfo": {
-          "totalResults": 115,
+          "totalResults": 116,
           "resultsPerPage": 50
         }
       },
       {
         "kind": "youtube#playlistItemListResponse",
-        "etag": "FCdU-bYO_Uus-RrgGn1OTczS350",
+        "etag": "o-m1FBHHnLJ-bO1lp0gEDiXsRUI",
         "prevPageToken": "EAEaHlBUOkNHUWlFRGM0TURZd05VSkROamxETmtNeU5UQQ",
         "items": [
           {
@@ -23744,7 +23744,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "qWf7lwqLo2ba4hCqfBJbl5Q36WM",
+            "etag": "SThZMjtIzjguyX-9kiJXwYxMs94",
             "id": "UExFcFhSVGNrdzZndy5BRDg1NUY1OTY2QzgzOEM0",
             "snippet": {
               "publishedAt": "2026-11-27T02:11:31Z",
@@ -23795,10 +23795,64 @@
             "status": {
               "privacyStatus": "public"
             }
+          },
+          {
+            "kind": "youtube#playlistItem",
+            "etag": "5OZIY72RA3ZnJgNjskp3rLCAGUU",
+            "id": "UExFcFhSVGNrdzZndy5ERkRDQjY0N0Y0Q0VFOTdC",
+            "snippet": {
+              "publishedAt": "2026-12-02T01:23:52Z",
+              "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+              "title": "Врата Реинкарнации 27.3–4 |  Первое воплощение души и царь Давид | Рав Элиягу Бари",
+              "description": "Как душа готовится к первому воплощению и почему её духовная борьба может быть особенно трудной? В уроке по «Шаар аГилгулим» 27.3–4 Рав Элиягу Бари разбирает объяснение Аризаля о выходе души из клипот и о царе Давиде.\n\nВ разделе 27.3 описаны три последовательных включения души в окружающий свет людей из общего корня до её первого воплощения как внутреннего света. Также рассматривается, как предыдущие души могут присоединиться к этому воплощению для завершения своего исправления.\n\nРаздел 27.4 посвящён трудностям нового воплощения, борьбе с дурным началом и тому, как Аризаль объясняет испытания царя Давида. Урок призывает к осторожности в суждениях: внешние обстоятельства не раскрывают всей глубины духовного пути человека.\n\nВ уроке:\n• Смешение добра и зла и очищение души от клипот.\n• Три стадии окружающего света перед первым воплощением.\n• Души-гости и общий корень.\n• Первое воплощение, внутреннее испытание и царь Давид.\n\nИсточник: «Шаар аГилгулим», Начало 27, разделы 3–4. Урок на русском языке по учению Аризаля.\n\n#ШаарГилгулим #Аризаль #Каббала #ЦарьДавид #РавЭлиягуБари",
+              "thumbnails": {
+                "default": {
+                  "url": "https://i.ytimg.com/vi/9w3Snn9jMUU/default.jpg",
+                  "width": 120,
+                  "height": 90
+                },
+                "medium": {
+                  "url": "https://i.ytimg.com/vi/9w3Snn9jMUU/mqdefault.jpg",
+                  "width": 320,
+                  "height": 180
+                },
+                "high": {
+                  "url": "https://i.ytimg.com/vi/9w3Snn9jMUU/hqdefault.jpg",
+                  "width": 480,
+                  "height": 360
+                },
+                "standard": {
+                  "url": "https://i.ytimg.com/vi/9w3Snn9jMUU/sddefault.jpg",
+                  "width": 640,
+                  "height": 480
+                },
+                "maxres": {
+                  "url": "https://i.ytimg.com/vi/9w3Snn9jMUU/maxresdefault.jpg",
+                  "width": 1280,
+                  "height": 720
+                }
+              },
+              "channelTitle": "Rabbi Eliyahu Bari",
+              "playlistId": "PLEpXRTckw6gw",
+              "position": 115,
+              "resourceId": {
+                "kind": "youtube#video",
+                "videoId": "9w3Snn9jMUU"
+              },
+              "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+              "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
+            },
+            "contentDetails": {
+              "videoId": "9w3Snn9jMUU",
+              "videoPublishedAt": "2026-12-02T01:25:38Z"
+            },
+            "status": {
+              "privacyStatus": "public"
+            }
           }
         ],
         "pageInfo": {
-          "totalResults": 115,
+          "totalResults": 116,
           "resultsPerPage": 50
         }
       }
@@ -24310,7 +24364,7 @@
     "pages": [
       {
         "kind": "youtube#playlistItemListResponse",
-        "etag": "Tb60GfG-aMWCWCxt8Q6k0ndQ39I",
+        "etag": "4jeHuN_kqEMiSNXvxHL6gi9o5RU",
         "nextPageToken": "EAAaHlBUOkNESWlFRGhETlVaQlJUWkNNVFkwT0RFelF6Zw",
         "items": [
           {
@@ -26613,7 +26667,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "gZpa-WAWg8nsXfYVuJPIog0Ch1I",
+            "etag": "-fcjwvPOpxQy1Jp1RdKbTS4b5c0",
             "id": "UExES2UzaFRDM0lsdWRpYWZ2emVYNWUzMzJ2YzY5eUcwVC5DNkMwRUI2MkI4QkI4NDFG",
             "snippet": {
               "publishedAt": "2026-10-18T19:05:08Z",
@@ -27051,7 +27105,7 @@
       },
       {
         "kind": "youtube#playlistItemListResponse",
-        "etag": "nMY03hW5qyISl7kIcwilZqBVjT8",
+        "etag": "2wPcSdxWCnnoGy3iGX2V4z2Trmo",
         "prevPageToken": "EAEaHlBUOkNESWlFRGhETlVaQlJUWkNNVFkwT0RFelF6Zw",
         "items": [
           {
@@ -27709,7 +27763,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "nhuGeC3mneHz_vdIB1cIBwRe0Os",
+            "etag": "RlzRh1KmSTVUcheliv_txzDl_3E",
             "id": "UExES2UzaFRDM0lsdWRpYWZ2emVYNWUzMzJ2YzY5eUcwVC41OURENDc2NEM1MDI5Mjky",
             "snippet": {
               "publishedAt": "2026-11-27T02:11:31Z",
@@ -43682,7 +43736,7 @@
     "pages": [
       {
         "kind": "youtube#playlistItemListResponse",
-        "etag": "aI0E1OKgruuC3JdgVc7w9pCRpU4",
+        "etag": "aueGHzCH8Ol404OnXUi4aSt9txU",
         "nextPageToken": "EAAaHlBUOkNESWlFRE13UkRVd1FqSkZNVVkzT0VORE1VRQ",
         "items": [
           {
@@ -46044,13 +46098,13 @@
           }
         ],
         "pageInfo": {
-          "totalResults": 52,
+          "totalResults": 53,
           "resultsPerPage": 50
         }
       },
       {
         "kind": "youtube#playlistItemListResponse",
-        "etag": "GFfkGKnaduvKIssLvianywlznS0",
+        "etag": "WZmwK_CmWchsZQNirwe38S42_rs",
         "prevPageToken": "EAEaHlBUOkNESWlFRE13UkRVd1FqSkZNVVkzT0VORE1VRQ",
         "items": [
           {
@@ -46160,10 +46214,64 @@
             "status": {
               "privacyStatus": "public"
             }
+          },
+          {
+            "kind": "youtube#playlistItem",
+            "etag": "cg-rCsO2b3sekcHf6EVRO08u_pc",
+            "id": "UExES2UzaFRDM0lsdFl1LXpLSy1aZVVrejZhRU5HWTZ3SC41NTZEOThBNThFOUVGQkVB",
+            "snippet": {
+              "publishedAt": "2026-12-02T01:24:04Z",
+              "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+              "title": "Врата Реинкарнации 27.3–4 |  Первое воплощение души и царь Давид | Рав Элиягу Бари",
+              "description": "Как душа готовится к первому воплощению и почему её духовная борьба может быть особенно трудной? В уроке по «Шаар аГилгулим» 27.3–4 Рав Элиягу Бари разбирает объяснение Аризаля о выходе души из клипот и о царе Давиде.\n\nВ разделе 27.3 описаны три последовательных включения души в окружающий свет людей из общего корня до её первого воплощения как внутреннего света. Также рассматривается, как предыдущие души могут присоединиться к этому воплощению для завершения своего исправления.\n\nРаздел 27.4 посвящён трудностям нового воплощения, борьбе с дурным началом и тому, как Аризаль объясняет испытания царя Давида. Урок призывает к осторожности в суждениях: внешние обстоятельства не раскрывают всей глубины духовного пути человека.\n\nВ уроке:\n• Смешение добра и зла и очищение души от клипот.\n• Три стадии окружающего света перед первым воплощением.\n• Души-гости и общий корень.\n• Первое воплощение, внутреннее испытание и царь Давид.\n\nИсточник: «Шаар аГилгулим», Начало 27, разделы 3–4. Урок на русском языке по учению Аризаля.\n\n#ШаарГилгулим #Аризаль #Каббала #ЦарьДавид #РавЭлиягуБари",
+              "thumbnails": {
+                "default": {
+                  "url": "https://i.ytimg.com/vi/9w3Snn9jMUU/default.jpg",
+                  "width": 120,
+                  "height": 90
+                },
+                "medium": {
+                  "url": "https://i.ytimg.com/vi/9w3Snn9jMUU/mqdefault.jpg",
+                  "width": 320,
+                  "height": 180
+                },
+                "high": {
+                  "url": "https://i.ytimg.com/vi/9w3Snn9jMUU/hqdefault.jpg",
+                  "width": 480,
+                  "height": 360
+                },
+                "standard": {
+                  "url": "https://i.ytimg.com/vi/9w3Snn9jMUU/sddefault.jpg",
+                  "width": 640,
+                  "height": 480
+                },
+                "maxres": {
+                  "url": "https://i.ytimg.com/vi/9w3Snn9jMUU/maxresdefault.jpg",
+                  "width": 1280,
+                  "height": 720
+                }
+              },
+              "channelTitle": "Rabbi Eliyahu Bari",
+              "playlistId": "PLDKe3hTC3IltYu-zKK-ZeUkz6aENGY6wH",
+              "position": 52,
+              "resourceId": {
+                "kind": "youtube#video",
+                "videoId": "9w3Snn9jMUU"
+              },
+              "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+              "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
+            },
+            "contentDetails": {
+              "videoId": "9w3Snn9jMUU",
+              "videoPublishedAt": "2026-12-02T01:25:38Z"
+            },
+            "status": {
+              "privacyStatus": "public"
+            }
           }
         ],
         "pageInfo": {
-          "totalResults": 52,
+          "totalResults": 53,
           "resultsPerPage": 50
         }
       }
