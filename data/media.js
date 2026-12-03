@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "2D1z-oMLETw",
+      "type": "video",
+      "source": "youtube",
+      "title": "Книга Двенадцати. Урок 96. Книга Пророка Зехарии: \"Свисну Я им и соберу их\"",
+      "url": "https://www.youtube.com/watch?v=2D1z-oMLETw",
+      "description": [],
+      "tags": [
+        "torah",
+        "rzelman",
+        "toravedaat"
+      ],
+      "thumbnailUrl": "https://i.ytimg.com/vi/2D1z-oMLETw/hqdefault.jpg",
+      "date": "2026-12-03T01:57:11Z",
+      "sort": 1000000
+    },
+    {
+      "id": "6nCbMiEDpnQ",
+      "type": "video",
+      "source": "youtube",
+      "title": "Комментарии для Субботнего Стола - глава \"ВАЙЕШЕВ\"",
+      "url": "https://www.youtube.com/watch?v=6nCbMiEDpnQ",
+      "description": [],
+      "tags": [
+        "torah",
+        "rzelman",
+        "toravedaat"
+      ],
+      "thumbnailUrl": "https://i.ytimg.com/vi/6nCbMiEDpnQ/hqdefault.jpg",
+      "date": "2026-12-03T03:07:29Z",
+      "sort": 1000000
+    },
+    {
       "id": "9w3Snn9jMUU",
       "type": "video",
       "source": "youtube",
@@ -33165,11 +33197,11 @@
     },
     {
       "id": "PLW28qGxPmmbq4BmGgo058rN-vEuRqmYgR",
-      "count": 95
+      "count": 96
     },
     {
       "id": "neviim",
-      "count": 644
+      "count": 645
     },
     {
       "id": "PLW28qGxPmmbrr-UywCdrG_zLCPWnUYk_1",
@@ -33197,7 +33229,7 @@
     },
     {
       "id": "PLW28qGxPmmbrZElca1SzLDg-AwqPCNxVh",
-      "count": 42
+      "count": 43
     },
     {
       "id": "PLW28qGxPmmbrkawdHttZ2Q4lWNRJnY9zZ",
@@ -33209,7 +33241,7 @@
     },
     {
       "id": "parsha",
-      "count": 89
+      "count": 90
     },
     {
       "id": "PLW28qGxPmmbrr8UGiTTllSVvpOjcwZq-3",
@@ -33225,7 +33257,7 @@
     },
     {
       "id": "rzelman",
-      "count": 1167
+      "count": 1169
     },
     {
       "id": "PLW28qGxPmmbqZ-8rbQJ_u4dgaXKe6Se0E",
@@ -33255,7 +33287,7 @@
     },
     {
       "tag": "rzelman",
-      "count": 1167
+      "count": 1169
     },
     {
       "tag": "show",
@@ -33263,11 +33295,11 @@
     },
     {
       "tag": "torah",
-      "count": 1550
+      "count": 1552
     },
     {
       "tag": "toravedaat",
-      "count": 1631
+      "count": 1633
     }
   ]
 }

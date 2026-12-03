@@ -448,10 +448,10 @@
   {
     "playlist": {
       "kind": "youtube#playlist",
-      "etag": "TQ-Bp_kXpdpB5k4UG5wRDMfsOP0",
+      "etag": "3chj1kIp0AK8Mt-pHaBDYklol1Y",
       "id": "PLI7DNuVBErJc",
       "snippet": {
-        "publishedAt": "2026-11-23T01:27:23.884257Z",
+        "publishedAt": "2026-11-23T01:27:23.884257845Z",
         "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
         "title": "[RU] Речи для мероприятий | Рав Элиягу Бари",
         "description": "Выступления по недельным главам Торы о семье, воспитании детей и жизни общины с равом Элиягу Бари.",
@@ -493,7 +493,7 @@
         "privacyStatus": "public"
       },
       "contentDetails": {
-        "itemCount": 2
+        "itemCount": 3
       }
     },
     "items": [
@@ -604,16 +604,41 @@
         "status": {
           "privacyStatus": "public"
         }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "cYEzq0i1RqTv90aOAzfysB4CNzQ",
+        "id": "UExJN0ROdVZCRXJKYy4wMTcyMDhGQUE4NTIzM0Y5",
+        "snippet": {
+          "publishedAt": "2026-12-03T02:37:23Z",
+          "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+          "title": "Private video",
+          "description": "This video is private.",
+          "thumbnails": {},
+          "channelTitle": "Rabbi Eliyahu Bari",
+          "playlistId": "PLI7DNuVBErJc",
+          "position": 2,
+          "resourceId": {
+            "kind": "youtube#video",
+            "videoId": "86YneepvlWQ"
+          }
+        },
+        "contentDetails": {
+          "videoId": "86YneepvlWQ"
+        },
+        "status": {
+          "privacyStatus": "private"
+        }
       }
     ]
   },
   {
     "playlist": {
       "kind": "youtube#playlist",
-      "etag": "nkkD2BKdONJbmHYzpNeX6WG7qFY",
+      "etag": "P7bW1tiFvlQegys3Os27yIeOWeg",
       "id": "PLWxIcIz9Ryis",
       "snippet": {
-        "publishedAt": "2026-11-23T01:10:43.993506Z",
+        "publishedAt": "2026-11-23T01:10:43.993506146Z",
         "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
         "title": "[EN] Event Speeches | Rabbi Eliyahu Bari",
         "description": "Torah talks for community events: parsha teachings on family, parenting and community life with Rabbi Eliyahu Bari.",
@@ -655,7 +680,7 @@
         "privacyStatus": "public"
       },
       "contentDetails": {
-        "itemCount": 2
+        "itemCount": 3
       }
     },
     "items": [
@@ -765,6 +790,31 @@
         },
         "status": {
           "privacyStatus": "public"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "GjTGc1E3LvrG3hRVb77se2WBoH0",
+        "id": "UExXeEljSXo5Unlpcy4wMTcyMDhGQUE4NTIzM0Y5",
+        "snippet": {
+          "publishedAt": "2026-12-03T02:19:32Z",
+          "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+          "title": "Private video",
+          "description": "This video is private.",
+          "thumbnails": {},
+          "channelTitle": "Rabbi Eliyahu Bari",
+          "playlistId": "PLWxIcIz9Ryis",
+          "position": 2,
+          "resourceId": {
+            "kind": "youtube#video",
+            "videoId": "kJmFxV3X4Ho"
+          }
+        },
+        "contentDetails": {
+          "videoId": "kJmFxV3X4Ho"
+        },
+        "status": {
+          "privacyStatus": "private"
         }
       }
     ]
@@ -14400,7 +14450,7 @@
   {
     "playlist": {
       "kind": "youtube#playlist",
-      "etag": "LLjBGo8WmhLLz6nlobdFGz5su3Y",
+      "etag": "Hx3OAzRss8wmu4_ld2U6F00Imjk",
       "id": "PLUIXQYx0pcpM",
       "snippet": {
         "publishedAt": "2026-06-15T23:05:04.377737Z",
@@ -14445,7 +14495,7 @@
         "privacyStatus": "public"
       },
       "contentDetails": {
-        "itemCount": 95
+        "itemCount": 96
       }
     },
     "items": [
@@ -19322,13 +19372,38 @@
         "status": {
           "privacyStatus": "private"
         }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "_0bgJHL4c15fI0zjhqhcbJsKIao",
+        "id": "UExVSVhRWXgwcGNwTS41ODIyMTgwQzA4NjJCQkZC",
+        "snippet": {
+          "publishedAt": "2026-12-03T02:19:32Z",
+          "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+          "title": "Private video",
+          "description": "This video is private.",
+          "thumbnails": {},
+          "channelTitle": "Rabbi Eliyahu Bari",
+          "playlistId": "PLUIXQYx0pcpM",
+          "position": 95,
+          "resourceId": {
+            "kind": "youtube#video",
+            "videoId": "kJmFxV3X4Ho"
+          }
+        },
+        "contentDetails": {
+          "videoId": "kJmFxV3X4Ho"
+        },
+        "status": {
+          "privacyStatus": "private"
+        }
       }
     ]
   },
   {
     "playlist": {
       "kind": "youtube#playlist",
-      "etag": "D5rHFYGzszPBSewfYg7XmV9l1rU",
+      "etag": "3WAsX4KTEpCZHhkoQ_Qn3A4D5eA",
       "id": "PLEpXRTckw6gw",
       "snippet": {
         "publishedAt": "2026-06-15T23:04:55.990129Z",
@@ -19373,7 +19448,7 @@
         "privacyStatus": "public"
       },
       "contentDetails": {
-        "itemCount": 116
+        "itemCount": 117
       }
     },
     "items": [
@@ -25650,6 +25725,31 @@
         },
         "status": {
           "privacyStatus": "public"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "HSJk5sUbtzORXccA1sKNeXiSYwQ",
+        "id": "UExFcFhSVGNrdzZndy4wMDkwRkI3NzExODA2MTFG",
+        "snippet": {
+          "publishedAt": "2026-12-03T02:37:15Z",
+          "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+          "title": "Private video",
+          "description": "This video is private.",
+          "thumbnails": {},
+          "channelTitle": "Rabbi Eliyahu Bari",
+          "playlistId": "PLEpXRTckw6gw",
+          "position": 116,
+          "resourceId": {
+            "kind": "youtube#video",
+            "videoId": "86YneepvlWQ"
+          }
+        },
+        "contentDetails": {
+          "videoId": "86YneepvlWQ"
+        },
+        "status": {
+          "privacyStatus": "private"
         }
       }
     ]
@@ -35476,7 +35576,7 @@
   {
     "playlist": {
       "kind": "youtube#playlist",
-      "etag": "WwtHjn_JF7lcIy7md0g97xViX1I",
+      "etag": "xDtVkdSfufEz267KLnQdez4LvI0",
       "id": "PLDKe3hTC3IlvIsNQzEPL0ZRYMsX0aD6RT",
       "snippet": {
         "publishedAt": "2026-01-30T03:27:35.483698Z",
@@ -35521,7 +35621,7 @@
         "privacyStatus": "public"
       },
       "contentDetails": {
-        "itemCount": 20
+        "itemCount": 21
       }
     },
     "items": [
@@ -36604,13 +36704,38 @@
         "status": {
           "privacyStatus": "public"
         }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "I-yPx_q8rujJGSOy9BxCyN63QRg",
+        "id": "UExES2UzaFRDM0lsdklzTlF6RVBMMFpSWU1zWDBhRDZSVC4yMDhBMkNBNjRDMjQxQTg1",
+        "snippet": {
+          "publishedAt": "2026-12-03T02:20:49Z",
+          "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+          "title": "Private video",
+          "description": "This video is private.",
+          "thumbnails": {},
+          "channelTitle": "Rabbi Eliyahu Bari",
+          "playlistId": "PLDKe3hTC3IlvIsNQzEPL0ZRYMsX0aD6RT",
+          "position": 20,
+          "resourceId": {
+            "kind": "youtube#video",
+            "videoId": "kJmFxV3X4Ho"
+          }
+        },
+        "contentDetails": {
+          "videoId": "kJmFxV3X4Ho"
+        },
+        "status": {
+          "privacyStatus": "private"
+        }
       }
     ]
   },
   {
     "playlist": {
       "kind": "youtube#playlist",
-      "etag": "nqwcwOFjk0pqZaTuJKHqwt0moRw",
+      "etag": "-xBxYkSG9D5Z1hFEiptWFjyops8",
       "id": "PLDKe3hTC3IltWU79-GqGAnZhymbqCEPPH",
       "snippet": {
         "publishedAt": "2026-01-30T03:09:09.895161Z",
@@ -36655,7 +36780,7 @@
         "privacyStatus": "public"
       },
       "contentDetails": {
-        "itemCount": 18
+        "itemCount": 19
       }
     },
     "items": [
@@ -37630,6 +37755,31 @@
         "status": {
           "privacyStatus": "public"
         }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "5ZxApQfPKxDddUtPQqbdm7jr8_k",
+        "id": "UExES2UzaFRDM0lsdFdVNzktR3FHQW5aaHltYnFDRVBQSC45RTgxNDRBMzUwRjQ0MDhC",
+        "snippet": {
+          "publishedAt": "2026-12-03T02:37:47Z",
+          "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+          "title": "Private video",
+          "description": "This video is private.",
+          "thumbnails": {},
+          "channelTitle": "Rabbi Eliyahu Bari",
+          "playlistId": "PLDKe3hTC3IltWU79-GqGAnZhymbqCEPPH",
+          "position": 18,
+          "resourceId": {
+            "kind": "youtube#video",
+            "videoId": "86YneepvlWQ"
+          }
+        },
+        "contentDetails": {
+          "videoId": "86YneepvlWQ"
+        },
+        "status": {
+          "privacyStatus": "private"
+        }
       }
     ]
   },
@@ -38068,7 +38218,7 @@
   {
     "playlist": {
       "kind": "youtube#playlist",
-      "etag": "0DPmCTEYyIQuTcPuw8bjdkkl9aQ",
+      "etag": "l4G8FYqMzNpdjYgANluvbYCn85I",
       "id": "PLDKe3hTC3IluIDwHERupW__z9eOw4jVRJ",
       "snippet": {
         "publishedAt": "2025-12-19T03:00:27.222235Z",
@@ -38113,7 +38263,7 @@
         "privacyStatus": "public"
       },
       "contentDetails": {
-        "itemCount": 1
+        "itemCount": 2
       }
     },
     "items": [
@@ -38169,6 +38319,31 @@
         },
         "status": {
           "privacyStatus": "public"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "spYlgz0tPj--Y0J5B5CdRbzwcrg",
+        "id": "UExES2UzaFRDM0lsdUlEd0hFUnVwV19fejllT3c0alZSSi4yODlGNEE0NkRGMEEzMEQy",
+        "snippet": {
+          "publishedAt": "2026-12-03T02:37:47Z",
+          "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+          "title": "Private video",
+          "description": "This video is private.",
+          "thumbnails": {},
+          "channelTitle": "Rabbi Eliyahu Bari",
+          "playlistId": "PLDKe3hTC3IluIDwHERupW__z9eOw4jVRJ",
+          "position": 1,
+          "resourceId": {
+            "kind": "youtube#video",
+            "videoId": "86YneepvlWQ"
+          }
+        },
+        "contentDetails": {
+          "videoId": "86YneepvlWQ"
+        },
+        "status": {
+          "privacyStatus": "private"
         }
       }
     ]
