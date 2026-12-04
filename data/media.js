@@ -1,6 +1,74 @@
 {
   "items": [
     {
+      "id": "Obexk-jFGq4",
+      "type": "video",
+      "source": "youtube",
+      "title": "Зоар - Ваешев: добро, которое продолжается | Рав Элиягу Бари",
+      "url": "https://www.youtube.com/watch?v=Obexk-jFGq4",
+      "description": [
+        "Что мы передаём дальше — только знакомые черты лица или ещё и добро, которое получили? Наш современный пример занятого сына в общине открывает разговор о внимании, благодарности и ответственности.\n\nРав Элиягу Бари разбирает цельную главу Зоара Ваешев «These are the generations of Jacob», §§ 21–24, по трём предоставленным сканам, печатные страницы 13–15. Река, чьи воды не прекращаются, ступень цадик, Йесод и Йосеф, сходство Йосефа с Яаковом и последние семнадцать лет Яакова в Египте образуют единое рассуждение о продолжении жизни. Духовные пояснения aСулам отделены от арамейского оригинала и от нашего нравственного приложения.\n\nЧетыре точных отрывка сопровождаются полными новыми русскими переводами. В непроизносимом приложении сохранены все четыре полных оригинала и полные переводы, включая окончание о реке, пропущенное в печатном английском переводе. Семнадцать — возраст Йосефа при разлуке, не длительность разлуки; другие семнадцать — годы Яакова в Египте, рядом с сыновьями.\n\nРассказ о терпеливом отце и сыне — наш пример, не событие Зоара. Урок не обещает прекращения боли по календарю или особых сил числа."
+      ],
+      "tags": [
+        "torah",
+        "rbari"
+      ],
+      "thumbnailUrl": "https://i.ytimg.com/vi/Obexk-jFGq4/hqdefault.jpg",
+      "date": "2026-12-04T02:41:10Z",
+      "sort": 1000000
+    },
+    {
+      "id": "zbrX06rcUok",
+      "type": "video",
+      "source": "youtube",
+      "title": "Зоар Вайешев: я ищу моих братьев — как вернуть доверие | Рав Элиягу Бари",
+      "url": "https://www.youtube.com/watch?v=zbrX06rcUok",
+      "description": [
+        "Как вернуть доверие, если прошлое всё ещё пугает? Рав Элиягу Бари раскрывает Зоар Вайешев, глава 11 «Я ищу моих братьев», §§ 106–108, в полной сводной драше примерно на десять минут.\n\nЙосеф сохраняет братское отношение, когда положение сторон меняется и братья оказываются в его руках. Он обещает заботиться о них и об их детях, утешает и говорит к сердцу. aСулам подчёркивает: пока они не поверили ему. Надёжный поступок помогает доброму слову стать опорой.\n\nВ § 106 просьба собрания Израиля о близости со Всевышним раскрывается через пример Йосефа. В § 107 другое прочтение связывает Йосефа и Шехину, духовное питание, братство и полноту, верность в изгнании и соединение духа с духом. Это духовный язык, без телесного описания Всевышнего. Завершение § 108 возвращает нас к заботе и доверию.\n\nПолные огласованные стихи Берешит 37:16–17, Берешит 50:21 и Шир а-Ширим 8:1 сопровождаются полными русскими переводами. Слова Зоара, действительные пояснения aСулам и наши семейные примеры ясно различены.\n\nНаше практическое приложение — честное обещание, помощь без упрёка и внимание к тому, услышал ли другой человек наши слова. Стремление к миру не отменяет ответственности, безопасности и возможных сегодня границ.\n\nВопрос для разговора: какое конкретное обещание я готов подкрепить надёжным действием?\n\nИсточник: Зоар Вайешев, глава 11, §§ 106–108. Одна самостоятельная полная драша; продолжительность зависит от голоса и скорости чтения."
+      ],
+      "tags": [
+        "torah",
+        "rbari"
+      ],
+      "thumbnailUrl": "https://i.ytimg.com/vi/zbrX06rcUok/hqdefault.jpg",
+      "date": "2026-12-04T02:46:17Z",
+      "sort": 1000000
+    },
+    {
+      "id": "9QYAjqvax6g",
+      "type": "video",
+      "source": "youtube",
+      "title": "Йосеф и Ханука: свет в глубине ямы | Рав Элиягу Бари",
+      "url": "https://www.youtube.com/watch?v=9QYAjqvax6g",
+      "description": [
+        "Что связывает Йосефа в яме с ханукальными огнями? Рав Элиягу Бари обращается к Зоару, Аризалю и хасидским учителям, чтобы поговорить о вере, благодарности и свете для других.\n\nИСТОЧНИКИ: Шаббат 22а; Зоар, Микец; Шаар а-каванот, Ханука; Сфат Эмет, Микец 5636; Меор Эйнаим, Микец.\n\n#Ханука #Йосеф #Зоар #Аризаль"
+      ],
+      "tags": [
+        "torah",
+        "rbari"
+      ],
+      "thumbnailUrl": "https://i.ytimg.com/vi/9QYAjqvax6g/hqdefault.jpg",
+      "date": "2026-12-04T02:59:00Z",
+      "sort": 1000000
+    },
+    {
+      "id": "Jxq0rh9B27g",
+      "type": "video",
+      "source": "youtube",
+      "title": "Yosef and Chanukah: Finding Light in the Pit | Rabbi Eliyahu Bari",
+      "url": "https://www.youtube.com/watch?v=Jxq0rh9B27g",
+      "description": [
+        "What connects Yosef in the pit to the lights of Chanukah? Rabbi Eliyahu Bari explores the Zohar, the Arizal and Chassidic teachings to discover a message about faith, gratitude and bringing light to others.\n\nYosef is thrown into a pit, sold into slavery and imprisoned in Egypt. Yet his story does not end there. The Chanukah lights, too, are kindled when darkness has fallen. What can these two stories teach us about holding on to our identity and becoming a source of blessing for others?\n\nIN THIS TORAH TALK:\n\n• The pit and the Chanukah lights: In Shabbat 22a, the Gemara places a teaching about the height of a Chanukah lamp beside Rabbi Tanchum's teaching about Yosef's pit. What might their proximity invite us to consider?\n\n• The Zohar: Yosef's descent and rise are connected to the pit, and the Shechinah accompanies him even there. The story invites us to recognize Hashem's presence amid difficulty.\n\n• The Arizal and hod: Chanukah is associated with hod, a quality connected to acknowledgment and gratitude. When Pharaoh praises Yosef's gift, Yosef answers that the ability is not his alone.\n\n• Chassidut: The Sfat Emet connects Yosef's journey from the pit with Chanukah. The Me'or Einayim hears an allusion to Chanukah in Yosef's blessing to Binyamin.\n\n• A light for others: Yosef goes on to provide food in a time of famine and sustain his family. His story challenges us to turn what we have preserved into a blessing for someone else.\n\nLike the Chanukah lights, we can begin with one act: a word of gratitude, a moment of Torah learning, a faithful choice or a blessing for another person.\n\nSOURCES CITED:\nGenesis 37:24, 39:2, 41:14–16 and 43:29; Shabbat 22a; Zohar, Miketz; Shaar HaKavanot, Chanukah; Sfat Emet, Miketz 5636; Me'or Einayim, Miketz.\n\nSPEAKER:\nRabbi Eliyahu Bari shares Torah classes, parsha talks and teachings from the Zohar for Jewish life, family and community.\n\n#Hanukkah #Chanukah #Yosef #Zohar #TorahTeaching #RabbiEliyahuBari"
+      ],
+      "tags": [
+        "torah",
+        "rbari"
+      ],
+      "thumbnailUrl": "https://i.ytimg.com/vi/Jxq0rh9B27g/hqdefault.jpg",
+      "date": "2026-12-04T03:04:13Z",
+      "sort": 1000000
+    },
+    {
       "id": "2D1z-oMLETw",
       "type": "video",
       "source": "youtube",
@@ -32745,7 +32813,7 @@
     },
     {
       "id": "PLWQRSAjNAAqU",
-      "count": 3
+      "count": 5
     },
     {
       "id": "PLdUsTa4pFIfk",
@@ -32825,7 +32893,7 @@
     },
     {
       "id": "PLEpXRTckw6gw",
-      "count": 115
+      "count": 118
     },
     {
       "id": "PLDKe3hTC3Ilv0x0W8KLdXG-kC9M4KEe2v",
@@ -32833,7 +32901,7 @@
     },
     {
       "id": "PLDKe3hTC3IludiafvzeX5e332vc69yG0T",
-      "count": 63
+      "count": 66
     },
     {
       "id": "PLDKe3hTC3IltPlysWnZuLOqA4OjpGokRV",
@@ -32885,11 +32953,11 @@
     },
     {
       "id": "PLDKe3hTC3IltWU79-GqGAnZhymbqCEPPH",
-      "count": 18
+      "count": 19
     },
     {
       "id": "PLDKe3hTC3IluIDwHERupW__z9eOw4jVRJ",
-      "count": 1
+      "count": 2
     },
     {
       "id": "PLDKe3hTC3Ilu-bDgvuQ13y2hdrToXqzF1",
@@ -33061,7 +33129,7 @@
     },
     {
       "id": "rbari-ru",
-      "count": 291
+      "count": 294
     },
     {
       "id": "PLF054Y4_3-BU",
@@ -33073,7 +33141,7 @@
     },
     {
       "id": "PLWxIcIz9Ryis",
-      "count": 2
+      "count": 3
     },
     {
       "id": "PLFOcmq4hiabM",
@@ -33109,7 +33177,7 @@
     },
     {
       "id": "PLUIXQYx0pcpM",
-      "count": 84
+      "count": 85
     },
     {
       "id": "PLDKe3hTC3Ilv2pw0JZLha--hdGnDhZrWC",
@@ -33137,7 +33205,7 @@
     },
     {
       "id": "PLDKe3hTC3IlvIsNQzEPL0ZRYMsX0aD6RT",
-      "count": 20
+      "count": 21
     },
     {
       "id": "PLDKe3hTC3Ilv9NkvH-GFUhdlP0utnmeuP",
@@ -33145,7 +33213,7 @@
     },
     {
       "id": "PLDKe3hTC3IluwjrEOZpiUp6s9J6tCGAi0",
-      "count": 1
+      "count": 2
     },
     {
       "id": "PLDKe3hTC3IlsqrZV4iVEQjZAqDuYTHHVs",
@@ -33157,11 +33225,11 @@
     },
     {
       "id": "rbari-en",
-      "count": 84
+      "count": 85
     },
     {
       "id": "rbari",
-      "count": 375
+      "count": 379
     },
     {
       "id": "PLW28qGxPmmboQc5JYgXPQrz0qFsLrYa59",
@@ -33279,7 +33347,7 @@
     },
     {
       "tag": "rbari",
-      "count": 379
+      "count": 383
     },
     {
       "tag": "rkrelin",
@@ -33295,7 +33363,7 @@
     },
     {
       "tag": "torah",
-      "count": 1552
+      "count": 1556
     },
     {
       "tag": "toravedaat",

@@ -1,7 +1,7 @@
 [
   {
     "kind": "youtube#playlistListResponse",
-    "etag": "FildvDgrqoCykpJo8XbUX7Jrfs0",
+    "etag": "l-Gm_NZx9WYSha3KVO-i6pM_dSc",
     "nextPageToken": "CDIQAA",
     "pageInfo": {
       "totalResults": 117,
@@ -214,7 +214,7 @@
       },
       {
         "kind": "youtube#playlist",
-        "etag": "P7bW1tiFvlQegys3Os27yIeOWeg",
+        "etag": "vXwbyyhaGXAmFcL6_fA1rivlkGI",
         "id": "PLWxIcIz9Ryis",
         "snippet": {
           "publishedAt": "2026-11-23T01:10:43.993506146Z",
@@ -223,27 +223,27 @@
           "description": "Torah talks for community events: parsha teachings on family, parenting and community life with Rabbi Eliyahu Bari.",
           "thumbnails": {
             "default": {
-              "url": "https://i.ytimg.com/vi/j9I-4ZyBKJw/default.jpg",
+              "url": "https://i.ytimg.com/vi/Jxq0rh9B27g/default.jpg",
               "width": 120,
               "height": 90
             },
             "medium": {
-              "url": "https://i.ytimg.com/vi/j9I-4ZyBKJw/mqdefault.jpg",
+              "url": "https://i.ytimg.com/vi/Jxq0rh9B27g/mqdefault.jpg",
               "width": 320,
               "height": 180
             },
             "high": {
-              "url": "https://i.ytimg.com/vi/j9I-4ZyBKJw/hqdefault.jpg",
+              "url": "https://i.ytimg.com/vi/Jxq0rh9B27g/hqdefault.jpg",
               "width": 480,
               "height": 360
             },
             "standard": {
-              "url": "https://i.ytimg.com/vi/j9I-4ZyBKJw/sddefault.jpg",
+              "url": "https://i.ytimg.com/vi/Jxq0rh9B27g/sddefault.jpg",
               "width": 640,
               "height": 480
             },
             "maxres": {
-              "url": "https://i.ytimg.com/vi/j9I-4ZyBKJw/maxresdefault.jpg",
+              "url": "https://i.ytimg.com/vi/Jxq0rh9B27g/maxresdefault.jpg",
               "width": 1280,
               "height": 720
             }
@@ -259,7 +259,7 @@
           "privacyStatus": "public"
         },
         "contentDetails": {
-          "itemCount": 3
+          "itemCount": 4
         }
       },
       {
@@ -909,7 +909,7 @@
       },
       {
         "kind": "youtube#playlist",
-        "etag": "_RWYwsqFSK9TwvW5MOQls5YkDp4",
+        "etag": "C2tE5uofD7VoqoHX6EtzWzDD8tA",
         "id": "PLWQRSAjNAAqU",
         "snippet": {
           "publishedAt": "2026-10-19T00:02:05.167681Z",
@@ -953,7 +953,7 @@
           "privacyStatus": "public"
         },
         "contentDetails": {
-          "itemCount": 3
+          "itemCount": 5
         }
       },
       {
@@ -2259,7 +2259,7 @@
       },
       {
         "kind": "youtube#playlist",
-        "etag": "Hx3OAzRss8wmu4_ld2U6F00Imjk",
+        "etag": "ucANiq4ClzyFN3y8ToFc9SMoc7k",
         "id": "PLUIXQYx0pcpM",
         "snippet": {
           "publishedAt": "2026-06-15T23:05:04.377737Z",
@@ -2304,12 +2304,12 @@
           "privacyStatus": "public"
         },
         "contentDetails": {
-          "itemCount": 96
+          "itemCount": 97
         }
       },
       {
         "kind": "youtube#playlist",
-        "etag": "3WAsX4KTEpCZHhkoQ_Qn3A4D5eA",
+        "etag": "GkYgBOPmn9pDZ1rVHzj103lK9MA",
         "id": "PLEpXRTckw6gw",
         "snippet": {
           "publishedAt": "2026-06-15T23:04:55.990129Z",
@@ -2354,7 +2354,7 @@
           "privacyStatus": "public"
         },
         "contentDetails": {
-          "itemCount": 117
+          "itemCount": 120
         }
       },
       {
@@ -2409,7 +2409,7 @@
       },
       {
         "kind": "youtube#playlist",
-        "etag": "LQbyAEgmLkKy-dMvnBBAccFy6zU",
+        "etag": "UcduNrF4IIZZ59iXTcjN8az2CkM",
         "id": "PLDKe3hTC3IludiafvzeX5e332vc69yG0T",
         "snippet": {
           "publishedAt": "2026-06-12T01:33:43.857992Z",
@@ -2454,7 +2454,7 @@
           "privacyStatus": "public"
         },
         "contentDetails": {
-          "itemCount": 63
+          "itemCount": 66
         }
       },
       {
@@ -2511,7 +2511,7 @@
   },
   {
     "kind": "youtube#playlistListResponse",
-    "etag": "IQ6UNhtqZXRqxgp_wzT7CYdtYrg",
+    "etag": "ixUqWcBtrDHw37_lw-pEFWAH5Hw",
     "nextPageToken": "CGQQAA",
     "prevPageToken": "CDIQAQ",
     "pageInfo": {
@@ -3376,7 +3376,7 @@
       },
       {
         "kind": "youtube#playlist",
-        "etag": "xDtVkdSfufEz267KLnQdez4LvI0",
+        "etag": "6H3ugn9r-A8o6OFAP5D9W-E_F9w",
         "id": "PLDKe3hTC3IlvIsNQzEPL0ZRYMsX0aD6RT",
         "snippet": {
           "publishedAt": "2026-01-30T03:27:35.483698Z",
@@ -3385,27 +3385,27 @@
           "description": "Jewish Holidays in English | Rav Eliyahu Bari\n\nExplore the Jewish calendar through Torah, the Arizal, and Kabbalistic teachings. This collection brings together English lessons on the High Holidays, Sukkot, Pesach, and the path from Tu BiShvat to Shavuot.\n\nExplore by topic:\n\nSUKKOT & SHEMINI ATZERET\nThe Arizal on the sukkah's surrounding light, the four species, Hoshana Rabbah, and Shemini Atzeret.\nFive-part series: https://www.youtube.com/playlist?list=PLUtAxWyvdZ0Y\n\nYOM KIPPUR\nThe ascent of Malchut, sweetening judgment, the Kohen Gadol's Avodah, kapparah, and Ne'ilah.\nThree-part series: https://www.youtube.com/playlist?list=PLQmxxjCCamiU\n\nROSH HASHANAH\nDormita and Nesirah, the shofar, two days of judgment, and Tashlich in the Arizal's teachings.\nFive-part series: https://www.youtube.com/playlist?list=PLKTLsA4MaNkc\n\nPESACH SEDER & TEFILLIN SHEL ROSH\nA six-part study of the Crown of Redemption.\nSeries playlist: https://www.youtube.com/playlist?list=PLDKe3hTC3IltlQ3tpgxCWWHWkuxWoDjO3\n\nTU BISHVAT TO SHAVUOT\nGarden of Redemption: the hidden path to Geula.\nLesson: https://www.youtube.com/watch?v=438ObMt-coI\n\nThis Holidays collection displays the newest additions first. For a numbered series, open its dedicated playlist and begin with Part 1.\n\nSubscribe for more English Torah classes from Rav Eliyahu Bari.",
           "thumbnails": {
             "default": {
-              "url": "https://i.ytimg.com/vi/BwC9LNpCYWg/default.jpg",
+              "url": "https://i.ytimg.com/vi/Jxq0rh9B27g/default.jpg",
               "width": 120,
               "height": 90
             },
             "medium": {
-              "url": "https://i.ytimg.com/vi/BwC9LNpCYWg/mqdefault.jpg",
+              "url": "https://i.ytimg.com/vi/Jxq0rh9B27g/mqdefault.jpg",
               "width": 320,
               "height": 180
             },
             "high": {
-              "url": "https://i.ytimg.com/vi/BwC9LNpCYWg/hqdefault.jpg",
+              "url": "https://i.ytimg.com/vi/Jxq0rh9B27g/hqdefault.jpg",
               "width": 480,
               "height": 360
             },
             "standard": {
-              "url": "https://i.ytimg.com/vi/BwC9LNpCYWg/sddefault.jpg",
+              "url": "https://i.ytimg.com/vi/Jxq0rh9B27g/sddefault.jpg",
               "width": 640,
               "height": 480
             },
             "maxres": {
-              "url": "https://i.ytimg.com/vi/BwC9LNpCYWg/maxresdefault.jpg",
+              "url": "https://i.ytimg.com/vi/Jxq0rh9B27g/maxresdefault.jpg",
               "width": 1280,
               "height": 720
             }
@@ -3421,12 +3421,12 @@
           "privacyStatus": "public"
         },
         "contentDetails": {
-          "itemCount": 21
+          "itemCount": 22
         }
       },
       {
         "kind": "youtube#playlist",
-        "etag": "-xBxYkSG9D5Z1hFEiptWFjyops8",
+        "etag": "uvymb3zUxIN3ijd6U8vM1g2aq4w",
         "id": "PLDKe3hTC3IltWU79-GqGAnZhymbqCEPPH",
         "snippet": {
           "publishedAt": "2026-01-30T03:09:09.895161Z",
@@ -3435,27 +3435,27 @@
           "description": "[RU] Праздники | Песах, Тфилин и Ту БиШват: путь к искуплению | Рав Элиягу Бари\n\nПодборка уроков Рава Элиягу Бари о духовном смысле еврейских праздников и связанных с ними заповедей. В серии Песах, Тфилин и Ту БиШват раскрываются как этапы внутреннего освобождения, роста и ожидания полной Геулы.\n\nВ этой серии разбираются:\n\n• связь Песах Седера и Тфилин Шель Рош\n• тайна «Короны Искупления»\n• почему Седер является живой духовной практикой освобождения\n• как Тфилин соединяют разум, сердце и служение Всевышнему\n• почему Ту БиШват называется Новым годом деревьев\n• связь дерева, человека и процесса Геулы\n• как скрытый рост природы напоминает скрытые этапы избавления\n• почему плоды Земли Израиля связаны с окончанием изгнания\n\nВидео серии:\n\n1. Песах Седер и Тфилин Шель Рош — Корона Искупления\n   https://www.youtube.com/watch?v=JbX3t6g2qcA\n\n2. Ту БиШват — Новый год деревьев и тайна Избавления\n   https://www.youtube.com/watch?v=JDzZS8dbKE0\n\n#Песах #Тфилин #ТуБишват #Геула #Избавление #Тора #РавЭлиягуБари",
           "thumbnails": {
             "default": {
-              "url": "https://i.ytimg.com/vi/KlPpmNo3830/default.jpg",
+              "url": "https://i.ytimg.com/vi/9QYAjqvax6g/default.jpg",
               "width": 120,
               "height": 90
             },
             "medium": {
-              "url": "https://i.ytimg.com/vi/KlPpmNo3830/mqdefault.jpg",
+              "url": "https://i.ytimg.com/vi/9QYAjqvax6g/mqdefault.jpg",
               "width": 320,
               "height": 180
             },
             "high": {
-              "url": "https://i.ytimg.com/vi/KlPpmNo3830/hqdefault.jpg",
+              "url": "https://i.ytimg.com/vi/9QYAjqvax6g/hqdefault.jpg",
               "width": 480,
               "height": 360
             },
             "standard": {
-              "url": "https://i.ytimg.com/vi/KlPpmNo3830/sddefault.jpg",
+              "url": "https://i.ytimg.com/vi/9QYAjqvax6g/sddefault.jpg",
               "width": 640,
               "height": 480
             },
             "maxres": {
-              "url": "https://i.ytimg.com/vi/KlPpmNo3830/maxresdefault.jpg",
+              "url": "https://i.ytimg.com/vi/9QYAjqvax6g/maxresdefault.jpg",
               "width": 1280,
               "height": 720
             }
@@ -3471,7 +3471,7 @@
           "privacyStatus": "public"
         },
         "contentDetails": {
-          "itemCount": 19
+          "itemCount": 20
         }
       },
       {
@@ -3526,7 +3526,7 @@
       },
       {
         "kind": "youtube#playlist",
-        "etag": "dfiKmFsnZmRBRRQzkkwpW0QC3qE",
+        "etag": "hav7uFO2awVwtxTkC90XRdygrgI",
         "id": "PLDKe3hTC3IluwjrEOZpiUp6s9J6tCGAi0",
         "snippet": {
           "publishedAt": "2025-12-19T03:40:28.288856Z",
@@ -3535,27 +3535,27 @@
           "description": "[EN] Hanukkah | The Secret Connection Between Yosef and Chanukah | Rav Eliyahu Bari\n\nIn this original Torah class, Rav Eliyahu Bari reveals the deep connection between Yosef and Chanukah through Kabbalah, Midrash, Chassidut, and Gematria.\n\nThe lesson explores:\n\n• why Yosef represents the ideal tzaddik\n• how Yosef’s spiritual power relates to the light of the Chanukiah\n• why the Greek darkness opposed the holiness represented by Yosef\n• how the story of Yosef reveals the hidden light of Chanukah\n• the connection between covenant, purity, and spiritual resilience\n• why the light of a righteous person continues to shine through history\n• practical lessons of faith, courage, and hope for dark times\n\nVideo:\n\nThe Secret Connection Between Yosef and Chanukah Revealed\nhttps://www.youtube.com/watch?v=c8QC8vxfnPk\n\nSubscribe to Rav Eliyahu Bari for Torah, Kabbalah, Or HaChaim, and Jewish mystical commentary.\n\n#Hanukkah #Chanukah #Yosef #Kabbalah #TorahStudy #RavEliyahuBari",
           "thumbnails": {
             "default": {
-              "url": "https://i.ytimg.com/vi/c8QC8vxfnPk/default.jpg",
+              "url": "https://i.ytimg.com/vi/Jxq0rh9B27g/default.jpg",
               "width": 120,
               "height": 90
             },
             "medium": {
-              "url": "https://i.ytimg.com/vi/c8QC8vxfnPk/mqdefault.jpg",
+              "url": "https://i.ytimg.com/vi/Jxq0rh9B27g/mqdefault.jpg",
               "width": 320,
               "height": 180
             },
             "high": {
-              "url": "https://i.ytimg.com/vi/c8QC8vxfnPk/hqdefault.jpg",
+              "url": "https://i.ytimg.com/vi/Jxq0rh9B27g/hqdefault.jpg",
               "width": 480,
               "height": 360
             },
             "standard": {
-              "url": "https://i.ytimg.com/vi/c8QC8vxfnPk/sddefault.jpg",
+              "url": "https://i.ytimg.com/vi/Jxq0rh9B27g/sddefault.jpg",
               "width": 640,
               "height": 480
             },
             "maxres": {
-              "url": "https://i.ytimg.com/vi/c8QC8vxfnPk/maxresdefault.jpg",
+              "url": "https://i.ytimg.com/vi/Jxq0rh9B27g/maxresdefault.jpg",
               "width": 1280,
               "height": 720
             }
@@ -3571,12 +3571,12 @@
           "privacyStatus": "public"
         },
         "contentDetails": {
-          "itemCount": 1
+          "itemCount": 2
         }
       },
       {
         "kind": "youtube#playlist",
-        "etag": "l4G8FYqMzNpdjYgANluvbYCn85I",
+        "etag": "R70Ja6jwlcdjRxDDRMePV8ANUjU",
         "id": "PLDKe3hTC3IluIDwHERupW__z9eOw4jVRJ",
         "snippet": {
           "publishedAt": "2025-12-19T03:00:27.222235Z",
@@ -3585,27 +3585,27 @@
           "description": "[RU] Ханука | Йосеф и скрытый свет, побеждающий тьму | Рав Элиягу Бари\n\nУрок Рава Элиягу Бари о глубокой связи между Йосефом и Ханукой. Через каббалу, мидраш, хасидские учения и гематрические намёки раскрывается, почему свет Йосефа становится ключом к победе над греческой тьмой.\n\nВ уроке разбираются:\n\n• почему Йосеф является прообразом идеального цадика\n• связь Йосефа, сохранения Завета и света Хануки\n• духовная причина противостояния Йосефа и греческой культуры\n• почему Ханука раскрывает скрытый свет в самые тёмные времена\n• связь между испытаниями Йосефа и чудом Меноры\n• как внутренний свет праведника продолжает действовать в истории Израиля\n• чему история Йосефа учит о святости, стойкости и надежде\n\nВидео:\n\nРав Элиягу Бари — Йосеф и Ханука: скрытый свет, который побеждает тьму\nhttps://www.youtube.com/watch?v=xPzX9OZqz4o\n\n#Ханука #Йосеф #Каббала #СкрытыйСвет #Менора #Тора #РавЭлиягуБари",
           "thumbnails": {
             "default": {
-              "url": "https://i.ytimg.com/vi/xPzX9OZqz4o/default.jpg",
+              "url": "https://i.ytimg.com/vi/9QYAjqvax6g/default.jpg",
               "width": 120,
               "height": 90
             },
             "medium": {
-              "url": "https://i.ytimg.com/vi/xPzX9OZqz4o/mqdefault.jpg",
+              "url": "https://i.ytimg.com/vi/9QYAjqvax6g/mqdefault.jpg",
               "width": 320,
               "height": 180
             },
             "high": {
-              "url": "https://i.ytimg.com/vi/xPzX9OZqz4o/hqdefault.jpg",
+              "url": "https://i.ytimg.com/vi/9QYAjqvax6g/hqdefault.jpg",
               "width": 480,
               "height": 360
             },
             "standard": {
-              "url": "https://i.ytimg.com/vi/xPzX9OZqz4o/sddefault.jpg",
+              "url": "https://i.ytimg.com/vi/9QYAjqvax6g/sddefault.jpg",
               "width": 640,
               "height": 480
             },
             "maxres": {
-              "url": "https://i.ytimg.com/vi/xPzX9OZqz4o/maxresdefault.jpg",
+              "url": "https://i.ytimg.com/vi/9QYAjqvax6g/maxresdefault.jpg",
               "width": 1280,
               "height": 720
             }
@@ -3621,7 +3621,7 @@
           "privacyStatus": "public"
         },
         "contentDetails": {
-          "itemCount": 2
+          "itemCount": 3
         }
       },
       {
