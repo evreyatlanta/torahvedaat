@@ -1594,7 +1594,7 @@
           },
           {
             "id": "PLDKe3hTC3IltYu-zKK-ZeUkz6aENGY6wH",
-            "title": "[RU] Шаар аГилгулим - Аризаль",
+            "title": "[RU] Врата Реинкарнации - Аризаль",
             "tags": [
               "torah",
               "rbari"
