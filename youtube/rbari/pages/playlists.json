@@ -1,7 +1,7 @@
 [
   {
     "kind": "youtube#playlistListResponse",
-    "etag": "2kFaagar8zVNtMebx7IpNkimBGA",
+    "etag": "QI9RIcEYqZyhZ0wJSGmjkez2tS4",
     "nextPageToken": "CDIQAA",
     "pageInfo": {
       "totalResults": 117,
@@ -164,10 +164,10 @@
       },
       {
         "kind": "youtube#playlist",
-        "etag": "3chj1kIp0AK8Mt-pHaBDYklol1Y",
+        "etag": "5as6SmgkIxX_7EGrYi8BHuQ9_TM",
         "id": "PLI7DNuVBErJc",
         "snippet": {
-          "publishedAt": "2026-11-23T01:27:23.884257845Z",
+          "publishedAt": "2026-11-23T01:27:23.884257Z",
           "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
           "title": "[RU] Речи для мероприятий | Рав Элиягу Бари",
           "description": "Выступления по недельным главам Торы о семье, воспитании детей и жизни общины с равом Элиягу Бари.",
@@ -1204,10 +1204,10 @@
       },
       {
         "kind": "youtube#playlist",
-        "etag": "qxurtXwoQDk04ukEjJnuiPs4jYo",
+        "etag": "pHQL-X7GvPLXauW8nJfMI38SMzs",
         "id": "PLLiDPzJHV2BE",
         "snippet": {
-          "publishedAt": "2026-10-16T01:48:40.07132626Z",
+          "publishedAt": "2026-10-16T01:48:40.071326Z",
           "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
           "title": "[RU] Зоар - Ноах 5787",
           "description": "Серия уроков Рава Элиягу Бари: «Зоар - Ноах 5787».\n\nВ плейлисте:\n1. Жизнь в Эдене: что изменилось после греха Адама? | Зоар 1/5 | Рав Элиягу Бари\n2. Были бы у Адама дети, если бы он не согрешил? | Зоар 2/5 | Рав Элиягу Бари\n3. Желание, святость и начало новой жизни | Зоар 3/5 | Рав Элиягу Бари\n4. Почему человеческая жизнь стала хрупкой | Зоар 4/5 | Рав Элиягу Бари\n5. Ковчег Ноаха: новое начало человечества | Зоар 5/5 | Рав Элиягу Бари\n\nСмотрите уроки по порядку, чтобы последовательно раскрыть тему.",
