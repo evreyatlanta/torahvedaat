@@ -2,6 +2,100 @@
   {
     "playlist": {
       "kind": "youtube#playlist",
+      "etag": "K3u4ONP3lUALSJyJptnrNkQ1gno",
+      "id": "PLW_SQs60LLog",
+      "snippet": {
+        "publishedAt": "2026-12-08T02:18:36.128130769Z",
+        "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+        "title": "[EN] Zohar Miketz | Rav Eliyahu Bari",
+        "description": "Explore the hidden spiritual meaning of Parashat Miketz through the teachings of the Zohar with Rav Eliyahu Bari.\n\nThis collection brings together two interconnected teachings — **Pharaoh’s Troubled Dream** and **An End to Darkness** — revealing deeper dimensions of Yosef’s story, Divine Providence, spiritual concealment, and redemption.\n\n**1. Pharaoh’s Troubled Dream**\n\nWhy was Pharaoh so disturbed by his dreams? What is the deeper spiritual significance of the seven years of abundance and the seven years of famine? Explore the relationship between dreams, spiritual revelation, and the hidden forces shaping events in our world.\n\n**2. An End to Darkness**\n\nWhy did Yosef remain in prison until a precisely appointed moment? Discover the spiritual significance of darkness and concealment, the limitations of the forces of darkness, and the transition from imprisonment to freedom.\n\nTogether, these teachings invite us to look beyond the apparent circumstances of our lives and recognize the Divine Providence operating beneath the surface. Even when the future seems uncertain and the darkness appears endless, the story of Yosef reminds us that concealment is not necessarily the end of the story.\n\nJoin Rav Eliyahu Bari for an exploration of the Zohar, Jewish mysticism, and the timeless wisdom of Torah, with practical insights for our spiritual growth and everyday lives.\n\n#Zohar #Miketz #Kabbalah #Torah #JewishMysticism #RavEliyahuBari #Yosef #DivineProvidence #Parsha",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/img/no_thumbnail.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/img/no_thumbnail.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/img/no_thumbnail.jpg",
+            "width": 480,
+            "height": 360
+          }
+        },
+        "channelTitle": "Rabbi Eliyahu Bari",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "[EN] Zohar Miketz | Rav Eliyahu Bari",
+          "description": "Explore the hidden spiritual meaning of Parashat Miketz through the teachings of the Zohar with Rav Eliyahu Bari.\n\nThis collection brings together two interconnected teachings — **Pharaoh’s Troubled Dream** and **An End to Darkness** — revealing deeper dimensions of Yosef’s story, Divine Providence, spiritual concealment, and redemption.\n\n**1. Pharaoh’s Troubled Dream**\n\nWhy was Pharaoh so disturbed by his dreams? What is the deeper spiritual significance of the seven years of abundance and the seven years of famine? Explore the relationship between dreams, spiritual revelation, and the hidden forces shaping events in our world.\n\n**2. An End to Darkness**\n\nWhy did Yosef remain in prison until a precisely appointed moment? Discover the spiritual significance of darkness and concealment, the limitations of the forces of darkness, and the transition from imprisonment to freedom.\n\nTogether, these teachings invite us to look beyond the apparent circumstances of our lives and recognize the Divine Providence operating beneath the surface. Even when the future seems uncertain and the darkness appears endless, the story of Yosef reminds us that concealment is not necessarily the end of the story.\n\nJoin Rav Eliyahu Bari for an exploration of the Zohar, Jewish mysticism, and the timeless wisdom of Torah, with practical insights for our spiritual growth and everyday lives.\n\n#Zohar #Miketz #Kabbalah #Torah #JewishMysticism #RavEliyahuBari #Yosef #DivineProvidence #Parsha"
+        }
+      },
+      "status": {
+        "privacyStatus": "public"
+      },
+      "contentDetails": {
+        "itemCount": 2
+      }
+    },
+    "items": [
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "8WuLBIwhyjX09mqZSqNfeYdCSfc",
+        "id": "UExXX1NRczYwTExvZy41NkI0NEY2RDEwNTU3Q0M2",
+        "snippet": {
+          "publishedAt": "2026-12-08T02:18:41Z",
+          "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+          "title": "Private video",
+          "description": "This video is private.",
+          "thumbnails": {},
+          "channelTitle": "Rabbi Eliyahu Bari",
+          "playlistId": "PLW_SQs60LLog",
+          "position": 0,
+          "resourceId": {
+            "kind": "youtube#video",
+            "videoId": "0rzn4SS-I30"
+          }
+        },
+        "contentDetails": {
+          "videoId": "0rzn4SS-I30"
+        },
+        "status": {
+          "privacyStatus": "private"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "PkRsAbSAgM8dys_agMW6MRWvioc",
+        "id": "UExXX1NRczYwTExvZy4yODlGNEE0NkRGMEEzMEQy",
+        "snippet": {
+          "publishedAt": "2026-12-08T02:28:34Z",
+          "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+          "title": "Private video",
+          "description": "This video is private.",
+          "thumbnails": {},
+          "channelTitle": "Rabbi Eliyahu Bari",
+          "playlistId": "PLW_SQs60LLog",
+          "position": 1,
+          "resourceId": {
+            "kind": "youtube#video",
+            "videoId": "gie_DoC7IV0"
+          }
+        },
+        "contentDetails": {
+          "videoId": "gie_DoC7IV0"
+        },
+        "status": {
+          "privacyStatus": "private"
+        }
+      }
+    ]
+  },
+  {
+    "playlist": {
+      "kind": "youtube#playlist",
       "etag": "_quEgynQiRDUYYEXkeb4fk4k3uw",
       "id": "PLF054Y4_3-BU",
       "snippet": {
@@ -5747,7 +5841,7 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "yNkgyHUzBMZ2klg9XJMNJ1qvgs0",
+        "etag": "ozUiVqUTpP6nMSQJ-ScD70jlKTA",
         "id": "UExXUVJTQWpOQUFxVS41MjE1MkI0OTQ2QzJGNzNG",
         "snippet": {
           "publishedAt": "2026-12-04T02:39:47Z",
@@ -14612,7 +14706,7 @@
   {
     "playlist": {
       "kind": "youtube#playlist",
-      "etag": "ucANiq4ClzyFN3y8ToFc9SMoc7k",
+      "etag": "w6u6YC_zcxYNzK0JfqWxcgxvFak",
       "id": "PLUIXQYx0pcpM",
       "snippet": {
         "publishedAt": "2026-06-15T23:05:04.377737Z",
@@ -14657,7 +14751,7 @@
         "privacyStatus": "public"
       },
       "contentDetails": {
-        "itemCount": 97
+        "itemCount": 99
       }
     },
     "items": [
@@ -19609,6 +19703,56 @@
         },
         "contentDetails": {
           "videoId": "kJmFxV3X4Ho"
+        },
+        "status": {
+          "privacyStatus": "private"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "do9G69bFK8nBsQrs227YpKBugsA",
+        "id": "UExVSVhRWXgwcGNwTS5EMUJFNzRCNDRFQjE5RjM4",
+        "snippet": {
+          "publishedAt": "2026-12-08T02:15:52Z",
+          "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+          "title": "Private video",
+          "description": "This video is private.",
+          "thumbnails": {},
+          "channelTitle": "Rabbi Eliyahu Bari",
+          "playlistId": "PLUIXQYx0pcpM",
+          "position": 97,
+          "resourceId": {
+            "kind": "youtube#video",
+            "videoId": "0rzn4SS-I30"
+          }
+        },
+        "contentDetails": {
+          "videoId": "0rzn4SS-I30"
+        },
+        "status": {
+          "privacyStatus": "private"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "bWQEjZqSLJCVNIslnBDI-Syyq8U",
+        "id": "UExVSVhRWXgwcGNwTS44QjNCNkRENjNFQTBEMUND",
+        "snippet": {
+          "publishedAt": "2026-12-08T02:28:34Z",
+          "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+          "title": "Private video",
+          "description": "This video is private.",
+          "thumbnails": {},
+          "channelTitle": "Rabbi Eliyahu Bari",
+          "playlistId": "PLUIXQYx0pcpM",
+          "position": 98,
+          "resourceId": {
+            "kind": "youtube#video",
+            "videoId": "gie_DoC7IV0"
+          }
+        },
+        "contentDetails": {
+          "videoId": "gie_DoC7IV0"
         },
         "status": {
           "privacyStatus": "private"
@@ -25970,7 +26114,7 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "a1FZ7F4dmPEpgy2Zrp0z0mWoO4M",
+        "etag": "kTzh_QfV8YVdlsF60BaMm07owlE",
         "id": "UExFcFhSVGNrdzZndy4xRDJGOTc4RkUxMzUwMUFG",
         "snippet": {
           "publishedAt": "2026-12-04T02:39:20Z",
@@ -26078,7 +26222,7 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "zZ3J02yMQTllABcg3QaV2XnBbDU",
+        "etag": "SY55ALyv0bPbs04BOLrNud-BvfE",
         "id": "UExFcFhSVGNrdzZndy41NUMwNTVERDNBRDc4REM0",
         "snippet": {
           "publishedAt": "2026-12-04T02:55:52Z",
@@ -30163,7 +30307,7 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "rfsvKoZbWpWIsgN9Mi0WD4e9KZw",
+        "etag": "FxaXkmRBsVNLR_HLY13WO1UTyrQ",
         "id": "UExES2UzaFRDM0lsdWRpYWZ2emVYNWUzMzJ2YzY5eUcwVC4wRjhFM0MxMTU1MEUzQ0VB",
         "snippet": {
           "publishedAt": "2026-12-04T02:39:27Z",
@@ -30271,7 +30415,7 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "cFjMvPz6VZmigmk_a0kfe6ivaOA",
+        "etag": "pBNnYVoZiaR-ebNb2STt3qOsec8",
         "id": "UExES2UzaFRDM0lsdWRpYWZ2emVYNWUzMzJ2YzY5eUcwVC5CNTcxMDQ0NThBNzMxODYz",
         "snippet": {
           "publishedAt": "2026-12-04T02:55:52Z",
@@ -37380,7 +37524,7 @@
     "items": [
       {
         "kind": "youtube#playlistItem",
-        "etag": "BkIlRJeNrKRW1g6CRTXo5v-sObA",
+        "etag": "62OgaeTKvgFc_Dp2_12SB2bHGTg",
         "id": "UExES2UzaFRDM0lsdFdVNzktR3FHQW5aaHltYnFDRVBQSC5ENDU4Q0M4RDExNzM1Mjcy",
         "snippet": {
           "publishedAt": "2026-12-04T02:55:52Z",
@@ -38971,7 +39115,7 @@
     "items": [
       {
         "kind": "youtube#playlistItem",
-        "etag": "9zD8HZz6pIXuGfogo540FPY-2hA",
+        "etag": "G8BYxVSq72fDuAcokbfmtTj8iF0",
         "id": "UExES2UzaFRDM0lsdUlEd0hFUnVwV19fejllT3c0alZSSi4wMTcyMDhGQUE4NTIzM0Y5",
         "snippet": {
           "publishedAt": "2026-12-04T02:55:52Z",

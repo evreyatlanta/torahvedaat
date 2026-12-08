@@ -1821,6 +1821,16 @@
         "items": [],
         "children": [
           {
+            "id": "PLW_SQs60LLog",
+            "title": "[EN] Zohar Miketz | Rav Eliyahu Bari",
+            "tags": [],
+            "items": [
+              "0rzn4SS-I30",
+              "gie_DoC7IV0"
+            ],
+            "children": []
+          },
+          {
             "id": "PLF054Y4_3-BU",
             "title": "[EN] Zohar Vayishlach | Rabbi Eliyahu Bari",
             "tags": [
@@ -2091,7 +2101,9 @@
               "S9iE1RdrBj8",
               "ayghgglghGM",
               "uYYSdWh74Nk",
-              "kJmFxV3X4Ho"
+              "kJmFxV3X4Ho",
+              "0rzn4SS-I30",
+              "gie_DoC7IV0"
             ],
             "children": []
           },
@@ -3737,6 +3749,7 @@
           "toravedaat"
         ],
         "items": [
+          "jtcrxV22ubc",
           "WocF9UgZmrE",
           "1xAOf6bZB5s",
           "GdnAKloUMmU",

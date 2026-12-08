@@ -1,6 +1,60 @@
 [
   {
     "kind": "youtube#playlistItem",
+    "etag": "w2XS_PZv-44dqEAfNnRln-tFo54",
+    "id": "VVVqLTJFN2hqS01iODBvVGhDV2pKM0R3Lmp0Y3J4VjIydWJj",
+    "snippet": {
+      "publishedAt": "2026-12-07T22:07:07Z",
+      "channelId": "UCj-2E7hjKMb80oThCWjJ3Dw",
+      "title": "ПОСЛЕДСТВИЯ ХАНУКИ",
+      "description": "",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/jtcrxV22ubc/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/jtcrxV22ubc/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/jtcrxV22ubc/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/jtcrxV22ubc/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/jtcrxV22ubc/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Тора ве-Даат",
+      "playlistId": "UUj-2E7hjKMb80oThCWjJ3Dw",
+      "position": 0,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "jtcrxV22ubc"
+      },
+      "videoOwnerChannelTitle": "Тора ве-Даат",
+      "videoOwnerChannelId": "UCj-2E7hjKMb80oThCWjJ3Dw"
+    },
+    "contentDetails": {
+      "videoId": "jtcrxV22ubc",
+      "videoPublishedAt": "2026-12-07T22:07:07Z"
+    },
+    "status": {
+      "privacyStatus": "public"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
     "etag": "-NQNUqLVsDI-Sxx3G04HWktDOqQ",
     "id": "VVVqLTJFN2hqS01iODBvVGhDV2pKM0R3LjZuQ2JNaUVEcG5R",
     "snippet": {

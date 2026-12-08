@@ -1,13 +1,53 @@
 [
   {
     "kind": "youtube#playlistListResponse",
-    "etag": "3N6JhiELHi0x43RtkDlcML2NQtk",
+    "etag": "SY6V2KKR0BTQzMCIJeLhcIzQuuM",
     "nextPageToken": "CDIQAA",
     "pageInfo": {
-      "totalResults": 117,
+      "totalResults": 118,
       "resultsPerPage": 50
     },
     "items": [
+      {
+        "kind": "youtube#playlist",
+        "etag": "K3u4ONP3lUALSJyJptnrNkQ1gno",
+        "id": "PLW_SQs60LLog",
+        "snippet": {
+          "publishedAt": "2026-12-08T02:18:36.128130769Z",
+          "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+          "title": "[EN] Zohar Miketz | Rav Eliyahu Bari",
+          "description": "Explore the hidden spiritual meaning of Parashat Miketz through the teachings of the Zohar with Rav Eliyahu Bari.\n\nThis collection brings together two interconnected teachings — **Pharaoh’s Troubled Dream** and **An End to Darkness** — revealing deeper dimensions of Yosef’s story, Divine Providence, spiritual concealment, and redemption.\n\n**1. Pharaoh’s Troubled Dream**\n\nWhy was Pharaoh so disturbed by his dreams? What is the deeper spiritual significance of the seven years of abundance and the seven years of famine? Explore the relationship between dreams, spiritual revelation, and the hidden forces shaping events in our world.\n\n**2. An End to Darkness**\n\nWhy did Yosef remain in prison until a precisely appointed moment? Discover the spiritual significance of darkness and concealment, the limitations of the forces of darkness, and the transition from imprisonment to freedom.\n\nTogether, these teachings invite us to look beyond the apparent circumstances of our lives and recognize the Divine Providence operating beneath the surface. Even when the future seems uncertain and the darkness appears endless, the story of Yosef reminds us that concealment is not necessarily the end of the story.\n\nJoin Rav Eliyahu Bari for an exploration of the Zohar, Jewish mysticism, and the timeless wisdom of Torah, with practical insights for our spiritual growth and everyday lives.\n\n#Zohar #Miketz #Kabbalah #Torah #JewishMysticism #RavEliyahuBari #Yosef #DivineProvidence #Parsha",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/img/no_thumbnail.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/img/no_thumbnail.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/img/no_thumbnail.jpg",
+              "width": 480,
+              "height": 360
+            }
+          },
+          "channelTitle": "Rabbi Eliyahu Bari",
+          "defaultLanguage": "en",
+          "localized": {
+            "title": "[EN] Zohar Miketz | Rav Eliyahu Bari",
+            "description": "Explore the hidden spiritual meaning of Parashat Miketz through the teachings of the Zohar with Rav Eliyahu Bari.\n\nThis collection brings together two interconnected teachings — **Pharaoh’s Troubled Dream** and **An End to Darkness** — revealing deeper dimensions of Yosef’s story, Divine Providence, spiritual concealment, and redemption.\n\n**1. Pharaoh’s Troubled Dream**\n\nWhy was Pharaoh so disturbed by his dreams? What is the deeper spiritual significance of the seven years of abundance and the seven years of famine? Explore the relationship between dreams, spiritual revelation, and the hidden forces shaping events in our world.\n\n**2. An End to Darkness**\n\nWhy did Yosef remain in prison until a precisely appointed moment? Discover the spiritual significance of darkness and concealment, the limitations of the forces of darkness, and the transition from imprisonment to freedom.\n\nTogether, these teachings invite us to look beyond the apparent circumstances of our lives and recognize the Divine Providence operating beneath the surface. Even when the future seems uncertain and the darkness appears endless, the story of Yosef reminds us that concealment is not necessarily the end of the story.\n\nJoin Rav Eliyahu Bari for an exploration of the Zohar, Jewish mysticism, and the timeless wisdom of Torah, with practical insights for our spiritual growth and everyday lives.\n\n#Zohar #Miketz #Kabbalah #Torah #JewishMysticism #RavEliyahuBari #Yosef #DivineProvidence #Parsha"
+          }
+        },
+        "status": {
+          "privacyStatus": "public"
+        },
+        "contentDetails": {
+          "itemCount": 2
+        }
+      },
       {
         "kind": "youtube#playlist",
         "etag": "_quEgynQiRDUYYEXkeb4fk4k3uw",
@@ -2259,7 +2299,7 @@
       },
       {
         "kind": "youtube#playlist",
-        "etag": "ucANiq4ClzyFN3y8ToFc9SMoc7k",
+        "etag": "w6u6YC_zcxYNzK0JfqWxcgxvFak",
         "id": "PLUIXQYx0pcpM",
         "snippet": {
           "publishedAt": "2026-06-15T23:05:04.377737Z",
@@ -2304,7 +2344,7 @@
           "privacyStatus": "public"
         },
         "contentDetails": {
-          "itemCount": 97
+          "itemCount": 99
         }
       },
       {
@@ -2456,7 +2496,19 @@
         "contentDetails": {
           "itemCount": 66
         }
-      },
+      }
+    ]
+  },
+  {
+    "kind": "youtube#playlistListResponse",
+    "etag": "1XDBYTVaLeiO6bAnHK5zhq-PFbw",
+    "nextPageToken": "CGQQAA",
+    "prevPageToken": "CDIQAQ",
+    "pageInfo": {
+      "totalResults": 118,
+      "resultsPerPage": 50
+    },
+    "items": [
       {
         "kind": "youtube#playlist",
         "etag": "1dpy2W7FqeMl9ZB58YxW9Ek7D9s",
@@ -2506,19 +2558,7 @@
         "contentDetails": {
           "itemCount": 7
         }
-      }
-    ]
-  },
-  {
-    "kind": "youtube#playlistListResponse",
-    "etag": "ixUqWcBtrDHw37_lw-pEFWAH5Hw",
-    "nextPageToken": "CGQQAA",
-    "prevPageToken": "CDIQAQ",
-    "pageInfo": {
-      "totalResults": 117,
-      "resultsPerPage": 50
-    },
-    "items": [
+      },
       {
         "kind": "youtube#playlist",
         "etag": "3S2VaAMm3EgxZcznhKTloCDk0ss",
@@ -4968,7 +5008,18 @@
         "contentDetails": {
           "itemCount": 3
         }
-      },
+      }
+    ]
+  },
+  {
+    "kind": "youtube#playlistListResponse",
+    "etag": "7zl1qei30MskBTEqnyUnkmOuiTc",
+    "prevPageToken": "CGQQAQ",
+    "pageInfo": {
+      "totalResults": 118,
+      "resultsPerPage": 50
+    },
+    "items": [
       {
         "kind": "youtube#playlist",
         "etag": "ppV5_tl_zGJbxDNV-gGw5KNC7j8",
@@ -5018,18 +5069,7 @@
         "contentDetails": {
           "itemCount": 1
         }
-      }
-    ]
-  },
-  {
-    "kind": "youtube#playlistListResponse",
-    "etag": "Ao2-RKoMDBIJ9EemYXDkLABkX0c",
-    "prevPageToken": "CGQQAQ",
-    "pageInfo": {
-      "totalResults": 117,
-      "resultsPerPage": 50
-    },
-    "items": [
+      },
       {
         "kind": "youtube#playlist",
         "etag": "FaCqGJAanStrdVMblJ_AR0ZlCIo",
