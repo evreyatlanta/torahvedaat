@@ -1,7 +1,7 @@
 [
   {
     "kind": "youtube#playlistListResponse",
-    "etag": "SY6V2KKR0BTQzMCIJeLhcIzQuuM",
+    "etag": "twPGGDmsT5z_0wxj1o9cPBHGdws",
     "nextPageToken": "CDIQAA",
     "pageInfo": {
       "totalResults": 118,
@@ -204,36 +204,36 @@
       },
       {
         "kind": "youtube#playlist",
-        "etag": "5as6SmgkIxX_7EGrYi8BHuQ9_TM",
+        "etag": "i-ZYs7uhC6DQDCoYbcMEhHbEb0o",
         "id": "PLI7DNuVBErJc",
         "snippet": {
-          "publishedAt": "2026-11-23T01:27:23.884257Z",
+          "publishedAt": "2026-11-23T01:27:23.884257845Z",
           "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
           "title": "[RU] Речи для мероприятий | Рав Элиягу Бари",
           "description": "Выступления по недельным главам Торы о семье, воспитании детей и жизни общины с равом Элиягу Бари.",
           "thumbnails": {
             "default": {
-              "url": "https://i.ytimg.com/vi/5bVUJBOWuUE/default.jpg",
+              "url": "https://i.ytimg.com/vi/86YneepvlWQ/default.jpg",
               "width": 120,
               "height": 90
             },
             "medium": {
-              "url": "https://i.ytimg.com/vi/5bVUJBOWuUE/mqdefault.jpg",
+              "url": "https://i.ytimg.com/vi/86YneepvlWQ/mqdefault.jpg",
               "width": 320,
               "height": 180
             },
             "high": {
-              "url": "https://i.ytimg.com/vi/5bVUJBOWuUE/hqdefault.jpg",
+              "url": "https://i.ytimg.com/vi/86YneepvlWQ/hqdefault.jpg",
               "width": 480,
               "height": 360
             },
             "standard": {
-              "url": "https://i.ytimg.com/vi/5bVUJBOWuUE/sddefault.jpg",
+              "url": "https://i.ytimg.com/vi/86YneepvlWQ/sddefault.jpg",
               "width": 640,
               "height": 480
             },
             "maxres": {
-              "url": "https://i.ytimg.com/vi/5bVUJBOWuUE/maxresdefault.jpg",
+              "url": "https://i.ytimg.com/vi/86YneepvlWQ/maxresdefault.jpg",
               "width": 1280,
               "height": 720
             }
@@ -254,36 +254,36 @@
       },
       {
         "kind": "youtube#playlist",
-        "etag": "158bnTbO2Fg6OU6caJZV9yIEY8E",
+        "etag": "Wk9OOidATbQxsPbvkG6u7LocAQQ",
         "id": "PLWxIcIz9Ryis",
         "snippet": {
-          "publishedAt": "2026-11-23T01:10:43.993506Z",
+          "publishedAt": "2026-11-23T01:10:43.993506146Z",
           "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
           "title": "[EN] Event Speeches | Rabbi Eliyahu Bari",
           "description": "Torah talks for community events: parsha teachings on family, parenting and community life with Rabbi Eliyahu Bari.",
           "thumbnails": {
             "default": {
-              "url": "https://i.ytimg.com/vi/Jxq0rh9B27g/default.jpg",
+              "url": "https://i.ytimg.com/vi/WFkkIC0zP9c/default.jpg",
               "width": 120,
               "height": 90
             },
             "medium": {
-              "url": "https://i.ytimg.com/vi/Jxq0rh9B27g/mqdefault.jpg",
+              "url": "https://i.ytimg.com/vi/WFkkIC0zP9c/mqdefault.jpg",
               "width": 320,
               "height": 180
             },
             "high": {
-              "url": "https://i.ytimg.com/vi/Jxq0rh9B27g/hqdefault.jpg",
+              "url": "https://i.ytimg.com/vi/WFkkIC0zP9c/hqdefault.jpg",
               "width": 480,
               "height": 360
             },
             "standard": {
-              "url": "https://i.ytimg.com/vi/Jxq0rh9B27g/sddefault.jpg",
+              "url": "https://i.ytimg.com/vi/WFkkIC0zP9c/sddefault.jpg",
               "width": 640,
               "height": 480
             },
             "maxres": {
-              "url": "https://i.ytimg.com/vi/Jxq0rh9B27g/maxresdefault.jpg",
+              "url": "https://i.ytimg.com/vi/WFkkIC0zP9c/maxresdefault.jpg",
               "width": 1280,
               "height": 720
             }
@@ -299,7 +299,7 @@
           "privacyStatus": "public"
         },
         "contentDetails": {
-          "itemCount": 4
+          "itemCount": 5
         }
       },
       {
@@ -2299,7 +2299,7 @@
       },
       {
         "kind": "youtube#playlist",
-        "etag": "w6u6YC_zcxYNzK0JfqWxcgxvFak",
+        "etag": "dFbz8uswWXMmQH3TE0o5MBGDT7o",
         "id": "PLUIXQYx0pcpM",
         "snippet": {
           "publishedAt": "2026-06-15T23:05:04.377737Z",
@@ -2344,7 +2344,7 @@
           "privacyStatus": "public"
         },
         "contentDetails": {
-          "itemCount": 99
+          "itemCount": 100
         }
       },
       {
@@ -2501,7 +2501,7 @@
   },
   {
     "kind": "youtube#playlistListResponse",
-    "etag": "1XDBYTVaLeiO6bAnHK5zhq-PFbw",
+    "etag": "jzjdjaoZEaqfUaZT3WotpZSoQi8",
     "nextPageToken": "CGQQAA",
     "prevPageToken": "CDIQAQ",
     "pageInfo": {
@@ -3416,7 +3416,7 @@
       },
       {
         "kind": "youtube#playlist",
-        "etag": "6H3ugn9r-A8o6OFAP5D9W-E_F9w",
+        "etag": "L7Pi33b8oQL2hK_oAvo-mHQF0aU",
         "id": "PLDKe3hTC3IlvIsNQzEPL0ZRYMsX0aD6RT",
         "snippet": {
           "publishedAt": "2026-01-30T03:27:35.483698Z",
@@ -3425,27 +3425,27 @@
           "description": "Jewish Holidays in English | Rav Eliyahu Bari\n\nExplore the Jewish calendar through Torah, the Arizal, and Kabbalistic teachings. This collection brings together English lessons on the High Holidays, Sukkot, Pesach, and the path from Tu BiShvat to Shavuot.\n\nExplore by topic:\n\nSUKKOT & SHEMINI ATZERET\nThe Arizal on the sukkah's surrounding light, the four species, Hoshana Rabbah, and Shemini Atzeret.\nFive-part series: https://www.youtube.com/playlist?list=PLUtAxWyvdZ0Y\n\nYOM KIPPUR\nThe ascent of Malchut, sweetening judgment, the Kohen Gadol's Avodah, kapparah, and Ne'ilah.\nThree-part series: https://www.youtube.com/playlist?list=PLQmxxjCCamiU\n\nROSH HASHANAH\nDormita and Nesirah, the shofar, two days of judgment, and Tashlich in the Arizal's teachings.\nFive-part series: https://www.youtube.com/playlist?list=PLKTLsA4MaNkc\n\nPESACH SEDER & TEFILLIN SHEL ROSH\nA six-part study of the Crown of Redemption.\nSeries playlist: https://www.youtube.com/playlist?list=PLDKe3hTC3IltlQ3tpgxCWWHWkuxWoDjO3\n\nTU BISHVAT TO SHAVUOT\nGarden of Redemption: the hidden path to Geula.\nLesson: https://www.youtube.com/watch?v=438ObMt-coI\n\nThis Holidays collection displays the newest additions first. For a numbered series, open its dedicated playlist and begin with Part 1.\n\nSubscribe for more English Torah classes from Rav Eliyahu Bari.",
           "thumbnails": {
             "default": {
-              "url": "https://i.ytimg.com/vi/Jxq0rh9B27g/default.jpg",
+              "url": "https://i.ytimg.com/vi/WFkkIC0zP9c/default.jpg",
               "width": 120,
               "height": 90
             },
             "medium": {
-              "url": "https://i.ytimg.com/vi/Jxq0rh9B27g/mqdefault.jpg",
+              "url": "https://i.ytimg.com/vi/WFkkIC0zP9c/mqdefault.jpg",
               "width": 320,
               "height": 180
             },
             "high": {
-              "url": "https://i.ytimg.com/vi/Jxq0rh9B27g/hqdefault.jpg",
+              "url": "https://i.ytimg.com/vi/WFkkIC0zP9c/hqdefault.jpg",
               "width": 480,
               "height": 360
             },
             "standard": {
-              "url": "https://i.ytimg.com/vi/Jxq0rh9B27g/sddefault.jpg",
+              "url": "https://i.ytimg.com/vi/WFkkIC0zP9c/sddefault.jpg",
               "width": 640,
               "height": 480
             },
             "maxres": {
-              "url": "https://i.ytimg.com/vi/Jxq0rh9B27g/maxresdefault.jpg",
+              "url": "https://i.ytimg.com/vi/WFkkIC0zP9c/maxresdefault.jpg",
               "width": 1280,
               "height": 720
             }
@@ -3461,12 +3461,12 @@
           "privacyStatus": "public"
         },
         "contentDetails": {
-          "itemCount": 22
+          "itemCount": 23
         }
       },
       {
         "kind": "youtube#playlist",
-        "etag": "uvymb3zUxIN3ijd6U8vM1g2aq4w",
+        "etag": "fEgDbpo-MORFOQuAn1FurjbOcZo",
         "id": "PLDKe3hTC3IltWU79-GqGAnZhymbqCEPPH",
         "snippet": {
           "publishedAt": "2026-01-30T03:09:09.895161Z",
@@ -3475,27 +3475,27 @@
           "description": "[RU] Праздники | Песах, Тфилин и Ту БиШват: путь к искуплению | Рав Элиягу Бари\n\nПодборка уроков Рава Элиягу Бари о духовном смысле еврейских праздников и связанных с ними заповедей. В серии Песах, Тфилин и Ту БиШват раскрываются как этапы внутреннего освобождения, роста и ожидания полной Геулы.\n\nВ этой серии разбираются:\n\n• связь Песах Седера и Тфилин Шель Рош\n• тайна «Короны Искупления»\n• почему Седер является живой духовной практикой освобождения\n• как Тфилин соединяют разум, сердце и служение Всевышнему\n• почему Ту БиШват называется Новым годом деревьев\n• связь дерева, человека и процесса Геулы\n• как скрытый рост природы напоминает скрытые этапы избавления\n• почему плоды Земли Израиля связаны с окончанием изгнания\n\nВидео серии:\n\n1. Песах Седер и Тфилин Шель Рош — Корона Искупления\n   https://www.youtube.com/watch?v=JbX3t6g2qcA\n\n2. Ту БиШват — Новый год деревьев и тайна Избавления\n   https://www.youtube.com/watch?v=JDzZS8dbKE0\n\n#Песах #Тфилин #ТуБишват #Геула #Избавление #Тора #РавЭлиягуБари",
           "thumbnails": {
             "default": {
-              "url": "https://i.ytimg.com/vi/9QYAjqvax6g/default.jpg",
+              "url": "https://i.ytimg.com/vi/86YneepvlWQ/default.jpg",
               "width": 120,
               "height": 90
             },
             "medium": {
-              "url": "https://i.ytimg.com/vi/9QYAjqvax6g/mqdefault.jpg",
+              "url": "https://i.ytimg.com/vi/86YneepvlWQ/mqdefault.jpg",
               "width": 320,
               "height": 180
             },
             "high": {
-              "url": "https://i.ytimg.com/vi/9QYAjqvax6g/hqdefault.jpg",
+              "url": "https://i.ytimg.com/vi/86YneepvlWQ/hqdefault.jpg",
               "width": 480,
               "height": 360
             },
             "standard": {
-              "url": "https://i.ytimg.com/vi/9QYAjqvax6g/sddefault.jpg",
+              "url": "https://i.ytimg.com/vi/86YneepvlWQ/sddefault.jpg",
               "width": 640,
               "height": 480
             },
             "maxres": {
-              "url": "https://i.ytimg.com/vi/9QYAjqvax6g/maxresdefault.jpg",
+              "url": "https://i.ytimg.com/vi/86YneepvlWQ/maxresdefault.jpg",
               "width": 1280,
               "height": 720
             }
@@ -3566,7 +3566,7 @@
       },
       {
         "kind": "youtube#playlist",
-        "etag": "hav7uFO2awVwtxTkC90XRdygrgI",
+        "etag": "Ki1MJCH50LGVveXkSpPTobrupFU",
         "id": "PLDKe3hTC3IluwjrEOZpiUp6s9J6tCGAi0",
         "snippet": {
           "publishedAt": "2025-12-19T03:40:28.288856Z",
@@ -3575,27 +3575,27 @@
           "description": "[EN] Hanukkah | The Secret Connection Between Yosef and Chanukah | Rav Eliyahu Bari\n\nIn this original Torah class, Rav Eliyahu Bari reveals the deep connection between Yosef and Chanukah through Kabbalah, Midrash, Chassidut, and Gematria.\n\nThe lesson explores:\n\n• why Yosef represents the ideal tzaddik\n• how Yosef’s spiritual power relates to the light of the Chanukiah\n• why the Greek darkness opposed the holiness represented by Yosef\n• how the story of Yosef reveals the hidden light of Chanukah\n• the connection between covenant, purity, and spiritual resilience\n• why the light of a righteous person continues to shine through history\n• practical lessons of faith, courage, and hope for dark times\n\nVideo:\n\nThe Secret Connection Between Yosef and Chanukah Revealed\nhttps://www.youtube.com/watch?v=c8QC8vxfnPk\n\nSubscribe to Rav Eliyahu Bari for Torah, Kabbalah, Or HaChaim, and Jewish mystical commentary.\n\n#Hanukkah #Chanukah #Yosef #Kabbalah #TorahStudy #RavEliyahuBari",
           "thumbnails": {
             "default": {
-              "url": "https://i.ytimg.com/vi/Jxq0rh9B27g/default.jpg",
+              "url": "https://i.ytimg.com/vi/WFkkIC0zP9c/default.jpg",
               "width": 120,
               "height": 90
             },
             "medium": {
-              "url": "https://i.ytimg.com/vi/Jxq0rh9B27g/mqdefault.jpg",
+              "url": "https://i.ytimg.com/vi/WFkkIC0zP9c/mqdefault.jpg",
               "width": 320,
               "height": 180
             },
             "high": {
-              "url": "https://i.ytimg.com/vi/Jxq0rh9B27g/hqdefault.jpg",
+              "url": "https://i.ytimg.com/vi/WFkkIC0zP9c/hqdefault.jpg",
               "width": 480,
               "height": 360
             },
             "standard": {
-              "url": "https://i.ytimg.com/vi/Jxq0rh9B27g/sddefault.jpg",
+              "url": "https://i.ytimg.com/vi/WFkkIC0zP9c/sddefault.jpg",
               "width": 640,
               "height": 480
             },
             "maxres": {
-              "url": "https://i.ytimg.com/vi/Jxq0rh9B27g/maxresdefault.jpg",
+              "url": "https://i.ytimg.com/vi/WFkkIC0zP9c/maxresdefault.jpg",
               "width": 1280,
               "height": 720
             }
@@ -3611,12 +3611,12 @@
           "privacyStatus": "public"
         },
         "contentDetails": {
-          "itemCount": 2
+          "itemCount": 3
         }
       },
       {
         "kind": "youtube#playlist",
-        "etag": "R70Ja6jwlcdjRxDDRMePV8ANUjU",
+        "etag": "Xu60zuab_uyf437j5HpNCTkHboI",
         "id": "PLDKe3hTC3IluIDwHERupW__z9eOw4jVRJ",
         "snippet": {
           "publishedAt": "2025-12-19T03:00:27.222235Z",
@@ -3625,27 +3625,27 @@
           "description": "[RU] Ханука | Йосеф и скрытый свет, побеждающий тьму | Рав Элиягу Бари\n\nУрок Рава Элиягу Бари о глубокой связи между Йосефом и Ханукой. Через каббалу, мидраш, хасидские учения и гематрические намёки раскрывается, почему свет Йосефа становится ключом к победе над греческой тьмой.\n\nВ уроке разбираются:\n\n• почему Йосеф является прообразом идеального цадика\n• связь Йосефа, сохранения Завета и света Хануки\n• духовная причина противостояния Йосефа и греческой культуры\n• почему Ханука раскрывает скрытый свет в самые тёмные времена\n• связь между испытаниями Йосефа и чудом Меноры\n• как внутренний свет праведника продолжает действовать в истории Израиля\n• чему история Йосефа учит о святости, стойкости и надежде\n\nВидео:\n\nРав Элиягу Бари — Йосеф и Ханука: скрытый свет, который побеждает тьму\nhttps://www.youtube.com/watch?v=xPzX9OZqz4o\n\n#Ханука #Йосеф #Каббала #СкрытыйСвет #Менора #Тора #РавЭлиягуБари",
           "thumbnails": {
             "default": {
-              "url": "https://i.ytimg.com/vi/9QYAjqvax6g/default.jpg",
+              "url": "https://i.ytimg.com/vi/86YneepvlWQ/default.jpg",
               "width": 120,
               "height": 90
             },
             "medium": {
-              "url": "https://i.ytimg.com/vi/9QYAjqvax6g/mqdefault.jpg",
+              "url": "https://i.ytimg.com/vi/86YneepvlWQ/mqdefault.jpg",
               "width": 320,
               "height": 180
             },
             "high": {
-              "url": "https://i.ytimg.com/vi/9QYAjqvax6g/hqdefault.jpg",
+              "url": "https://i.ytimg.com/vi/86YneepvlWQ/hqdefault.jpg",
               "width": 480,
               "height": 360
             },
             "standard": {
-              "url": "https://i.ytimg.com/vi/9QYAjqvax6g/sddefault.jpg",
+              "url": "https://i.ytimg.com/vi/86YneepvlWQ/sddefault.jpg",
               "width": 640,
               "height": 480
             },
             "maxres": {
-              "url": "https://i.ytimg.com/vi/9QYAjqvax6g/maxresdefault.jpg",
+              "url": "https://i.ytimg.com/vi/86YneepvlWQ/maxresdefault.jpg",
               "width": 1280,
               "height": 720
             }
