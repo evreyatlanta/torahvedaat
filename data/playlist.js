@@ -12,6 +12,19 @@
         "items": [],
         "children": [
           {
+            "id": "PLEgt33pssVXM",
+            "title": "[RU] Зоар Микец: тревожный сон фараона",
+            "tags": [
+              "torah",
+              "rbari"
+            ],
+            "items": [
+              "xBW3rfRafEI",
+              "pRwBiaHQqV0"
+            ],
+            "children": []
+          },
+          {
             "id": "PLdTk_jEHHUMI",
             "title": "[RU] Зоар Ваишлах — Борьба в ночи: от страха к имени Исраэль | Рав Элиягу Бари",
             "tags": [
@@ -573,6 +586,8 @@
               "rbari"
             ],
             "items": [
+              "xBW3rfRafEI",
+              "pRwBiaHQqV0",
               "86YneepvlWQ",
               "Obexk-jFGq4",
               "zbrX06rcUok",
@@ -724,6 +739,8 @@
               "rbari"
             ],
             "items": [
+              "xBW3rfRafEI",
+              "pRwBiaHQqV0",
               "Obexk-jFGq4",
               "zbrX06rcUok",
               "9QYAjqvax6g",

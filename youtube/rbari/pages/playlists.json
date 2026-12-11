@@ -1,13 +1,63 @@
 [
   {
     "kind": "youtube#playlistListResponse",
-    "etag": "6cxyZcbRMP2V7Ns8Rx94VK7kTyw",
+    "etag": "M1KIrwl2dmVI9sa0Ke7SsvHggFY",
     "nextPageToken": "CDIQAA",
     "pageInfo": {
-      "totalResults": 118,
+      "totalResults": 119,
       "resultsPerPage": 50
     },
     "items": [
+      {
+        "kind": "youtube#playlist",
+        "etag": "MlIS31ZdwBuyrTETZatEkFXJ_tQ",
+        "id": "PLEgt33pssVXM",
+        "snippet": {
+          "publishedAt": "2026-12-11T02:27:46.624187326Z",
+          "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+          "title": "[RU] Зоар Микец: тревожный сон фараона",
+          "description": "Урок Рава Элиягу Бари по Зоару Микец §§27–31: сны правителей, поиски понимания и ответственность за слова.\n\nЗоар, Зоар Микец, Микец, Зоар на русском, рав Элиягу Бари, сон фараона, сны в Торе, толкование снов, Йосеф, фараон и Йосеф, Невухаднецар, еврейская мудрость, изучение Торы, недельная глава Микец, Зоар урок, еврейская традиция, духовный поиск, тревога и понимание, мудрость Торы, каббала, еврейские книги, толкование Торы, история Йосефа, фараон сновидение, египетские мудрецы, ответственность за слова, как найти понимание, еврейские уроки, смысл сна, путь к пониманию, Рав Бари",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/xBW3rfRafEI/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/xBW3rfRafEI/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/xBW3rfRafEI/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/xBW3rfRafEI/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/xBW3rfRafEI/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Rabbi Eliyahu Bari",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "[RU] Зоар Микец: тревожный сон фараона",
+            "description": "Урок Рава Элиягу Бари по Зоару Микец §§27–31: сны правителей, поиски понимания и ответственность за слова.\n\nЗоар, Зоар Микец, Микец, Зоар на русском, рав Элиягу Бари, сон фараона, сны в Торе, толкование снов, Йосеф, фараон и Йосеф, Невухаднецар, еврейская мудрость, изучение Торы, недельная глава Микец, Зоар урок, еврейская традиция, духовный поиск, тревога и понимание, мудрость Торы, каббала, еврейские книги, толкование Торы, история Йосефа, фараон сновидение, египетские мудрецы, ответственность за слова, как найти понимание, еврейские уроки, смысл сна, путь к пониманию, Рав Бари"
+          }
+        },
+        "status": {
+          "privacyStatus": "public"
+        },
+        "contentDetails": {
+          "itemCount": 2
+        }
+      },
       {
         "kind": "youtube#playlist",
         "etag": "0VwcEjZI7QFbeE0fFrXVC2nHc7M",
@@ -2359,7 +2409,7 @@
       },
       {
         "kind": "youtube#playlist",
-        "etag": "GkYgBOPmn9pDZ1rVHzj103lK9MA",
+        "etag": "uIIACcNjqxVmLO7vflNouyYXyMw",
         "id": "PLEpXRTckw6gw",
         "snippet": {
           "publishedAt": "2026-06-15T23:04:55.990129Z",
@@ -2404,7 +2454,7 @@
           "privacyStatus": "public"
         },
         "contentDetails": {
-          "itemCount": 120
+          "itemCount": 122
         }
       },
       {
@@ -2456,10 +2506,22 @@
         "contentDetails": {
           "itemCount": 9
         }
-      },
+      }
+    ]
+  },
+  {
+    "kind": "youtube#playlistListResponse",
+    "etag": "zj7ggtVaux37rPMr0z8FeJHW-hM",
+    "nextPageToken": "CGQQAA",
+    "prevPageToken": "CDIQAQ",
+    "pageInfo": {
+      "totalResults": 119,
+      "resultsPerPage": 50
+    },
+    "items": [
       {
         "kind": "youtube#playlist",
-        "etag": "UcduNrF4IIZZ59iXTcjN8az2CkM",
+        "etag": "BoBgqkNY76zeLoLDbJV3-o8g9mU",
         "id": "PLDKe3hTC3IludiafvzeX5e332vc69yG0T",
         "snippet": {
           "publishedAt": "2026-06-12T01:33:43.857992Z",
@@ -2504,21 +2566,9 @@
           "privacyStatus": "public"
         },
         "contentDetails": {
-          "itemCount": 66
+          "itemCount": 68
         }
-      }
-    ]
-  },
-  {
-    "kind": "youtube#playlistListResponse",
-    "etag": "jzjdjaoZEaqfUaZT3WotpZSoQi8",
-    "nextPageToken": "CGQQAA",
-    "prevPageToken": "CDIQAQ",
-    "pageInfo": {
-      "totalResults": 118,
-      "resultsPerPage": 50
-    },
-    "items": [
+      },
       {
         "kind": "youtube#playlist",
         "etag": "1dpy2W7FqeMl9ZB58YxW9Ek7D9s",
@@ -4968,7 +5018,18 @@
         "contentDetails": {
           "itemCount": 3
         }
-      },
+      }
+    ]
+  },
+  {
+    "kind": "youtube#playlistListResponse",
+    "etag": "Pop_wflNbGCBdQinKZ-0tKCXMcY",
+    "prevPageToken": "CGQQAQ",
+    "pageInfo": {
+      "totalResults": 119,
+      "resultsPerPage": 50
+    },
+    "items": [
       {
         "kind": "youtube#playlist",
         "etag": "ZgKgsayBCAxDfBJpatBBPVp6PTU",
@@ -5018,18 +5079,7 @@
         "contentDetails": {
           "itemCount": 3
         }
-      }
-    ]
-  },
-  {
-    "kind": "youtube#playlistListResponse",
-    "etag": "gk9nVjffTjOAjXg1EayRkWT7BR4",
-    "prevPageToken": "CGQQAQ",
-    "pageInfo": {
-      "totalResults": 118,
-      "resultsPerPage": 50
-    },
-    "items": [
+      },
       {
         "kind": "youtube#playlist",
         "etag": "ppV5_tl_zGJbxDNV-gGw5KNC7j8",

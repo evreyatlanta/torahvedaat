@@ -2,6 +2,168 @@
   {
     "playlist": {
       "kind": "youtube#playlist",
+      "etag": "MlIS31ZdwBuyrTETZatEkFXJ_tQ",
+      "id": "PLEgt33pssVXM",
+      "snippet": {
+        "publishedAt": "2026-12-11T02:27:46.624187326Z",
+        "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+        "title": "[RU] Зоар Микец: тревожный сон фараона",
+        "description": "Урок Рава Элиягу Бари по Зоару Микец §§27–31: сны правителей, поиски понимания и ответственность за слова.\n\nЗоар, Зоар Микец, Микец, Зоар на русском, рав Элиягу Бари, сон фараона, сны в Торе, толкование снов, Йосеф, фараон и Йосеф, Невухаднецар, еврейская мудрость, изучение Торы, недельная глава Микец, Зоар урок, еврейская традиция, духовный поиск, тревога и понимание, мудрость Торы, каббала, еврейские книги, толкование Торы, история Йосефа, фараон сновидение, египетские мудрецы, ответственность за слова, как найти понимание, еврейские уроки, смысл сна, путь к пониманию, Рав Бари",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/xBW3rfRafEI/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/xBW3rfRafEI/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/xBW3rfRafEI/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/xBW3rfRafEI/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/xBW3rfRafEI/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Rabbi Eliyahu Bari",
+        "defaultLanguage": "ru",
+        "localized": {
+          "title": "[RU] Зоар Микец: тревожный сон фараона",
+          "description": "Урок Рава Элиягу Бари по Зоару Микец §§27–31: сны правителей, поиски понимания и ответственность за слова.\n\nЗоар, Зоар Микец, Микец, Зоар на русском, рав Элиягу Бари, сон фараона, сны в Торе, толкование снов, Йосеф, фараон и Йосеф, Невухаднецар, еврейская мудрость, изучение Торы, недельная глава Микец, Зоар урок, еврейская традиция, духовный поиск, тревога и понимание, мудрость Торы, каббала, еврейские книги, толкование Торы, история Йосефа, фараон сновидение, египетские мудрецы, ответственность за слова, как найти понимание, еврейские уроки, смысл сна, путь к пониманию, Рав Бари"
+        }
+      },
+      "status": {
+        "privacyStatus": "public"
+      },
+      "contentDetails": {
+        "itemCount": 2
+      }
+    },
+    "items": [
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "u_bBFDLgMidG0Gs550pvUCQuBrw",
+        "id": "UExFZ3QzM3Bzc1ZYTS41NkI0NEY2RDEwNTU3Q0M2",
+        "snippet": {
+          "publishedAt": "2026-12-11T02:27:52Z",
+          "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+          "title": "Зоар Микец | Тревожный сон фараона: как найти понимание | Рав Элиягу Бари",
+          "description": "Почему сон фараона встревожил его, а египетские мудрецы не смогли объяснить увиденное? Рав Элиягу Бари разбирает Зоар Микец, раздел 3, пункты 27–31: сравнение фараона и Невухаднецара, неустойчивость духа и ответственность за толкование.\n\nУрок предлагает отличать факты от предположений, внимательно слушать и находить ответственный следующий шаг.",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/xBW3rfRafEI/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/xBW3rfRafEI/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/xBW3rfRafEI/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/xBW3rfRafEI/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/xBW3rfRafEI/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Rabbi Eliyahu Bari",
+          "playlistId": "PLEgt33pssVXM",
+          "position": 0,
+          "resourceId": {
+            "kind": "youtube#video",
+            "videoId": "xBW3rfRafEI"
+          },
+          "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+          "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
+        },
+        "contentDetails": {
+          "videoId": "xBW3rfRafEI",
+          "videoPublishedAt": "2026-12-11T02:29:24Z"
+        },
+        "status": {
+          "privacyStatus": "public"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "z6bxp64yrtUBxxPTv1Lp-IQ6894",
+        "id": "UExFZ3QzM3Bzc1ZYTS4yODlGNEE0NkRGMEEzMEQy",
+        "snippet": {
+          "publishedAt": "2026-12-11T02:32:38Z",
+          "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+          "title": "Зоар Микец: как жить, пока ждёшь ответа | Рав Элиягу Бари",
+          "description": "Как сохранить связь с жизнью, когда важный ответ ещё не пришёл? В этой полной сводной драше Рав Элиягу Бари разбирает первую главу Зоара Микец, §§ 1–9, с пояснениями комментария «Сулам».\n\nМы прослеживаем движение от тьмы к Древу жизни, от забвения к памятованию и реке мира. Почему суд, оторванный от милости, становится разрушительным? Как ежедневное учение Торы помогает увидеть целое? Что рассказ о Йосефе и виночерпии говорит об уверенности в человеческой помощи?\n\nВ уроке сохранены различия между словами Зоара, пояснениями «Сулам» и нашими жизненными примерами. Полные оригиналы цитируемых стихов сопровождаются переводом. Два года Йосефа не превращаются в обещание срока избавления для каждого человека.\n\nПрактический вопрос драши: какое доброе и посильное дело можно сделать сегодня, не откладывая всю жизнь до желанного ответа?\n\nИсточник: Зоар Микец, глава 1, §§ 1–9, предоставленные страницы 151–155. Это самостоятельная сводная драша; отдельные пять построчных уроков доступны в той же серии.",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/pRwBiaHQqV0/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/pRwBiaHQqV0/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/pRwBiaHQqV0/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/pRwBiaHQqV0/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/pRwBiaHQqV0/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Rabbi Eliyahu Bari",
+          "playlistId": "PLEgt33pssVXM",
+          "position": 1,
+          "resourceId": {
+            "kind": "youtube#video",
+            "videoId": "pRwBiaHQqV0"
+          },
+          "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+          "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
+        },
+        "contentDetails": {
+          "videoId": "pRwBiaHQqV0",
+          "videoPublishedAt": "2026-12-11T02:33:33Z"
+        },
+        "status": {
+          "privacyStatus": "public"
+        }
+      }
+    ]
+  },
+  {
+    "playlist": {
+      "kind": "youtube#playlist",
       "etag": "0VwcEjZI7QFbeE0fFrXVC2nHc7M",
       "id": "PLW_SQs60LLog",
       "snippet": {
@@ -20026,7 +20188,7 @@
   {
     "playlist": {
       "kind": "youtube#playlist",
-      "etag": "GkYgBOPmn9pDZ1rVHzj103lK9MA",
+      "etag": "uIIACcNjqxVmLO7vflNouyYXyMw",
       "id": "PLEpXRTckw6gw",
       "snippet": {
         "publishedAt": "2026-06-15T23:04:55.990129Z",
@@ -20071,7 +20233,7 @@
         "privacyStatus": "public"
       },
       "contentDetails": {
-        "itemCount": 120
+        "itemCount": 122
       }
     },
     "items": [
@@ -26565,6 +26727,114 @@
         "status": {
           "privacyStatus": "public"
         }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "1whyiYw-oQiqjKm6JbsdJuJ1eoM",
+        "id": "UExFcFhSVGNrdzZndy5BRUVCN0E0MzEwQzAwNjMy",
+        "snippet": {
+          "publishedAt": "2026-12-11T02:26:10Z",
+          "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+          "title": "Зоар Микец | Тревожный сон фараона: как найти понимание | Рав Элиягу Бари",
+          "description": "Почему сон фараона встревожил его, а египетские мудрецы не смогли объяснить увиденное? Рав Элиягу Бари разбирает Зоар Микец, раздел 3, пункты 27–31: сравнение фараона и Невухаднецара, неустойчивость духа и ответственность за толкование.\n\nУрок предлагает отличать факты от предположений, внимательно слушать и находить ответственный следующий шаг.",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/xBW3rfRafEI/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/xBW3rfRafEI/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/xBW3rfRafEI/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/xBW3rfRafEI/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/xBW3rfRafEI/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Rabbi Eliyahu Bari",
+          "playlistId": "PLEpXRTckw6gw",
+          "position": 120,
+          "resourceId": {
+            "kind": "youtube#video",
+            "videoId": "xBW3rfRafEI"
+          },
+          "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+          "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
+        },
+        "contentDetails": {
+          "videoId": "xBW3rfRafEI",
+          "videoPublishedAt": "2026-12-11T02:29:24Z"
+        },
+        "status": {
+          "privacyStatus": "public"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "4ZQlCCoPvu9Ci2JIqNTioG-c2gg",
+        "id": "UExFcFhSVGNrdzZndy5EODkyNDMzRkJBNkQ2NkMz",
+        "snippet": {
+          "publishedAt": "2026-12-11T02:32:38Z",
+          "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+          "title": "Зоар Микец: как жить, пока ждёшь ответа | Рав Элиягу Бари",
+          "description": "Как сохранить связь с жизнью, когда важный ответ ещё не пришёл? В этой полной сводной драше Рав Элиягу Бари разбирает первую главу Зоара Микец, §§ 1–9, с пояснениями комментария «Сулам».\n\nМы прослеживаем движение от тьмы к Древу жизни, от забвения к памятованию и реке мира. Почему суд, оторванный от милости, становится разрушительным? Как ежедневное учение Торы помогает увидеть целое? Что рассказ о Йосефе и виночерпии говорит об уверенности в человеческой помощи?\n\nВ уроке сохранены различия между словами Зоара, пояснениями «Сулам» и нашими жизненными примерами. Полные оригиналы цитируемых стихов сопровождаются переводом. Два года Йосефа не превращаются в обещание срока избавления для каждого человека.\n\nПрактический вопрос драши: какое доброе и посильное дело можно сделать сегодня, не откладывая всю жизнь до желанного ответа?\n\nИсточник: Зоар Микец, глава 1, §§ 1–9, предоставленные страницы 151–155. Это самостоятельная сводная драша; отдельные пять построчных уроков доступны в той же серии.",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/pRwBiaHQqV0/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/pRwBiaHQqV0/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/pRwBiaHQqV0/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/pRwBiaHQqV0/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/pRwBiaHQqV0/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Rabbi Eliyahu Bari",
+          "playlistId": "PLEpXRTckw6gw",
+          "position": 121,
+          "resourceId": {
+            "kind": "youtube#video",
+            "videoId": "pRwBiaHQqV0"
+          },
+          "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+          "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
+        },
+        "contentDetails": {
+          "videoId": "pRwBiaHQqV0",
+          "videoPublishedAt": "2026-12-11T02:33:33Z"
+        },
+        "status": {
+          "privacyStatus": "public"
+        }
       }
     ]
   },
@@ -27111,7 +27381,7 @@
   {
     "playlist": {
       "kind": "youtube#playlist",
-      "etag": "UcduNrF4IIZZ59iXTcjN8az2CkM",
+      "etag": "BoBgqkNY76zeLoLDbJV3-o8g9mU",
       "id": "PLDKe3hTC3IludiafvzeX5e332vc69yG0T",
       "snippet": {
         "publishedAt": "2026-06-12T01:33:43.857992Z",
@@ -27156,7 +27426,7 @@
         "privacyStatus": "public"
       },
       "contentDetails": {
-        "itemCount": 66
+        "itemCount": 68
       }
     },
     "items": [
@@ -30754,6 +31024,114 @@
         "contentDetails": {
           "videoId": "9QYAjqvax6g",
           "videoPublishedAt": "2026-12-04T02:59:00Z"
+        },
+        "status": {
+          "privacyStatus": "public"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "Q8wqufpQIHImIbQDRN0DYnf84b0",
+        "id": "UExES2UzaFRDM0lsdWRpYWZ2emVYNWUzMzJ2YzY5eUcwVC5ERkUyQTM0MzEwQjZCMTY5",
+        "snippet": {
+          "publishedAt": "2026-12-11T02:26:10Z",
+          "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+          "title": "Зоар Микец | Тревожный сон фараона: как найти понимание | Рав Элиягу Бари",
+          "description": "Почему сон фараона встревожил его, а египетские мудрецы не смогли объяснить увиденное? Рав Элиягу Бари разбирает Зоар Микец, раздел 3, пункты 27–31: сравнение фараона и Невухаднецара, неустойчивость духа и ответственность за толкование.\n\nУрок предлагает отличать факты от предположений, внимательно слушать и находить ответственный следующий шаг.",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/xBW3rfRafEI/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/xBW3rfRafEI/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/xBW3rfRafEI/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/xBW3rfRafEI/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/xBW3rfRafEI/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Rabbi Eliyahu Bari",
+          "playlistId": "PLDKe3hTC3IludiafvzeX5e332vc69yG0T",
+          "position": 66,
+          "resourceId": {
+            "kind": "youtube#video",
+            "videoId": "xBW3rfRafEI"
+          },
+          "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+          "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
+        },
+        "contentDetails": {
+          "videoId": "xBW3rfRafEI",
+          "videoPublishedAt": "2026-12-11T02:29:24Z"
+        },
+        "status": {
+          "privacyStatus": "public"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "Khewm3TKCp-zY925MSQ6DRR6e3Q",
+        "id": "UExES2UzaFRDM0lsdWRpYWZ2emVYNWUzMzJ2YzY5eUcwVC4xM0YyM0RDNDE4REQ1NDA0",
+        "snippet": {
+          "publishedAt": "2026-12-11T02:32:38Z",
+          "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+          "title": "Зоар Микец: как жить, пока ждёшь ответа | Рав Элиягу Бари",
+          "description": "Как сохранить связь с жизнью, когда важный ответ ещё не пришёл? В этой полной сводной драше Рав Элиягу Бари разбирает первую главу Зоара Микец, §§ 1–9, с пояснениями комментария «Сулам».\n\nМы прослеживаем движение от тьмы к Древу жизни, от забвения к памятованию и реке мира. Почему суд, оторванный от милости, становится разрушительным? Как ежедневное учение Торы помогает увидеть целое? Что рассказ о Йосефе и виночерпии говорит об уверенности в человеческой помощи?\n\nВ уроке сохранены различия между словами Зоара, пояснениями «Сулам» и нашими жизненными примерами. Полные оригиналы цитируемых стихов сопровождаются переводом. Два года Йосефа не превращаются в обещание срока избавления для каждого человека.\n\nПрактический вопрос драши: какое доброе и посильное дело можно сделать сегодня, не откладывая всю жизнь до желанного ответа?\n\nИсточник: Зоар Микец, глава 1, §§ 1–9, предоставленные страницы 151–155. Это самостоятельная сводная драша; отдельные пять построчных уроков доступны в той же серии.",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/pRwBiaHQqV0/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/pRwBiaHQqV0/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/pRwBiaHQqV0/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/pRwBiaHQqV0/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/pRwBiaHQqV0/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Rabbi Eliyahu Bari",
+          "playlistId": "PLDKe3hTC3IludiafvzeX5e332vc69yG0T",
+          "position": 67,
+          "resourceId": {
+            "kind": "youtube#video",
+            "videoId": "pRwBiaHQqV0"
+          },
+          "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+          "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
+        },
+        "contentDetails": {
+          "videoId": "pRwBiaHQqV0",
+          "videoPublishedAt": "2026-12-11T02:33:33Z"
         },
         "status": {
           "privacyStatus": "public"

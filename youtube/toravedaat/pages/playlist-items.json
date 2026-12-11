@@ -15124,7 +15124,7 @@
     "pages": [
       {
         "kind": "youtube#playlistItemListResponse",
-        "etag": "Eokck8skm8UXUxs9gCB1uQi0w5Y",
+        "etag": "O_h6ZWERlPYlP9dUTKEgDhwqYhA",
         "nextPageToken": "EAAaHlBUOkNESWlFRVkzUVRCR1F6RkJNa1l4TVVJME56VQ",
         "items": [
           {
@@ -16433,61 +16433,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "8gaTefOmzw8J1qvhSVj1TPEPyuc",
-            "id": "UExXMjhxR3hQbW1ib0NSM1RRN1AySjJNaml4RzNHTEZVRC4yQzk4QTA5QjkzMTFFOEI1",
-            "snippet": {
-              "publishedAt": "2023-05-21T15:30:59Z",
-              "channelId": "UCj-2E7hjKMb80oThCWjJ3Dw",
-              "title": "ХОТЯТ ЛИ КОЭНЫ ВОЙНЫ",
-              "description": "",
-              "thumbnails": {
-                "default": {
-                  "url": "https://i.ytimg.com/vi/9TkkXbCpUF0/default.jpg",
-                  "width": 120,
-                  "height": 90
-                },
-                "medium": {
-                  "url": "https://i.ytimg.com/vi/9TkkXbCpUF0/mqdefault.jpg",
-                  "width": 320,
-                  "height": 180
-                },
-                "high": {
-                  "url": "https://i.ytimg.com/vi/9TkkXbCpUF0/hqdefault.jpg",
-                  "width": 480,
-                  "height": 360
-                },
-                "standard": {
-                  "url": "https://i.ytimg.com/vi/9TkkXbCpUF0/sddefault.jpg",
-                  "width": 640,
-                  "height": 480
-                },
-                "maxres": {
-                  "url": "https://i.ytimg.com/vi/9TkkXbCpUF0/maxresdefault.jpg",
-                  "width": 1280,
-                  "height": 720
-                }
-              },
-              "channelTitle": "Тора ве-Даат",
-              "playlistId": "PLW28qGxPmmboCR3TQ7P2J2MjixG3GLFUD",
-              "position": 26,
-              "resourceId": {
-                "kind": "youtube#video",
-                "videoId": "9TkkXbCpUF0"
-              },
-              "videoOwnerChannelTitle": "Тора ве-Даат",
-              "videoOwnerChannelId": "UCj-2E7hjKMb80oThCWjJ3Dw"
-            },
-            "contentDetails": {
-              "videoId": "9TkkXbCpUF0",
-              "videoPublishedAt": "2018-04-03T11:58:22Z"
-            },
-            "status": {
-              "privacyStatus": "public"
-            }
-          },
-          {
-            "kind": "youtube#playlistItem",
-            "etag": "E_J8S-2tW1AXdMB_khVOX4ZbhBc",
+            "etag": "xxjouugIjOD8BiBthQ40ixvIouY",
             "id": "UExXMjhxR3hQbW1ib0NSM1RRN1AySjJNaml4RzNHTEZVRC41QTY1Q0UxMTVCODczNThE",
             "snippet": {
               "publishedAt": "2023-05-21T15:17:02Z",
@@ -16523,7 +16469,7 @@
               },
               "channelTitle": "Тора ве-Даат",
               "playlistId": "PLW28qGxPmmboCR3TQ7P2J2MjixG3GLFUD",
-              "position": 27,
+              "position": 26,
               "resourceId": {
                 "kind": "youtube#video",
                 "videoId": "AuyKGr8JCyY"
@@ -16534,6 +16480,60 @@
             "contentDetails": {
               "videoId": "AuyKGr8JCyY",
               "videoPublishedAt": "2018-12-10T16:33:35Z"
+            },
+            "status": {
+              "privacyStatus": "public"
+            }
+          },
+          {
+            "kind": "youtube#playlistItem",
+            "etag": "6QukO9x2g3m0q8oMAKsKk_uEinY",
+            "id": "UExXMjhxR3hQbW1ib0NSM1RRN1AySjJNaml4RzNHTEZVRC4yQzk4QTA5QjkzMTFFOEI1",
+            "snippet": {
+              "publishedAt": "2023-05-21T15:30:59Z",
+              "channelId": "UCj-2E7hjKMb80oThCWjJ3Dw",
+              "title": "ХОТЯТ ЛИ КОЭНЫ ВОЙНЫ",
+              "description": "",
+              "thumbnails": {
+                "default": {
+                  "url": "https://i.ytimg.com/vi/9TkkXbCpUF0/default.jpg",
+                  "width": 120,
+                  "height": 90
+                },
+                "medium": {
+                  "url": "https://i.ytimg.com/vi/9TkkXbCpUF0/mqdefault.jpg",
+                  "width": 320,
+                  "height": 180
+                },
+                "high": {
+                  "url": "https://i.ytimg.com/vi/9TkkXbCpUF0/hqdefault.jpg",
+                  "width": 480,
+                  "height": 360
+                },
+                "standard": {
+                  "url": "https://i.ytimg.com/vi/9TkkXbCpUF0/sddefault.jpg",
+                  "width": 640,
+                  "height": 480
+                },
+                "maxres": {
+                  "url": "https://i.ytimg.com/vi/9TkkXbCpUF0/maxresdefault.jpg",
+                  "width": 1280,
+                  "height": 720
+                }
+              },
+              "channelTitle": "Тора ве-Даат",
+              "playlistId": "PLW28qGxPmmboCR3TQ7P2J2MjixG3GLFUD",
+              "position": 27,
+              "resourceId": {
+                "kind": "youtube#video",
+                "videoId": "9TkkXbCpUF0"
+              },
+              "videoOwnerChannelTitle": "Тора ве-Даат",
+              "videoOwnerChannelId": "UCj-2E7hjKMb80oThCWjJ3Dw"
+            },
+            "contentDetails": {
+              "videoId": "9TkkXbCpUF0",
+              "videoPublishedAt": "2018-04-03T11:58:22Z"
             },
             "status": {
               "privacyStatus": "public"
@@ -16644,38 +16644,28 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "u633B8ORzgNGHduBiyaxznt-GZ0",
-            "id": "UExXMjhxR3hQbW1ib0NSM1RRN1AySjJNaml4RzNHTEZVRC5EQkE3RTJCQTJEQkFBQTcz",
+            "etag": "GKr_heW1dmVTY8sXXP-6fTJ8tWY",
+            "id": "UExXMjhxR3hQbW1ib0NSM1RRN1AySjJNaml4RzNHTEZVRC5GNjNDRDREMDQxOThCMDQ2",
             "snippet": {
-              "publishedAt": "2023-05-21T15:30:59Z",
+              "publishedAt": "2023-05-21T15:16:07Z",
               "channelId": "UCj-2E7hjKMb80oThCWjJ3Dw",
-              "title": "НА БИТВУ С ГРЕКАМИ ПОРА ОТПРАВИТЬСЯ",
-              "description": "Музыка М. Таривердиева, стихи М. Гутермана, исполняет И. Зельман. \n\nНа битву с греками пора отправиться,\nУже в кипящем масле пончик жарится,\nМука пшеничная, блины крахмальные,\nИ что мы делаем, И что мы делаем, И что мы делаем,\nМы зажигаем свечи ханукальные.\nНу а еще поётся песня грустная,\nПро то, как Б-г прощает нас без устали.\nНу что с евреями при этом станется?\nИсчезнет Персия, Исчезнет Греция, Исчезнут Римляне,\nИсчезнут все они - еврей останется!\nНачнут выпытывать вокруг бродящие:\nЗачем вам свечи, на окне стоящие?\nНавру с три короба, Пусть удивляются\nА что мы празднуем - их не касается.\nИ если с маслом опустела фляжечка,\nИ пригорюнился еврей-бедняжечка,\nМы не советуем ему печалиться,\nПусть масло кончится, но свет останется.\nИ не боимся в эти дни поправиться,\nИ будем кушать всё, что в масле жарится,\nМука пшеничная, блины крахмальные,\nИ что мы делаем, И что мы делаем, И что мы делаем,\nМы зажигаем свечи ханукальные.",
+              "title": "Ханукальное: Никого не видно в доме. муз. Таривердиева, сл. Гутермана",
+              "description": "",
               "thumbnails": {
                 "default": {
-                  "url": "https://i.ytimg.com/vi/cSjd3IIk3-8/default.jpg",
+                  "url": "https://i.ytimg.com/vi/4pczMwy3hQM/default.jpg",
                   "width": 120,
                   "height": 90
                 },
                 "medium": {
-                  "url": "https://i.ytimg.com/vi/cSjd3IIk3-8/mqdefault.jpg",
+                  "url": "https://i.ytimg.com/vi/4pczMwy3hQM/mqdefault.jpg",
                   "width": 320,
                   "height": 180
                 },
                 "high": {
-                  "url": "https://i.ytimg.com/vi/cSjd3IIk3-8/hqdefault.jpg",
+                  "url": "https://i.ytimg.com/vi/4pczMwy3hQM/hqdefault.jpg",
                   "width": 480,
                   "height": 360
-                },
-                "standard": {
-                  "url": "https://i.ytimg.com/vi/cSjd3IIk3-8/sddefault.jpg",
-                  "width": 640,
-                  "height": 480
-                },
-                "maxres": {
-                  "url": "https://i.ytimg.com/vi/cSjd3IIk3-8/maxresdefault.jpg",
-                  "width": 1280,
-                  "height": 720
                 }
               },
               "channelTitle": "Тора ве-Даат",
@@ -16683,14 +16673,14 @@
               "position": 30,
               "resourceId": {
                 "kind": "youtube#video",
-                "videoId": "cSjd3IIk3-8"
+                "videoId": "4pczMwy3hQM"
               },
               "videoOwnerChannelTitle": "Тора ве-Даат",
               "videoOwnerChannelId": "UCj-2E7hjKMb80oThCWjJ3Dw"
             },
             "contentDetails": {
-              "videoId": "cSjd3IIk3-8",
-              "videoPublishedAt": "2017-12-20T05:10:11Z"
+              "videoId": "4pczMwy3hQM",
+              "videoPublishedAt": "2023-10-24T21:51:52Z"
             },
             "status": {
               "privacyStatus": "public"
@@ -16752,28 +16742,38 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "2Ri2t83M0y58dHmZTiZQKgVfPBw",
-            "id": "UExXMjhxR3hQbW1ib0NSM1RRN1AySjJNaml4RzNHTEZVRC5GNjNDRDREMDQxOThCMDQ2",
+            "etag": "Y3Dpbj1-YBw7d59HpXFGaXfyv90",
+            "id": "UExXMjhxR3hQbW1ib0NSM1RRN1AySjJNaml4RzNHTEZVRC5EQkE3RTJCQTJEQkFBQTcz",
             "snippet": {
-              "publishedAt": "2023-05-21T15:16:07Z",
+              "publishedAt": "2023-05-21T15:30:59Z",
               "channelId": "UCj-2E7hjKMb80oThCWjJ3Dw",
-              "title": "Ханукальное: Никого не видно в доме. муз. Таривердиева, сл. Гутермана",
-              "description": "",
+              "title": "НА БИТВУ С ГРЕКАМИ ПОРА ОТПРАВИТЬСЯ",
+              "description": "Музыка М. Таривердиева, стихи М. Гутермана, исполняет И. Зельман. \n\nНа битву с греками пора отправиться,\nУже в кипящем масле пончик жарится,\nМука пшеничная, блины крахмальные,\nИ что мы делаем, И что мы делаем, И что мы делаем,\nМы зажигаем свечи ханукальные.\nНу а еще поётся песня грустная,\nПро то, как Б-г прощает нас без устали.\nНу что с евреями при этом станется?\nИсчезнет Персия, Исчезнет Греция, Исчезнут Римляне,\nИсчезнут все они - еврей останется!\nНачнут выпытывать вокруг бродящие:\nЗачем вам свечи, на окне стоящие?\nНавру с три короба, Пусть удивляются\nА что мы празднуем - их не касается.\nИ если с маслом опустела фляжечка,\nИ пригорюнился еврей-бедняжечка,\nМы не советуем ему печалиться,\nПусть масло кончится, но свет останется.\nИ не боимся в эти дни поправиться,\nИ будем кушать всё, что в масле жарится,\nМука пшеничная, блины крахмальные,\nИ что мы делаем, И что мы делаем, И что мы делаем,\nМы зажигаем свечи ханукальные.",
               "thumbnails": {
                 "default": {
-                  "url": "https://i.ytimg.com/vi/4pczMwy3hQM/default.jpg",
+                  "url": "https://i.ytimg.com/vi/cSjd3IIk3-8/default.jpg",
                   "width": 120,
                   "height": 90
                 },
                 "medium": {
-                  "url": "https://i.ytimg.com/vi/4pczMwy3hQM/mqdefault.jpg",
+                  "url": "https://i.ytimg.com/vi/cSjd3IIk3-8/mqdefault.jpg",
                   "width": 320,
                   "height": 180
                 },
                 "high": {
-                  "url": "https://i.ytimg.com/vi/4pczMwy3hQM/hqdefault.jpg",
+                  "url": "https://i.ytimg.com/vi/cSjd3IIk3-8/hqdefault.jpg",
                   "width": 480,
                   "height": 360
+                },
+                "standard": {
+                  "url": "https://i.ytimg.com/vi/cSjd3IIk3-8/sddefault.jpg",
+                  "width": 640,
+                  "height": 480
+                },
+                "maxres": {
+                  "url": "https://i.ytimg.com/vi/cSjd3IIk3-8/maxresdefault.jpg",
+                  "width": 1280,
+                  "height": 720
                 }
               },
               "channelTitle": "Тора ве-Даат",
@@ -16781,14 +16781,14 @@
               "position": 32,
               "resourceId": {
                 "kind": "youtube#video",
-                "videoId": "4pczMwy3hQM"
+                "videoId": "cSjd3IIk3-8"
               },
               "videoOwnerChannelTitle": "Тора ве-Даат",
               "videoOwnerChannelId": "UCj-2E7hjKMb80oThCWjJ3Dw"
             },
             "contentDetails": {
-              "videoId": "4pczMwy3hQM",
-              "videoPublishedAt": "2023-10-24T21:51:52Z"
+              "videoId": "cSjd3IIk3-8",
+              "videoPublishedAt": "2017-12-20T05:10:11Z"
             },
             "status": {
               "privacyStatus": "public"
@@ -17458,164 +17458,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "pyZSQQM8Fg0O6y8WQah6ViBTrwI",
-            "id": "UExXMjhxR3hQbW1ib0NSM1RRN1AySjJNaml4RzNHTEZVRC42RDgxQ0M2OUIwREZCNjZF",
-            "snippet": {
-              "publishedAt": "2023-12-14T02:12:36Z",
-              "channelId": "UCj-2E7hjKMb80oThCWjJ3Dw",
-              "title": "\"ПОДБЕРУ МУЗЫКУ\" - премьера!",
-              "description": "Музыка Р. Паулса, стихи М. Гутермана - \n\"ПОДБЕРУ МУЗЫКУ\"\n(поёт и играет р. И. Зельман)\n\nЯ раввин в нашем городке,\nТору я день за днём учу.\nИногда сбоку на листке\nНотный стан от руки черчу.\nПодберу музыку к псалмам\nИ к царям и к пророчествам,\nПодберу музыку к слезам,\nЧто никак не закончатся!\nЭту музыку спою Творцу,\nСреди многих выбравшему нас,\nПод Его мы музыку танцуем\nКаждый день, каждый час!\nЗа окном чей-то новый флаг,\nЯ молчу - сердце берегу.\nЕсли вновь власть захватит враг -\nПодберу музыку к врагу.\nЭту музыку спою Творцу,\nДля работы выбравшему нас,\nПод Его мы музыку танцуем\nКаждый день, каждый час!\nПодберу музыку к стране,\nИсчезающей, словно сон.\nПодберу музыку к семье,\nЧтобы с ней пелось в унисон.\nМир непрост, но другого нет.\nЯ пою и учусь тому,\nЧтоб однажды на склоне лет\nПодобрать музыку к нему.",
-              "thumbnails": {
-                "default": {
-                  "url": "https://i.ytimg.com/vi/mp0wtxW5rDg/default.jpg",
-                  "width": 120,
-                  "height": 90
-                },
-                "medium": {
-                  "url": "https://i.ytimg.com/vi/mp0wtxW5rDg/mqdefault.jpg",
-                  "width": 320,
-                  "height": 180
-                },
-                "high": {
-                  "url": "https://i.ytimg.com/vi/mp0wtxW5rDg/hqdefault.jpg",
-                  "width": 480,
-                  "height": 360
-                },
-                "standard": {
-                  "url": "https://i.ytimg.com/vi/mp0wtxW5rDg/sddefault.jpg",
-                  "width": 640,
-                  "height": 480
-                },
-                "maxres": {
-                  "url": "https://i.ytimg.com/vi/mp0wtxW5rDg/maxresdefault.jpg",
-                  "width": 1280,
-                  "height": 720
-                }
-              },
-              "channelTitle": "Тора ве-Даат",
-              "playlistId": "PLW28qGxPmmboCR3TQ7P2J2MjixG3GLFUD",
-              "position": 46,
-              "resourceId": {
-                "kind": "youtube#video",
-                "videoId": "mp0wtxW5rDg"
-              },
-              "videoOwnerChannelTitle": "Тора ве-Даат",
-              "videoOwnerChannelId": "UCj-2E7hjKMb80oThCWjJ3Dw"
-            },
-            "contentDetails": {
-              "videoId": "mp0wtxW5rDg",
-              "videoPublishedAt": "2020-07-02T16:12:15Z"
-            },
-            "status": {
-              "privacyStatus": "public"
-            }
-          },
-          {
-            "kind": "youtube#playlistItem",
-            "etag": "qxgdxWwCakcCw-tNX8v3O5WWttg",
-            "id": "UExXMjhxR3hQbW1ib0NSM1RRN1AySjJNaml4RzNHTEZVRC5ENDU4Q0M4RDExNzM1Mjcy",
-            "snippet": {
-              "publishedAt": "2023-05-21T15:17:48Z",
-              "channelId": "UCj-2E7hjKMb80oThCWjJ3Dw",
-              "title": "Не секрет, что еврей забывает про Б-га...",
-              "description": "I\n\nНе секрет, что еврей забывает про Б-га,\nЕсли сытно и сладко живет.  \nИ поэтому мы всё бредем по дорогам,\nХоть и знаем, конечно, какой мы народ... \n\nприпев:\nПод громкое трубление,\nПод мертвых воскрешение,\nИ под левитов пение\nОднажды на заре\nУвидим Храм на маленькой,\nАрабами измочаленной,\nРазвалинами заваленной, \nНа Храмовой Горе.\n\nII\n\nНе секрет, что галут не придумали люди,\nсам Вс-вышний придумал галут,\nИ поэтому мы торопиться не будем,\nНо вернемся немедля, когда позовут\n\nприпев:\nПод громкое трубление, \nПод мертвых воскрешение,\nИ под левитов пение\nПридет и победит\nОбычный царь для маленького\nДревнего Израиля,\nВеликого Израиля\nМашиах бен Давид\n\n\nIII\n\nНе секрет, что забот у еврея немало,\nНо взгляните с другой стороны:\nВедь однажды все те, кто дойдут до финала\nНа торжественный ужин будут приглашены.\n\nприпев:\nПод громкое трубление, \nПод мертвых воскрешение,\nИ под левитов пение \nАшем посадит нас\nВ большой шалаш для маленькой\nДля праведной такой компании\nДля скромной такой компании\nВ огромный такой шалаш.\n\nАх, было б только с кем!\nАх, было б только с кем!\nАх, было б только с кем сидеть в сукке!",
-              "thumbnails": {
-                "default": {
-                  "url": "https://i.ytimg.com/vi/yidXzOXUDnQ/default.jpg",
-                  "width": 120,
-                  "height": 90
-                },
-                "medium": {
-                  "url": "https://i.ytimg.com/vi/yidXzOXUDnQ/mqdefault.jpg",
-                  "width": 320,
-                  "height": 180
-                },
-                "high": {
-                  "url": "https://i.ytimg.com/vi/yidXzOXUDnQ/hqdefault.jpg",
-                  "width": 480,
-                  "height": 360
-                },
-                "standard": {
-                  "url": "https://i.ytimg.com/vi/yidXzOXUDnQ/sddefault.jpg",
-                  "width": 640,
-                  "height": 480
-                }
-              },
-              "channelTitle": "Тора ве-Даат",
-              "playlistId": "PLW28qGxPmmboCR3TQ7P2J2MjixG3GLFUD",
-              "position": 47,
-              "resourceId": {
-                "kind": "youtube#video",
-                "videoId": "yidXzOXUDnQ"
-              },
-              "videoOwnerChannelTitle": "Тора ве-Даат",
-              "videoOwnerChannelId": "UCj-2E7hjKMb80oThCWjJ3Dw"
-            },
-            "contentDetails": {
-              "videoId": "yidXzOXUDnQ",
-              "videoPublishedAt": "2013-09-25T03:58:58Z"
-            },
-            "status": {
-              "privacyStatus": "public"
-            }
-          },
-          {
-            "kind": "youtube#playlistItem",
-            "etag": "OaTTe9hbMHbRQapJ4Gr23baq2hg",
-            "id": "UExXMjhxR3hQbW1ib0NSM1RRN1AySjJNaml4RzNHTEZVRC44M0Q5MzQ0QTcwQzFDMjc5",
-            "snippet": {
-              "publishedAt": "2023-12-14T02:08:27Z",
-              "channelId": "UCj-2E7hjKMb80oThCWjJ3Dw",
-              "title": "КОЭНЫ привередливые)",
-              "description": "ХАНУКАЛЬНАЯ ПРЕМЬЕРА!!!\n\n\"КОЭНЫ привередливые\"!!!\n\nМузыка В. Высоцкого, стихи М. Гутермана,\nпоёт р. И. Зельман, аккомпанирует М. Стрижевский.\n\nВ Старом Городе, где время, будто камень, застывает,\nНаблюдаю я, как греков убивают Хашмонаи...\nЧто-то воздуху мне мало, ветер пью, туман глотаю,\nЧую с гибельным восторгом: наши снова побеждают!\nЧуть помедленнее, КОЭНЫ, чуть помедленнее!\nНе спешите к войне привыкать!..\nНо что-то КОЭНЫ попались привередливые:\nИм бы в Храме стоять, не мечами махать!\nЯ в Шофар протрублю, я псалом допою,\nКаждый делать обязан работу свою...\n\nСгинут греки, их пушинкой ураган сметёт с ладони,\nИ менора в нашем Храме засияет новым утром...\nВы судить других евреев не спешите, наши КОЭНЫ,\nХоть немного проявите милосердие к кому-то!\nЧуть помедленнее КОЭНЫ, чуть помедленнее!\nНе к лицу вам держать кнут и плеть!..\nНо что-то КОЭНЫ попались привередливые,\nКто дожить не успел, не раскается впредь...\nЯ в Шофар протрублю, я псалом допою,\nКаждый делать обязан работу свою...\n\nВсе успеют, в гости к Богу не бывает опозданий,\nТак что ж там ангелы поют такими злыми голосами?\nИли это хор левитов весь зашёлся от рыданий,\nУмоляет, чтоб КОЭНЫ не пытались править сами.\nЧуть помедленнее КОЭНЫ, чуть помедленнее,\nНе желайте вы царских корон!..\nНо что-то КОЭНЫ попались привередливые,\nИ к Давиду на трон лезут с разных сторон.\nЯ в Шофар протрублю, я псалом допою,\nЧтоб хоть кто-то работу доделал свою...",
-              "thumbnails": {
-                "default": {
-                  "url": "https://i.ytimg.com/vi/WkumO9eXpAg/default.jpg",
-                  "width": 120,
-                  "height": 90
-                },
-                "medium": {
-                  "url": "https://i.ytimg.com/vi/WkumO9eXpAg/mqdefault.jpg",
-                  "width": 320,
-                  "height": 180
-                },
-                "high": {
-                  "url": "https://i.ytimg.com/vi/WkumO9eXpAg/hqdefault.jpg",
-                  "width": 480,
-                  "height": 360
-                },
-                "standard": {
-                  "url": "https://i.ytimg.com/vi/WkumO9eXpAg/sddefault.jpg",
-                  "width": 640,
-                  "height": 480
-                },
-                "maxres": {
-                  "url": "https://i.ytimg.com/vi/WkumO9eXpAg/maxresdefault.jpg",
-                  "width": 1280,
-                  "height": 720
-                }
-              },
-              "channelTitle": "Тора ве-Даат",
-              "playlistId": "PLW28qGxPmmboCR3TQ7P2J2MjixG3GLFUD",
-              "position": 48,
-              "resourceId": {
-                "kind": "youtube#video",
-                "videoId": "WkumO9eXpAg"
-              },
-              "videoOwnerChannelTitle": "Тора ве-Даат",
-              "videoOwnerChannelId": "UCj-2E7hjKMb80oThCWjJ3Dw"
-            },
-            "contentDetails": {
-              "videoId": "WkumO9eXpAg",
-              "videoPublishedAt": "2021-11-28T21:20:33Z"
-            },
-            "status": {
-              "privacyStatus": "public"
-            }
-          },
-          {
-            "kind": "youtube#playlistItem",
-            "etag": "JpN-baJ0kEBt4EXi8_hmWLNm_ec",
+            "etag": "QBOjEUNdRAPK1FUMsL3ngENPFtM",
             "id": "UExXMjhxR3hQbW1ib0NSM1RRN1AySjJNaml4RzNHTEZVRC4zNEMzQ0FDREY1MkE1RkQ1",
             "snippet": {
               "publishedAt": "2023-12-14T02:05:50Z",
@@ -17651,7 +17494,7 @@
               },
               "channelTitle": "Тора ве-Даат",
               "playlistId": "PLW28qGxPmmboCR3TQ7P2J2MjixG3GLFUD",
-              "position": 49,
+              "position": 46,
               "resourceId": {
                 "kind": "youtube#video",
                 "videoId": "vzTJZYz7xns"
@@ -17666,6 +17509,163 @@
             "status": {
               "privacyStatus": "public"
             }
+          },
+          {
+            "kind": "youtube#playlistItem",
+            "etag": "AaZknHhE7XUM22ReETaNHGttmWo",
+            "id": "UExXMjhxR3hQbW1ib0NSM1RRN1AySjJNaml4RzNHTEZVRC42RDgxQ0M2OUIwREZCNjZF",
+            "snippet": {
+              "publishedAt": "2023-12-14T02:12:36Z",
+              "channelId": "UCj-2E7hjKMb80oThCWjJ3Dw",
+              "title": "\"ПОДБЕРУ МУЗЫКУ\" - премьера!",
+              "description": "Музыка Р. Паулса, стихи М. Гутермана - \n\"ПОДБЕРУ МУЗЫКУ\"\n(поёт и играет р. И. Зельман)\n\nЯ раввин в нашем городке,\nТору я день за днём учу.\nИногда сбоку на листке\nНотный стан от руки черчу.\nПодберу музыку к псалмам\nИ к царям и к пророчествам,\nПодберу музыку к слезам,\nЧто никак не закончатся!\nЭту музыку спою Творцу,\nСреди многих выбравшему нас,\nПод Его мы музыку танцуем\nКаждый день, каждый час!\nЗа окном чей-то новый флаг,\nЯ молчу - сердце берегу.\nЕсли вновь власть захватит враг -\nПодберу музыку к врагу.\nЭту музыку спою Творцу,\nДля работы выбравшему нас,\nПод Его мы музыку танцуем\nКаждый день, каждый час!\nПодберу музыку к стране,\nИсчезающей, словно сон.\nПодберу музыку к семье,\nЧтобы с ней пелось в унисон.\nМир непрост, но другого нет.\nЯ пою и учусь тому,\nЧтоб однажды на склоне лет\nПодобрать музыку к нему.",
+              "thumbnails": {
+                "default": {
+                  "url": "https://i.ytimg.com/vi/mp0wtxW5rDg/default.jpg",
+                  "width": 120,
+                  "height": 90
+                },
+                "medium": {
+                  "url": "https://i.ytimg.com/vi/mp0wtxW5rDg/mqdefault.jpg",
+                  "width": 320,
+                  "height": 180
+                },
+                "high": {
+                  "url": "https://i.ytimg.com/vi/mp0wtxW5rDg/hqdefault.jpg",
+                  "width": 480,
+                  "height": 360
+                },
+                "standard": {
+                  "url": "https://i.ytimg.com/vi/mp0wtxW5rDg/sddefault.jpg",
+                  "width": 640,
+                  "height": 480
+                },
+                "maxres": {
+                  "url": "https://i.ytimg.com/vi/mp0wtxW5rDg/maxresdefault.jpg",
+                  "width": 1280,
+                  "height": 720
+                }
+              },
+              "channelTitle": "Тора ве-Даат",
+              "playlistId": "PLW28qGxPmmboCR3TQ7P2J2MjixG3GLFUD",
+              "position": 47,
+              "resourceId": {
+                "kind": "youtube#video",
+                "videoId": "mp0wtxW5rDg"
+              },
+              "videoOwnerChannelTitle": "Тора ве-Даат",
+              "videoOwnerChannelId": "UCj-2E7hjKMb80oThCWjJ3Dw"
+            },
+            "contentDetails": {
+              "videoId": "mp0wtxW5rDg",
+              "videoPublishedAt": "2020-07-02T16:12:15Z"
+            },
+            "status": {
+              "privacyStatus": "public"
+            }
+          },
+          {
+            "kind": "youtube#playlistItem",
+            "etag": "P4LgUTiOrrBgcc7aV-EF7ieczAI",
+            "id": "UExXMjhxR3hQbW1ib0NSM1RRN1AySjJNaml4RzNHTEZVRC5ENDU4Q0M4RDExNzM1Mjcy",
+            "snippet": {
+              "publishedAt": "2023-05-21T15:17:48Z",
+              "channelId": "UCj-2E7hjKMb80oThCWjJ3Dw",
+              "title": "Не секрет, что еврей забывает про Б-га...",
+              "description": "I\n\nНе секрет, что еврей забывает про Б-га,\nЕсли сытно и сладко живет.  \nИ поэтому мы всё бредем по дорогам,\nХоть и знаем, конечно, какой мы народ... \n\nприпев:\nПод громкое трубление,\nПод мертвых воскрешение,\nИ под левитов пение\nОднажды на заре\nУвидим Храм на маленькой,\nАрабами измочаленной,\nРазвалинами заваленной, \nНа Храмовой Горе.\n\nII\n\nНе секрет, что галут не придумали люди,\nсам Вс-вышний придумал галут,\nИ поэтому мы торопиться не будем,\nНо вернемся немедля, когда позовут\n\nприпев:\nПод громкое трубление, \nПод мертвых воскрешение,\nИ под левитов пение\nПридет и победит\nОбычный царь для маленького\nДревнего Израиля,\nВеликого Израиля\nМашиах бен Давид\n\n\nIII\n\nНе секрет, что забот у еврея немало,\nНо взгляните с другой стороны:\nВедь однажды все те, кто дойдут до финала\nНа торжественный ужин будут приглашены.\n\nприпев:\nПод громкое трубление, \nПод мертвых воскрешение,\nИ под левитов пение \nАшем посадит нас\nВ большой шалаш для маленькой\nДля праведной такой компании\nДля скромной такой компании\nВ огромный такой шалаш.\n\nАх, было б только с кем!\nАх, было б только с кем!\nАх, было б только с кем сидеть в сукке!",
+              "thumbnails": {
+                "default": {
+                  "url": "https://i.ytimg.com/vi/yidXzOXUDnQ/default.jpg",
+                  "width": 120,
+                  "height": 90
+                },
+                "medium": {
+                  "url": "https://i.ytimg.com/vi/yidXzOXUDnQ/mqdefault.jpg",
+                  "width": 320,
+                  "height": 180
+                },
+                "high": {
+                  "url": "https://i.ytimg.com/vi/yidXzOXUDnQ/hqdefault.jpg",
+                  "width": 480,
+                  "height": 360
+                },
+                "standard": {
+                  "url": "https://i.ytimg.com/vi/yidXzOXUDnQ/sddefault.jpg",
+                  "width": 640,
+                  "height": 480
+                }
+              },
+              "channelTitle": "Тора ве-Даат",
+              "playlistId": "PLW28qGxPmmboCR3TQ7P2J2MjixG3GLFUD",
+              "position": 48,
+              "resourceId": {
+                "kind": "youtube#video",
+                "videoId": "yidXzOXUDnQ"
+              },
+              "videoOwnerChannelTitle": "Тора ве-Даат",
+              "videoOwnerChannelId": "UCj-2E7hjKMb80oThCWjJ3Dw"
+            },
+            "contentDetails": {
+              "videoId": "yidXzOXUDnQ",
+              "videoPublishedAt": "2013-09-25T03:58:58Z"
+            },
+            "status": {
+              "privacyStatus": "public"
+            }
+          },
+          {
+            "kind": "youtube#playlistItem",
+            "etag": "8QMuAWf0MgYGdIU4nzl-iTlNfEo",
+            "id": "UExXMjhxR3hQbW1ib0NSM1RRN1AySjJNaml4RzNHTEZVRC44M0Q5MzQ0QTcwQzFDMjc5",
+            "snippet": {
+              "publishedAt": "2023-12-14T02:08:27Z",
+              "channelId": "UCj-2E7hjKMb80oThCWjJ3Dw",
+              "title": "КОЭНЫ привередливые)",
+              "description": "ХАНУКАЛЬНАЯ ПРЕМЬЕРА!!!\n\n\"КОЭНЫ привередливые\"!!!\n\nМузыка В. Высоцкого, стихи М. Гутермана,\nпоёт р. И. Зельман, аккомпанирует М. Стрижевский.\n\nВ Старом Городе, где время, будто камень, застывает,\nНаблюдаю я, как греков убивают Хашмонаи...\nЧто-то воздуху мне мало, ветер пью, туман глотаю,\nЧую с гибельным восторгом: наши снова побеждают!\nЧуть помедленнее, КОЭНЫ, чуть помедленнее!\nНе спешите к войне привыкать!..\nНо что-то КОЭНЫ попались привередливые:\nИм бы в Храме стоять, не мечами махать!\nЯ в Шофар протрублю, я псалом допою,\nКаждый делать обязан работу свою...\n\nСгинут греки, их пушинкой ураган сметёт с ладони,\nИ менора в нашем Храме засияет новым утром...\nВы судить других евреев не спешите, наши КОЭНЫ,\nХоть немного проявите милосердие к кому-то!\nЧуть помедленнее КОЭНЫ, чуть помедленнее!\nНе к лицу вам держать кнут и плеть!..\nНо что-то КОЭНЫ попались привередливые,\nКто дожить не успел, не раскается впредь...\nЯ в Шофар протрублю, я псалом допою,\nКаждый делать обязан работу свою...\n\nВсе успеют, в гости к Богу не бывает опозданий,\nТак что ж там ангелы поют такими злыми голосами?\nИли это хор левитов весь зашёлся от рыданий,\nУмоляет, чтоб КОЭНЫ не пытались править сами.\nЧуть помедленнее КОЭНЫ, чуть помедленнее,\nНе желайте вы царских корон!..\nНо что-то КОЭНЫ попались привередливые,\nИ к Давиду на трон лезут с разных сторон.\nЯ в Шофар протрублю, я псалом допою,\nЧтоб хоть кто-то работу доделал свою...",
+              "thumbnails": {
+                "default": {
+                  "url": "https://i.ytimg.com/vi/WkumO9eXpAg/default.jpg",
+                  "width": 120,
+                  "height": 90
+                },
+                "medium": {
+                  "url": "https://i.ytimg.com/vi/WkumO9eXpAg/mqdefault.jpg",
+                  "width": 320,
+                  "height": 180
+                },
+                "high": {
+                  "url": "https://i.ytimg.com/vi/WkumO9eXpAg/hqdefault.jpg",
+                  "width": 480,
+                  "height": 360
+                },
+                "standard": {
+                  "url": "https://i.ytimg.com/vi/WkumO9eXpAg/sddefault.jpg",
+                  "width": 640,
+                  "height": 480
+                },
+                "maxres": {
+                  "url": "https://i.ytimg.com/vi/WkumO9eXpAg/maxresdefault.jpg",
+                  "width": 1280,
+                  "height": 720
+                }
+              },
+              "channelTitle": "Тора ве-Даат",
+              "playlistId": "PLW28qGxPmmboCR3TQ7P2J2MjixG3GLFUD",
+              "position": 49,
+              "resourceId": {
+                "kind": "youtube#video",
+                "videoId": "WkumO9eXpAg"
+              },
+              "videoOwnerChannelTitle": "Тора ве-Даат",
+              "videoOwnerChannelId": "UCj-2E7hjKMb80oThCWjJ3Dw"
+            },
+            "contentDetails": {
+              "videoId": "WkumO9eXpAg",
+              "videoPublishedAt": "2021-11-28T21:20:33Z"
+            },
+            "status": {
+              "privacyStatus": "public"
+            }
           }
         ],
         "pageInfo": {
@@ -17675,7 +17675,7 @@
       },
       {
         "kind": "youtube#playlistItemListResponse",
-        "etag": "8uv-mw898uJucebXX8YpbeDmOGM",
+        "etag": "n0MuLf37FDO7f4ahcania7WAJig",
         "prevPageToken": "EAEaHlBUOkNESWlFRVkzUVRCR1F6RkJNa1l4TVVJME56VQ",
         "items": [
           {
@@ -18092,7 +18092,51 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "TK2DU7UIx2FmfWj5klG8shNNzXg",
+            "etag": "qKplOVC7FyrusgkZWTLgpTMWWl0",
+            "id": "UExXMjhxR3hQbW1ib0NSM1RRN1AySjJNaml4RzNHTEZVRC5ENjI1QUI0MDI5NEQzODFE",
+            "snippet": {
+              "publishedAt": "2023-05-21T15:24:15Z",
+              "channelId": "UCj-2E7hjKMb80oThCWjJ3Dw",
+              "title": "\"Последнее чудо\" - ханукальная песня на музыку ДДТ, сл. М. Гутерман",
+              "description": "В последнее чудо войска Антиоха\nИсчезли с Земли и засыпаны пеплом,\nПрощальным костром догорала эпоха,\nИ мы наблюдали за тенью и светом.\nВ последнее чудо.\n\nЕврейская буря шутя разметала\nВсе то, что душило нас пыльною ночью,\nВсе то, что нам Тору учить не давало,\nВсе коэнским ветром разорвано в клочья.\nВ последнее чудо.\n\nАх, Матитьягу бен Йоханан, милый,\nНу что ж сыновьям ничего не сказали, \nО том, чтоб сражались и греков разбили,\nНо чтобы друг друга на трон не сажали.\nВ последнее чудо.\n\nЕврейское царство исчезло из вида\nОсталась стена и холодные камни,\nВы больше не вспомните дома Давида\nИ трона его не коснётесь руками.\n\nУходят цари и уходят пророки,\nИ их не вернуть, заколочены ставни.\nНо будет однажды тот миг недалёкий - \nМашиах придет и покажет, кто главный\nВ последнее чудо.",
+              "thumbnails": {
+                "default": {
+                  "url": "https://i.ytimg.com/vi/6PoatSNz29M/default.jpg",
+                  "width": 120,
+                  "height": 90
+                },
+                "medium": {
+                  "url": "https://i.ytimg.com/vi/6PoatSNz29M/mqdefault.jpg",
+                  "width": 320,
+                  "height": 180
+                },
+                "high": {
+                  "url": "https://i.ytimg.com/vi/6PoatSNz29M/hqdefault.jpg",
+                  "width": 480,
+                  "height": 360
+                }
+              },
+              "channelTitle": "Тора ве-Даат",
+              "playlistId": "PLW28qGxPmmboCR3TQ7P2J2MjixG3GLFUD",
+              "position": 58,
+              "resourceId": {
+                "kind": "youtube#video",
+                "videoId": "6PoatSNz29M"
+              },
+              "videoOwnerChannelTitle": "Тора ве-Даат",
+              "videoOwnerChannelId": "UCj-2E7hjKMb80oThCWjJ3Dw"
+            },
+            "contentDetails": {
+              "videoId": "6PoatSNz29M",
+              "videoPublishedAt": "2015-12-14T04:35:36Z"
+            },
+            "status": {
+              "privacyStatus": "public"
+            }
+          },
+          {
+            "kind": "youtube#playlistItem",
+            "etag": "aE778IqpLV9SL65r7yZSf02ro2g",
             "id": "UExXMjhxR3hQbW1ib0NSM1RRN1AySjJNaml4RzNHTEZVRC5BRDg1NUY1OTY2QzgzOEM0",
             "snippet": {
               "publishedAt": "2023-05-21T15:30:59Z",
@@ -18128,7 +18172,7 @@
               },
               "channelTitle": "Тора ве-Даат",
               "playlistId": "PLW28qGxPmmboCR3TQ7P2J2MjixG3GLFUD",
-              "position": 58,
+              "position": 59,
               "resourceId": {
                 "kind": "youtube#video",
                 "videoId": "SdPfCe95I2o"
@@ -18139,50 +18183,6 @@
             "contentDetails": {
               "videoId": "SdPfCe95I2o",
               "videoPublishedAt": "2017-05-15T04:05:06Z"
-            },
-            "status": {
-              "privacyStatus": "public"
-            }
-          },
-          {
-            "kind": "youtube#playlistItem",
-            "etag": "Dy1Z2MqEkYd6IrxJnepv4ZUWBgU",
-            "id": "UExXMjhxR3hQbW1ib0NSM1RRN1AySjJNaml4RzNHTEZVRC5ENjI1QUI0MDI5NEQzODFE",
-            "snippet": {
-              "publishedAt": "2023-05-21T15:24:15Z",
-              "channelId": "UCj-2E7hjKMb80oThCWjJ3Dw",
-              "title": "\"Последнее чудо\" - ханукальная песня на музыку ДДТ, сл. М. Гутерман",
-              "description": "В последнее чудо войска Антиоха\nИсчезли с Земли и засыпаны пеплом,\nПрощальным костром догорала эпоха,\nИ мы наблюдали за тенью и светом.\nВ последнее чудо.\n\nЕврейская буря шутя разметала\nВсе то, что душило нас пыльною ночью,\nВсе то, что нам Тору учить не давало,\nВсе коэнским ветром разорвано в клочья.\nВ последнее чудо.\n\nАх, Матитьягу бен Йоханан, милый,\nНу что ж сыновьям ничего не сказали, \nО том, чтоб сражались и греков разбили,\nНо чтобы друг друга на трон не сажали.\nВ последнее чудо.\n\nЕврейское царство исчезло из вида\nОсталась стена и холодные камни,\nВы больше не вспомните дома Давида\nИ трона его не коснётесь руками.\n\nУходят цари и уходят пророки,\nИ их не вернуть, заколочены ставни.\nНо будет однажды тот миг недалёкий - \nМашиах придет и покажет, кто главный\nВ последнее чудо.",
-              "thumbnails": {
-                "default": {
-                  "url": "https://i.ytimg.com/vi/6PoatSNz29M/default.jpg",
-                  "width": 120,
-                  "height": 90
-                },
-                "medium": {
-                  "url": "https://i.ytimg.com/vi/6PoatSNz29M/mqdefault.jpg",
-                  "width": 320,
-                  "height": 180
-                },
-                "high": {
-                  "url": "https://i.ytimg.com/vi/6PoatSNz29M/hqdefault.jpg",
-                  "width": 480,
-                  "height": 360
-                }
-              },
-              "channelTitle": "Тора ве-Даат",
-              "playlistId": "PLW28qGxPmmboCR3TQ7P2J2MjixG3GLFUD",
-              "position": 59,
-              "resourceId": {
-                "kind": "youtube#video",
-                "videoId": "6PoatSNz29M"
-              },
-              "videoOwnerChannelTitle": "Тора ве-Даат",
-              "videoOwnerChannelId": "UCj-2E7hjKMb80oThCWjJ3Dw"
-            },
-            "contentDetails": {
-              "videoId": "6PoatSNz29M",
-              "videoPublishedAt": "2015-12-14T04:35:36Z"
             },
             "status": {
               "privacyStatus": "public"
@@ -18641,7 +18641,51 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "I1OVCstM55mweBWpsxHiYVjSnFw",
+            "etag": "ytKDgWmfyb0dYgpX5Pixu0MuJdM",
+            "id": "UExXMjhxR3hQbW1ib0NSM1RRN1AySjJNaml4RzNHTEZVRC44NzQ1OTI1OUFFM0NFRTc5",
+            "snippet": {
+              "publishedAt": "2024-12-25T15:23:14Z",
+              "channelId": "UCj-2E7hjKMb80oThCWjJ3Dw",
+              "title": "Суфгания - песня-переделка",
+              "description": "музыка: Виктор Лебедев\nслова: Мордехай Гутерман\nпоёт: Мордехай Гутерман\n\n\n\nВ моем шкафу, азохн вей, возьму муки грамм двести. \nИ два яйца, азохн вей, взобью с мукою вместе.\nАзохн вей, суфгания, ещё добавлю дрожжи я,\nИ сахар, чтобы жизнь моя была сладка, как песня.\n\nЯ всё взобью, азохн вей, до однородной массы.\nИ тесту дам, азохн вей, как следует подняться.\nАзохн вей, суфгания, в рецепте этом вижу я,\nКак складки новые, друзья, на мой живот ложатся.\n\nРазрежу всё, азохн вей, на правильные части,\nЗажарю их, азохн вей, в кипящем жарком масле\nАзохн вей, суфгания, давайте праздновать, друзья.\nПока горит ханукия, съедим кусочек счастья.",
+              "thumbnails": {
+                "default": {
+                  "url": "https://i.ytimg.com/vi/Bm06xFu25PE/default.jpg",
+                  "width": 120,
+                  "height": 90
+                },
+                "medium": {
+                  "url": "https://i.ytimg.com/vi/Bm06xFu25PE/mqdefault.jpg",
+                  "width": 320,
+                  "height": 180
+                },
+                "high": {
+                  "url": "https://i.ytimg.com/vi/Bm06xFu25PE/hqdefault.jpg",
+                  "width": 480,
+                  "height": 360
+                }
+              },
+              "channelTitle": "Тора ве-Даат",
+              "playlistId": "PLW28qGxPmmboCR3TQ7P2J2MjixG3GLFUD",
+              "position": 69,
+              "resourceId": {
+                "kind": "youtube#video",
+                "videoId": "Bm06xFu25PE"
+              },
+              "videoOwnerChannelTitle": "Тора ве-Даат",
+              "videoOwnerChannelId": "UCj-2E7hjKMb80oThCWjJ3Dw"
+            },
+            "contentDetails": {
+              "videoId": "Bm06xFu25PE",
+              "videoPublishedAt": "2024-12-25T15:42:43Z"
+            },
+            "status": {
+              "privacyStatus": "public"
+            }
+          },
+          {
+            "kind": "youtube#playlistItem",
+            "etag": "x2TO3EobJvtPFlmh3IWQ_LUuZ-Q",
             "id": "UExXMjhxR3hQbW1ib0NSM1RRN1AySjJNaml4RzNHTEZVRC5BNzdEQzY0REQzQTEyN0U3",
             "snippet": {
               "publishedAt": "2023-05-21T15:30:59Z",
@@ -18667,7 +18711,7 @@
               },
               "channelTitle": "Тора ве-Даат",
               "playlistId": "PLW28qGxPmmboCR3TQ7P2J2MjixG3GLFUD",
-              "position": 69,
+              "position": 70,
               "resourceId": {
                 "kind": "youtube#video",
                 "videoId": "KNwY3HCKQXM"
@@ -18685,7 +18729,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "X-U7BP0opQCRSRPlKeOzmZhJe7E",
+            "etag": "bLWplgo0uU9owBfjfWEqE7OrAGY",
             "id": "UExXMjhxR3hQbW1ib0NSM1RRN1AySjJNaml4RzNHTEZVRC42NEZDNTU0RTRENDUzRjMz",
             "snippet": {
               "publishedAt": "2023-05-21T15:30:59Z",
@@ -18721,7 +18765,7 @@
               },
               "channelTitle": "Тора ве-Даат",
               "playlistId": "PLW28qGxPmmboCR3TQ7P2J2MjixG3GLFUD",
-              "position": 70,
+              "position": 71,
               "resourceId": {
                 "kind": "youtube#video",
                 "videoId": "pd7RWceuj-I"
@@ -18739,7 +18783,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "bW8IKouSG9mm8JUlKewm3sxaImM",
+            "etag": "xQT8v20sy7wCgW8UpJ1q0fayJ98",
             "id": "UExXMjhxR3hQbW1ib0NSM1RRN1AySjJNaml4RzNHTEZVRC4zMEQ1MEIyRTFGNzhDQzFB",
             "snippet": {
               "publishedAt": "2023-05-21T15:24:37Z",
@@ -18770,7 +18814,7 @@
               },
               "channelTitle": "Тора ве-Даат",
               "playlistId": "PLW28qGxPmmboCR3TQ7P2J2MjixG3GLFUD",
-              "position": 71,
+              "position": 72,
               "resourceId": {
                 "kind": "youtube#video",
                 "videoId": "EPSasoBghjo"
@@ -18781,50 +18825,6 @@
             "contentDetails": {
               "videoId": "EPSasoBghjo",
               "videoPublishedAt": "2014-12-22T04:21:17Z"
-            },
-            "status": {
-              "privacyStatus": "public"
-            }
-          },
-          {
-            "kind": "youtube#playlistItem",
-            "etag": "EfpxIEcGyVNqDEyEm75u6E1X5pM",
-            "id": "UExXMjhxR3hQbW1ib0NSM1RRN1AySjJNaml4RzNHTEZVRC44NzQ1OTI1OUFFM0NFRTc5",
-            "snippet": {
-              "publishedAt": "2024-12-25T15:23:14Z",
-              "channelId": "UCj-2E7hjKMb80oThCWjJ3Dw",
-              "title": "Суфгания - песня-переделка",
-              "description": "музыка: Виктор Лебедев\nслова: Мордехай Гутерман\nпоёт: Мордехай Гутерман\n\n\n\nВ моем шкафу, азохн вей, возьму муки грамм двести. \nИ два яйца, азохн вей, взобью с мукою вместе.\nАзохн вей, суфгания, ещё добавлю дрожжи я,\nИ сахар, чтобы жизнь моя была сладка, как песня.\n\nЯ всё взобью, азохн вей, до однородной массы.\nИ тесту дам, азохн вей, как следует подняться.\nАзохн вей, суфгания, в рецепте этом вижу я,\nКак складки новые, друзья, на мой живот ложатся.\n\nРазрежу всё, азохн вей, на правильные части,\nЗажарю их, азохн вей, в кипящем жарком масле\nАзохн вей, суфгания, давайте праздновать, друзья.\nПока горит ханукия, съедим кусочек счастья.",
-              "thumbnails": {
-                "default": {
-                  "url": "https://i.ytimg.com/vi/Bm06xFu25PE/default.jpg",
-                  "width": 120,
-                  "height": 90
-                },
-                "medium": {
-                  "url": "https://i.ytimg.com/vi/Bm06xFu25PE/mqdefault.jpg",
-                  "width": 320,
-                  "height": 180
-                },
-                "high": {
-                  "url": "https://i.ytimg.com/vi/Bm06xFu25PE/hqdefault.jpg",
-                  "width": 480,
-                  "height": 360
-                }
-              },
-              "channelTitle": "Тора ве-Даат",
-              "playlistId": "PLW28qGxPmmboCR3TQ7P2J2MjixG3GLFUD",
-              "position": 72,
-              "resourceId": {
-                "kind": "youtube#video",
-                "videoId": "Bm06xFu25PE"
-              },
-              "videoOwnerChannelTitle": "Тора ве-Даат",
-              "videoOwnerChannelId": "UCj-2E7hjKMb80oThCWjJ3Dw"
-            },
-            "contentDetails": {
-              "videoId": "Bm06xFu25PE",
-              "videoPublishedAt": "2024-12-25T15:42:43Z"
             },
             "status": {
               "privacyStatus": "public"
@@ -32861,7 +32861,7 @@
     "pages": [
       {
         "kind": "youtube#playlistItemListResponse",
-        "etag": "nSox2IQH8wabMHxEOOLAph7euBk",
+        "etag": "UgO_pd4_76Ey2W-cKj2zyv6aoJ0",
         "items": [
           {
             "kind": "youtube#playlistItem",
@@ -33346,7 +33346,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "SOVny0_zcaB76QUK_Fi7ITYOoXY",
+            "etag": "ThlemEH3uaJq8UzlzwWmn5ZPA4g",
             "id": "UExXMjhxR3hQbW1ickdpVmlyeDlRNE9FWGl6WHU3V1JYTi45ODRDNTg0QjA4NkFBNkQy",
             "snippet": {
               "publishedAt": "2019-09-12T01:33:42Z",
@@ -33778,7 +33778,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "Sd0gri0Sp52dTLjyxEKAfnfptIg",
+            "etag": "SZ9_kd1z7o-h0XHnvm2mJCcF7NY",
             "id": "UExXMjhxR3hQbW1ickdpVmlyeDlRNE9FWGl6WHU3V1JYTi5ENDU4Q0M4RDExNzM1Mjcy",
             "snippet": {
               "publishedAt": "2019-09-12T01:33:42Z",
@@ -51199,7 +51199,7 @@
     "pages": [
       {
         "kind": "youtube#playlistItemListResponse",
-        "etag": "29XW7iLFzihmzHUtUxULfIKjTdw",
+        "etag": "yLiqOL49ZMeELG4J8P9Po6kTsYE",
         "nextPageToken": "EAAaHlBUOkNESWlFRVJHUlRKQk16UXpNVEJDTmtJeE5qaw",
         "items": [
           {
@@ -53001,7 +53001,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "Biso0NK1PksSS7N0AErHwAsovjo",
+            "etag": "zdtbwWnBOXJrF3CcJ7HnVbAPUh4",
             "id": "UExXMjhxR3hQbW1ib1FjNUpZZ1hQUXJ6MHFGc0xyWWE1OS5CMEVBRUJERkUyNTBENTkz",
             "snippet": {
               "publishedAt": "2016-12-13T15:47:16Z",
@@ -71706,7 +71706,7 @@
     "pages": [
       {
         "kind": "youtube#playlistItemListResponse",
-        "etag": "6IgJ81ABfDf82nppPD3Oei9Irag",
+        "etag": "bhtEzD1lM3C-ROyFmKdcY9CGrUk",
         "nextPageToken": "EAAaHlBUOkNESWlFRE13UkRVd1FqSkZNVVkzT0VORE1VRQ",
         "items": [
           {
@@ -73486,7 +73486,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "E_YhIxQLWynD1U4VLKOWcMzPW9M",
+            "etag": "tgwnjGwmnp9upjRbxn06bZ8KYSw",
             "id": "UExXMjhxR3hQbW1ib3I2R2VPT3hYNGZFWHBTdnZ4N0lOdS40QzRDOEU0QUYwNUIxN0M1",
             "snippet": {
               "publishedAt": "2016-12-14T18:53:01Z",
@@ -75928,7 +75928,7 @@
     "pages": [
       {
         "kind": "youtube#playlistItemListResponse",
-        "etag": "fPJvzQFDJ8-6wsP6JaJ70BMjhPY",
+        "etag": "B8ajyTwDuNV5ncqbtliRGkbBHfk",
         "nextPageToken": "EAAaHlBUOkNESWlFRGhETlVaQlJUWkNNVFkwT0RFelF6Zw",
         "items": [
           {
@@ -75982,7 +75982,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "_C_JPJqx47hpwmjPZdVjPBL6gZM",
+            "etag": "z91KWdEzp0r8mb7XQQMAWRkXkno",
             "id": "UExXMjhxR3hQbW1icllTbkFEODgwTmNneXdCdkxxTVE3Yi4yODlGNEE0NkRGMEEzMEQy",
             "snippet": {
               "publishedAt": "2016-12-14T15:08:41Z",
@@ -76222,7 +76222,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "F1nObw-HKhElKB4NMLaEHeMpKdI",
+            "etag": "ljYXYtLmEmGCk0Bhtj2l3AGKCHM",
             "id": "UExXMjhxR3hQbW1icllTbkFEODgwTmNneXdCdkxxTVE3Yi41MzJCQjBCNDIyRkJDN0VD",
             "snippet": {
               "publishedAt": "2016-12-14T15:08:41Z",
@@ -78079,7 +78079,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "THnAleLfozqBDA9B-lZhLVFADh8",
+            "etag": "De0ZyQrI7jUdD1NyCa4JlxwUWic",
             "id": "UExXMjhxR3hQbW1icllTbkFEODgwTmNneXdCdkxxTVE3Yi41MzY4MzcwOUFFRUU3QzEx",
             "snippet": {
               "publishedAt": "2016-12-14T15:09:06Z",
@@ -78801,7 +78801,7 @@
     "pages": [
       {
         "kind": "youtube#playlistItemListResponse",
-        "etag": "WuSofcwZB5Bt7YJxaWj8VrNwuP0",
+        "etag": "ZhLkAIJZaiOIwFvZxYwcspjAsN8",
         "items": [
           {
             "kind": "youtube#playlistItem",
@@ -79172,7 +79172,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "_5YeHq7AOIrhZIIe6Fq1eRSIMPE",
+            "etag": "8b2eTRm5jQ_srmYuDT_niVY46PQ",
             "id": "UExXMjhxR3hQbW1icUNYRXBHVlBKT21kd1NmaDJaYnBrRC45NDk1REZENzhEMzU5MDQz",
             "snippet": {
               "publishedAt": "2016-12-14T15:09:57Z",
@@ -82977,7 +82977,7 @@
     "pages": [
       {
         "kind": "youtube#playlistItemListResponse",
-        "etag": "rCb7I3eU7WmuSlGKltUKpsub7vc",
+        "etag": "sPx8mq8vo1q86eSW4Euf3WNtwNg",
         "items": [
           {
             "kind": "youtube#playlistItem",
@@ -83172,7 +83172,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "9acqmsq2mwpOBpFjqgJIRxfm6lw",
+            "etag": "UN5XBxZZREdOeO3st8qsjsG_2cg",
             "id": "UExXMjhxR3hQbW1ib2hYSlEwV3YxRmM1ZFptdHczbVlSNi41MzJCQjBCNDIyRkJDN0VD",
             "snippet": {
               "publishedAt": "2014-11-21T02:48:00Z",
@@ -85711,7 +85711,7 @@
     "pages": [
       {
         "kind": "youtube#playlistItemListResponse",
-        "etag": "j6DRdcaGq3CbKVKuOteF2t5G-K8",
+        "etag": "Hhgh5uo5ZB4IZFtX90IML4P_WaM",
         "nextPageToken": "EAAaHlBUOkNESWlFRGs0TkVNMU9EUkNNRGcyUVVFMlJESQ",
         "items": [
           {
@@ -87159,7 +87159,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "uv6u1TCk3JL_Dz2jT4FtXKV6Vb8",
+            "etag": "ODjF4i0fg-xzz6A57ow0yA_jkN0",
             "id": "UExXMjhxR3hQbW1ib3ZRZ0tnVF9JYURTemRyeDZDYVhYLS40QTA3NTU2RkM1QzlCMzYx",
             "snippet": {
               "publishedAt": "2015-01-07T02:52:24Z",
@@ -90994,7 +90994,7 @@
       },
       {
         "kind": "youtube#playlistItemListResponse",
-        "etag": "GYYBMbrYTOfPS8ZqsxwmpWDFhTk",
+        "etag": "nEX5pNlUKczFC9hWwx5zofQwQzc",
         "nextPageToken": "EAAaH1BUOkNKWUJJaEEwTlRCR1JERTVNRGcyUTBORU9ESTQ",
         "prevPageToken": "EAEaHlBUOkNHUWlFRUpETlRCRVFqY3pPVEZDTjBFelFUUQ",
         "items": [
@@ -93042,7 +93042,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "_i6fnL6PJtqpNcUl0H9y81aNdEs",
+            "etag": "zRIucyCG5avtzRlPwhf2l_p3MWk",
             "id": "UExXMjhxR3hQbW1ib3ZRZ0tnVF9JYURTemRyeDZDYVhYLS5CRjBFOTUzQTE4Mjg3RUJF",
             "snippet": {
               "publishedAt": "2016-12-12T04:28:25Z",
@@ -96708,7 +96708,7 @@
     "pages": [
       {
         "kind": "youtube#playlistItemListResponse",
-        "etag": "0m7oboJqb7MJfCU8qGKo34_LJSA",
+        "etag": "sYHrGiwHEN_QTbvkqI-7G37zmHk",
         "items": [
           {
             "kind": "youtube#playlistItem",
@@ -97197,7 +97197,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "OVvGnLqVZzSM8L4Ull2v5SpvmPc",
+            "etag": "25BdNXfG9b5_beoRRdpEJ6EGkuI",
             "id": "UExXMjhxR3hQbW1iclktSy02SnE0SUhhOUxqdUthSXdraC40NzZCMERDMjVEN0RFRThB",
             "snippet": {
               "publishedAt": "2017-01-30T23:20:52Z",
@@ -97370,7 +97370,7 @@
     "pages": [
       {
         "kind": "youtube#playlistItemListResponse",
-        "etag": "m_ud6RcWszi84SAuqXMfKjisB6Q",
+        "etag": "P-vnk0dTCgFGYob1tWoT3JlpLX0",
         "items": [
           {
             "kind": "youtube#playlistItem",
@@ -97698,7 +97698,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "cT4X45arJuye8V4l11UocKLBb7c",
+            "etag": "DwfCOIvcW7oOL0PVIuMAH1NDfkg",
             "id": "UExXMjhxR3hQbW1iclRGMWVZbktiMVlza0RYVExjMGlsZC5DQUNERDQ2NkIzRUQxNTY1",
             "snippet": {
               "publishedAt": "2013-01-28T14:34:13Z",
