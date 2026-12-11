@@ -1823,7 +1823,10 @@
           {
             "id": "PLW_SQs60LLog",
             "title": "[EN] Zohar Miketz | Rav Eliyahu Bari",
-            "tags": [],
+            "tags": [
+              "torah",
+              "rbari"
+            ],
             "items": [
               "0rzn4SS-I30",
               "gie_DoC7IV0"
@@ -2006,6 +2009,8 @@
               "rbari"
             ],
             "items": [
+              "0rzn4SS-I30",
+              "gie_DoC7IV0",
               "WFkkIC0zP9c",
               "Jxq0rh9B27g",
               "f1nHcn-NiSM",
@@ -2103,9 +2108,7 @@
               "MOrugV6TkZc",
               "S9iE1RdrBj8",
               "ayghgglghGM",
-              "uYYSdWh74Nk",
-              "0rzn4SS-I30",
-              "gie_DoC7IV0"
+              "uYYSdWh74Nk"
             ],
             "children": []
           },
@@ -3595,6 +3598,7 @@
               "toravedaat"
             ],
             "items": [
+              "L8Dqonn6i-Q",
               "6nCbMiEDpnQ",
               "M3EPYrKc64k",
               "l5srL7r80TY",

@@ -1,7 +1,7 @@
 [
   {
     "kind": "youtube#playlistListResponse",
-    "etag": "twPGGDmsT5z_0wxj1o9cPBHGdws",
+    "etag": "6cxyZcbRMP2V7Ns8Rx94VK7kTyw",
     "nextPageToken": "CDIQAA",
     "pageInfo": {
       "totalResults": 118,
@@ -10,7 +10,7 @@
     "items": [
       {
         "kind": "youtube#playlist",
-        "etag": "K3u4ONP3lUALSJyJptnrNkQ1gno",
+        "etag": "0VwcEjZI7QFbeE0fFrXVC2nHc7M",
         "id": "PLW_SQs60LLog",
         "snippet": {
           "publishedAt": "2026-12-08T02:18:36.128130769Z",
@@ -19,19 +19,29 @@
           "description": "Explore the hidden spiritual meaning of Parashat Miketz through the teachings of the Zohar with Rav Eliyahu Bari.\n\nThis collection brings together two interconnected teachings — **Pharaoh’s Troubled Dream** and **An End to Darkness** — revealing deeper dimensions of Yosef’s story, Divine Providence, spiritual concealment, and redemption.\n\n**1. Pharaoh’s Troubled Dream**\n\nWhy was Pharaoh so disturbed by his dreams? What is the deeper spiritual significance of the seven years of abundance and the seven years of famine? Explore the relationship between dreams, spiritual revelation, and the hidden forces shaping events in our world.\n\n**2. An End to Darkness**\n\nWhy did Yosef remain in prison until a precisely appointed moment? Discover the spiritual significance of darkness and concealment, the limitations of the forces of darkness, and the transition from imprisonment to freedom.\n\nTogether, these teachings invite us to look beyond the apparent circumstances of our lives and recognize the Divine Providence operating beneath the surface. Even when the future seems uncertain and the darkness appears endless, the story of Yosef reminds us that concealment is not necessarily the end of the story.\n\nJoin Rav Eliyahu Bari for an exploration of the Zohar, Jewish mysticism, and the timeless wisdom of Torah, with practical insights for our spiritual growth and everyday lives.\n\n#Zohar #Miketz #Kabbalah #Torah #JewishMysticism #RavEliyahuBari #Yosef #DivineProvidence #Parsha",
           "thumbnails": {
             "default": {
-              "url": "https://i.ytimg.com/img/no_thumbnail.jpg",
+              "url": "https://i.ytimg.com/vi/0rzn4SS-I30/default.jpg",
               "width": 120,
               "height": 90
             },
             "medium": {
-              "url": "https://i.ytimg.com/img/no_thumbnail.jpg",
+              "url": "https://i.ytimg.com/vi/0rzn4SS-I30/mqdefault.jpg",
               "width": 320,
               "height": 180
             },
             "high": {
-              "url": "https://i.ytimg.com/img/no_thumbnail.jpg",
+              "url": "https://i.ytimg.com/vi/0rzn4SS-I30/hqdefault.jpg",
               "width": 480,
               "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/0rzn4SS-I30/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/0rzn4SS-I30/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
             }
           },
           "channelTitle": "Rabbi Eliyahu Bari",

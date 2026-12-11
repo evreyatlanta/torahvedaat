@@ -1,6 +1,60 @@
 [
   {
     "kind": "youtube#playlistItem",
+    "etag": "tNmT22UM59HFYSUoELZ-u7iSOuo",
+    "id": "VVVqLTJFN2hqS01iODBvVGhDV2pKM0R3Lkw4RHFvbm42aS1R",
+    "snippet": {
+      "publishedAt": "2026-12-10T10:44:37Z",
+      "channelId": "UCj-2E7hjKMb80oThCWjJ3Dw",
+      "title": "Комментарии для Субботнего Стола - глава \"МИКЕЦ\"",
+      "description": "",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/L8Dqonn6i-Q/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/L8Dqonn6i-Q/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/L8Dqonn6i-Q/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/L8Dqonn6i-Q/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/L8Dqonn6i-Q/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Тора ве-Даат",
+      "playlistId": "UUj-2E7hjKMb80oThCWjJ3Dw",
+      "position": 0,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "L8Dqonn6i-Q"
+      },
+      "videoOwnerChannelTitle": "Тора ве-Даат",
+      "videoOwnerChannelId": "UCj-2E7hjKMb80oThCWjJ3Dw"
+    },
+    "contentDetails": {
+      "videoId": "L8Dqonn6i-Q",
+      "videoPublishedAt": "2026-12-10T10:44:37Z"
+    },
+    "status": {
+      "privacyStatus": "public"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
     "etag": "w2XS_PZv-44dqEAfNnRln-tFo54",
     "id": "VVVqLTJFN2hqS01iODBvVGhDV2pKM0R3Lmp0Y3J4VjIydWJj",
     "snippet": {

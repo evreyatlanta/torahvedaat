@@ -4,11 +4,65 @@
     "pages": [
       {
         "kind": "youtube#playlistItemListResponse",
-        "etag": "vHZCx-n2p30K_aFHi6-n6Nosaew",
+        "etag": "jgILB5wgZUCRmGeQ-6J-43IzsKY",
         "items": [
           {
             "kind": "youtube#playlistItem",
-            "etag": "g3qdlgzJR8Euc_-8RV7rrRChVG0",
+            "etag": "iNAsBgnyj5FycOi3onI0dHk9vEs",
+            "id": "UExXMjhxR3hQbW1iclpFbGNhMVN6TERnLUF3cVBDTnhWaC5DRUQwODMxQzUyRTlGRkY3",
+            "snippet": {
+              "publishedAt": "2026-12-10T10:41:50Z",
+              "channelId": "UCj-2E7hjKMb80oThCWjJ3Dw",
+              "title": "Комментарии для Субботнего Стола - глава \"МИКЕЦ\"",
+              "description": "",
+              "thumbnails": {
+                "default": {
+                  "url": "https://i.ytimg.com/vi/L8Dqonn6i-Q/default.jpg",
+                  "width": 120,
+                  "height": 90
+                },
+                "medium": {
+                  "url": "https://i.ytimg.com/vi/L8Dqonn6i-Q/mqdefault.jpg",
+                  "width": 320,
+                  "height": 180
+                },
+                "high": {
+                  "url": "https://i.ytimg.com/vi/L8Dqonn6i-Q/hqdefault.jpg",
+                  "width": 480,
+                  "height": 360
+                },
+                "standard": {
+                  "url": "https://i.ytimg.com/vi/L8Dqonn6i-Q/sddefault.jpg",
+                  "width": 640,
+                  "height": 480
+                },
+                "maxres": {
+                  "url": "https://i.ytimg.com/vi/L8Dqonn6i-Q/maxresdefault.jpg",
+                  "width": 1280,
+                  "height": 720
+                }
+              },
+              "channelTitle": "Тора ве-Даат",
+              "playlistId": "PLW28qGxPmmbrZElca1SzLDg-AwqPCNxVh",
+              "position": 0,
+              "resourceId": {
+                "kind": "youtube#video",
+                "videoId": "L8Dqonn6i-Q"
+              },
+              "videoOwnerChannelTitle": "Тора ве-Даат",
+              "videoOwnerChannelId": "UCj-2E7hjKMb80oThCWjJ3Dw"
+            },
+            "contentDetails": {
+              "videoId": "L8Dqonn6i-Q",
+              "videoPublishedAt": "2026-12-10T10:44:37Z"
+            },
+            "status": {
+              "privacyStatus": "public"
+            }
+          },
+          {
+            "kind": "youtube#playlistItem",
+            "etag": "iXYi4uZiI_GlgmqUdv8LAHiQ8-o",
             "id": "UExXMjhxR3hQbW1iclpFbGNhMVN6TERnLUF3cVBDTnhWaC5DNkMwRUI2MkI4QkI4NDFG",
             "snippet": {
               "publishedAt": "2026-12-03T02:50:43Z",
@@ -44,7 +98,7 @@
               },
               "channelTitle": "Тора ве-Даат",
               "playlistId": "PLW28qGxPmmbrZElca1SzLDg-AwqPCNxVh",
-              "position": 0,
+              "position": 1,
               "resourceId": {
                 "kind": "youtube#video",
                 "videoId": "6nCbMiEDpnQ"
@@ -62,7 +116,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "ZYiCQpYFE-ZyuYUkbpb7bFeGR-8",
+            "etag": "JAaCBiA1LgkZKNGHbUDiaqM51_w",
             "id": "UExXMjhxR3hQbW1iclpFbGNhMVN6TERnLUF3cVBDTnhWaC45NkVENTkxRDdCQUFBMDY4",
             "snippet": {
               "publishedAt": "2026-11-26T02:40:33Z",
@@ -98,7 +152,7 @@
               },
               "channelTitle": "Тора ве-Даат",
               "playlistId": "PLW28qGxPmmbrZElca1SzLDg-AwqPCNxVh",
-              "position": 1,
+              "position": 2,
               "resourceId": {
                 "kind": "youtube#video",
                 "videoId": "M3EPYrKc64k"
@@ -116,7 +170,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "Lp2NChjL6qHpnxH0QY_k5F_wKjE",
+            "etag": "U6fD7cYXLQpDU05bwPj1MmCPgSU",
             "id": "UExXMjhxR3hQbW1iclpFbGNhMVN6TERnLUF3cVBDTnhWaC4zQzFBN0RGNzNFREFCMjBE",
             "snippet": {
               "publishedAt": "2026-11-12T03:55:02Z",
@@ -152,7 +206,7 @@
               },
               "channelTitle": "Тора ве-Даат",
               "playlistId": "PLW28qGxPmmbrZElca1SzLDg-AwqPCNxVh",
-              "position": 2,
+              "position": 3,
               "resourceId": {
                 "kind": "youtube#video",
                 "videoId": "l5srL7r80TY"
@@ -170,7 +224,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "AsVG-R-W1poP6XxWTaFV2zE38dU",
+            "etag": "BE89lmVaOHtysHUYlJcAKFJMS58",
             "id": "UExXMjhxR3hQbW1iclpFbGNhMVN6TERnLUF3cVBDTnhWaC5GNDg1Njc1QzZERjlFRjE5",
             "snippet": {
               "publishedAt": "2026-10-29T03:30:56Z",
@@ -206,7 +260,7 @@
               },
               "channelTitle": "Тора ве-Даат",
               "playlistId": "PLW28qGxPmmbrZElca1SzLDg-AwqPCNxVh",
-              "position": 3,
+              "position": 4,
               "resourceId": {
                 "kind": "youtube#video",
                 "videoId": "DiK04vjhmEQ"
@@ -224,7 +278,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "Oj5CnvB424_m08uS94BQf01P7eM",
+            "etag": "-uUroqHR5jElFhOInwTDTwZ1Jm0",
             "id": "UExXMjhxR3hQbW1iclpFbGNhMVN6TERnLUF3cVBDTnhWaC4xOTEzQzhBQzU3MDNDNjcz",
             "snippet": {
               "publishedAt": "2026-10-22T05:15:07Z",
@@ -260,7 +314,7 @@
               },
               "channelTitle": "Тора ве-Даат",
               "playlistId": "PLW28qGxPmmbrZElca1SzLDg-AwqPCNxVh",
-              "position": 4,
+              "position": 5,
               "resourceId": {
                 "kind": "youtube#video",
                 "videoId": "1h-rWBglHtg"
@@ -278,7 +332,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "SVVeEJMJMcye9LNixSzikto_cnA",
+            "etag": "adg9ZbMD-DSbpuZzgnzTvjpiM0U",
             "id": "UExXMjhxR3hQbW1iclpFbGNhMVN6TERnLUF3cVBDTnhWaC5BRjJDODk5REM0NjkzMUIy",
             "snippet": {
               "publishedAt": "2026-10-15T01:58:07Z",
@@ -314,7 +368,7 @@
               },
               "channelTitle": "Тора ве-Даат",
               "playlistId": "PLW28qGxPmmbrZElca1SzLDg-AwqPCNxVh",
-              "position": 5,
+              "position": 6,
               "resourceId": {
                 "kind": "youtube#video",
                 "videoId": "XWEM33X_yK0"
@@ -332,7 +386,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "yNRhJnSlgNLVXznHvrlLWn85ob0",
+            "etag": "3zL607IrBC-DO5B6abgX5vqTm4w",
             "id": "UExXMjhxR3hQbW1iclpFbGNhMVN6TERnLUF3cVBDTnhWaC40QTA3NTU2RkM1QzlCMzYx",
             "snippet": {
               "publishedAt": "2026-10-08T02:06:42Z",
@@ -368,7 +422,7 @@
               },
               "channelTitle": "Тора ве-Даат",
               "playlistId": "PLW28qGxPmmbrZElca1SzLDg-AwqPCNxVh",
-              "position": 6,
+              "position": 7,
               "resourceId": {
                 "kind": "youtube#video",
                 "videoId": "ew7qn7NuVsY"
@@ -386,7 +440,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "BTvpqDB6FQVTV4swuWLYSBvla0Q",
+            "etag": "X0cn9JC-1n-ZBJYqF5olyJsuTr0",
             "id": "UExXMjhxR3hQbW1iclpFbGNhMVN6TERnLUF3cVBDTnhWaC45RjNFMDhGQ0Q2RkFCQTc1",
             "snippet": {
               "publishedAt": "2026-09-23T03:02:55Z",
@@ -422,7 +476,7 @@
               },
               "channelTitle": "Тора ве-Даат",
               "playlistId": "PLW28qGxPmmbrZElca1SzLDg-AwqPCNxVh",
-              "position": 7,
+              "position": 8,
               "resourceId": {
                 "kind": "youtube#video",
                 "videoId": "kY3i4HIh-5A"
@@ -440,7 +494,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "UrqXHgAIJkzNGS6IJJi38XqDfB4",
+            "etag": "lAxaeWeMD236C8FJOUYHsd50J14",
             "id": "UExXMjhxR3hQbW1iclpFbGNhMVN6TERnLUF3cVBDTnhWaC42MTI4Njc2QjM1RjU1MjlG",
             "snippet": {
               "publishedAt": "2026-09-03T03:25:33Z",
@@ -476,7 +530,7 @@
               },
               "channelTitle": "Тора ве-Даат",
               "playlistId": "PLW28qGxPmmbrZElca1SzLDg-AwqPCNxVh",
-              "position": 8,
+              "position": 9,
               "resourceId": {
                 "kind": "youtube#video",
                 "videoId": "FLLvAD2FUOI"
@@ -494,7 +548,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "SevzEib9pKSBIK7_QcV8kTj_IOA",
+            "etag": "aCLUU6c0rb0-2WB1T1RUk50IQ7I",
             "id": "UExXMjhxR3hQbW1iclpFbGNhMVN6TERnLUF3cVBDTnhWaC5CMEQ2Mjk5NTc3NDZFRUNB",
             "snippet": {
               "publishedAt": "2026-08-27T01:17:43Z",
@@ -530,7 +584,7 @@
               },
               "channelTitle": "Тора ве-Даат",
               "playlistId": "PLW28qGxPmmbrZElca1SzLDg-AwqPCNxVh",
-              "position": 9,
+              "position": 10,
               "resourceId": {
                 "kind": "youtube#video",
                 "videoId": "k5NZ28nazos"
@@ -548,7 +602,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "1jNVyuxlywKIF9qdsKwvZ1S4jO8",
+            "etag": "sRHEdWkVzwtuqnwV-MGBUswOgGM",
             "id": "UExXMjhxR3hQbW1iclpFbGNhMVN6TERnLUF3cVBDTnhWaC4zRDBDOEZDOUM0MDY5NEEz",
             "snippet": {
               "publishedAt": "2026-08-20T02:38:20Z",
@@ -584,7 +638,7 @@
               },
               "channelTitle": "Тора ве-Даат",
               "playlistId": "PLW28qGxPmmbrZElca1SzLDg-AwqPCNxVh",
-              "position": 10,
+              "position": 11,
               "resourceId": {
                 "kind": "youtube#video",
                 "videoId": "f4qxC1l0oEc"
@@ -602,7 +656,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "aPpmZysPUuTKjjA4caOVjr7pk0w",
+            "etag": "zAUZUklNsLfVeLNxGg_bsaYJITc",
             "id": "UExXMjhxR3hQbW1iclpFbGNhMVN6TERnLUF3cVBDTnhWaC41QUZGQTY5OTE4QTREQUU4",
             "snippet": {
               "publishedAt": "2026-08-13T03:05:59Z",
@@ -638,7 +692,7 @@
               },
               "channelTitle": "Тора ве-Даат",
               "playlistId": "PLW28qGxPmmbrZElca1SzLDg-AwqPCNxVh",
-              "position": 11,
+              "position": 12,
               "resourceId": {
                 "kind": "youtube#video",
                 "videoId": "vFitY9h-E9s"
@@ -656,7 +710,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "vC5yb_tRJkan8vmzQpFr8MeH3AE",
+            "etag": "z44mb7sbkek9FKmCyWaf9a2gn-4",
             "id": "UExXMjhxR3hQbW1iclpFbGNhMVN6TERnLUF3cVBDTnhWaC43NDhFRTgwOTRERTU4Rjg3",
             "snippet": {
               "publishedAt": "2026-08-06T02:39:32Z",
@@ -692,7 +746,7 @@
               },
               "channelTitle": "Тора ве-Даат",
               "playlistId": "PLW28qGxPmmbrZElca1SzLDg-AwqPCNxVh",
-              "position": 12,
+              "position": 13,
               "resourceId": {
                 "kind": "youtube#video",
                 "videoId": "Bd-5nIpeM6k"
@@ -710,7 +764,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "3yU-DX3Mkp5CDdsou1u0mQrSpgg",
+            "etag": "0w4za_bjlx4X3byCRadTnT0UTqk",
             "id": "UExXMjhxR3hQbW1iclpFbGNhMVN6TERnLUF3cVBDTnhWaC44Mjc5REFBRUE2MTdFRDU0",
             "snippet": {
               "publishedAt": "2026-07-30T02:39:26Z",
@@ -746,7 +800,7 @@
               },
               "channelTitle": "Тора ве-Даат",
               "playlistId": "PLW28qGxPmmbrZElca1SzLDg-AwqPCNxVh",
-              "position": 13,
+              "position": 14,
               "resourceId": {
                 "kind": "youtube#video",
                 "videoId": "Q0VVo1PQuIM"
@@ -764,7 +818,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "1pWYNGaKR7vjiBmrNea9WL0q-38",
+            "etag": "aEqOLczzi5AF3FqdC_NH-rnRCnk",
             "id": "UExXMjhxR3hQbW1iclpFbGNhMVN6TERnLUF3cVBDTnhWaC5DMkU4NTY1QUFGQTYwMDE3",
             "snippet": {
               "publishedAt": "2026-07-09T01:59:31Z",
@@ -800,7 +854,7 @@
               },
               "channelTitle": "Тора ве-Даат",
               "playlistId": "PLW28qGxPmmbrZElca1SzLDg-AwqPCNxVh",
-              "position": 14,
+              "position": 15,
               "resourceId": {
                 "kind": "youtube#video",
                 "videoId": "FHOezjkZHnk"
@@ -818,7 +872,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "Hn_RHAN45EMgYotqAZB6-7iS5YY",
+            "etag": "IlNtlD_rd921tl5PjhUH7Y4kIv0",
             "id": "UExXMjhxR3hQbW1iclpFbGNhMVN6TERnLUF3cVBDTnhWaC4yQUE2Q0JEMTk4NTM3RTZC",
             "snippet": {
               "publishedAt": "2026-07-02T03:24:53Z",
@@ -854,7 +908,7 @@
               },
               "channelTitle": "Тора ве-Даат",
               "playlistId": "PLW28qGxPmmbrZElca1SzLDg-AwqPCNxVh",
-              "position": 15,
+              "position": 16,
               "resourceId": {
                 "kind": "youtube#video",
                 "videoId": "Xp8zIHUcvqo"
@@ -872,7 +926,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "OCQ0zcYiRkIAK2hpjWXNTg9Bcqo",
+            "etag": "eqyESFPBxZpiy-3LFSVeXwaRfQw",
             "id": "UExXMjhxR3hQbW1iclpFbGNhMVN6TERnLUF3cVBDTnhWaC5DQ0MyQ0Y4Mzg0M0VGOEYw",
             "snippet": {
               "publishedAt": "2026-06-25T02:17:01Z",
@@ -908,7 +962,7 @@
               },
               "channelTitle": "Тора ве-Даат",
               "playlistId": "PLW28qGxPmmbrZElca1SzLDg-AwqPCNxVh",
-              "position": 16,
+              "position": 17,
               "resourceId": {
                 "kind": "youtube#video",
                 "videoId": "M6GyfJgttJM"
@@ -926,7 +980,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "CJwE8SkAgmq7PTNFGMGykT-jcgo",
+            "etag": "cX9sTUEBC6XPukmoJVAbqr-qfhA",
             "id": "UExXMjhxR3hQbW1iclpFbGNhMVN6TERnLUF3cVBDTnhWaC43MTI1NDIwOTMwQjIxMzNG",
             "snippet": {
               "publishedAt": "2026-06-18T01:14:35Z",
@@ -962,7 +1016,7 @@
               },
               "channelTitle": "Тора ве-Даат",
               "playlistId": "PLW28qGxPmmbrZElca1SzLDg-AwqPCNxVh",
-              "position": 17,
+              "position": 18,
               "resourceId": {
                 "kind": "youtube#video",
                 "videoId": "RRYwZsHIO8o"
@@ -980,7 +1034,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "9famoieb0YRmbfUj5B-9J8KD5P0",
+            "etag": "vEK_--DMnXQNG5T-Paevpc-2yYM",
             "id": "UExXMjhxR3hQbW1iclpFbGNhMVN6TERnLUF3cVBDTnhWaC5DNzE1RjZEMUZCMjA0RDBB",
             "snippet": {
               "publishedAt": "2026-06-11T01:06:45Z",
@@ -1016,7 +1070,7 @@
               },
               "channelTitle": "Тора ве-Даат",
               "playlistId": "PLW28qGxPmmbrZElca1SzLDg-AwqPCNxVh",
-              "position": 18,
+              "position": 19,
               "resourceId": {
                 "kind": "youtube#video",
                 "videoId": "FQ_mZfCq5Hk"
@@ -1034,7 +1088,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "DSWOcWhUkuMM-BuQF9FfwN0kbkg",
+            "etag": "86POiF3HvriypTAm_nap-OzE3P4",
             "id": "UExXMjhxR3hQbW1iclpFbGNhMVN6TERnLUF3cVBDTnhWaC45NzUwQkI1M0UxNThBMkU0",
             "snippet": {
               "publishedAt": "2026-05-28T01:04:49Z",
@@ -1070,7 +1124,7 @@
               },
               "channelTitle": "Тора ве-Даат",
               "playlistId": "PLW28qGxPmmbrZElca1SzLDg-AwqPCNxVh",
-              "position": 19,
+              "position": 20,
               "resourceId": {
                 "kind": "youtube#video",
                 "videoId": "Z_RkpOixiG8"
@@ -1088,7 +1142,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "m6IYEWX12AHuxq_Ehf6IPSAnGZ0",
+            "etag": "W5gBWuhzJzvdclwPssjJEgY6Kzc",
             "id": "UExXMjhxR3hQbW1iclpFbGNhMVN6TERnLUF3cVBDTnhWaC4zRjM0MkVCRTg0MkYyQTM0",
             "snippet": {
               "publishedAt": "2026-05-21T03:24:29Z",
@@ -1124,7 +1178,7 @@
               },
               "channelTitle": "Тора ве-Даат",
               "playlistId": "PLW28qGxPmmbrZElca1SzLDg-AwqPCNxVh",
-              "position": 20,
+              "position": 21,
               "resourceId": {
                 "kind": "youtube#video",
                 "videoId": "3aSvX6xlHXw"
@@ -1142,7 +1196,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "uc_Rz-AQW71vh8PApHjLSZN6RWo",
+            "etag": "BaffTRFiODCa-5NnsrIFgxz762U",
             "id": "UExXMjhxR3hQbW1iclpFbGNhMVN6TERnLUF3cVBDTnhWaC5GM0Q3M0MzMzY5NTJFNTdE",
             "snippet": {
               "publishedAt": "2026-05-14T08:14:27Z",
@@ -1178,7 +1232,7 @@
               },
               "channelTitle": "Тора ве-Даат",
               "playlistId": "PLW28qGxPmmbrZElca1SzLDg-AwqPCNxVh",
-              "position": 21,
+              "position": 22,
               "resourceId": {
                 "kind": "youtube#video",
                 "videoId": "SrS14bgP2Eo"
@@ -1196,7 +1250,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "xsR6fv39Pm2_zbi8rSPEvo8noRQ",
+            "etag": "_SBdVyNNKxkj8qiBKMxrLj9bQPk",
             "id": "UExXMjhxR3hQbW1iclpFbGNhMVN6TERnLUF3cVBDTnhWaC4yMDhBMkNBNjRDMjQxQTg1",
             "snippet": {
               "publishedAt": "2026-05-07T04:17:35Z",
@@ -1232,7 +1286,7 @@
               },
               "channelTitle": "Тора ве-Даат",
               "playlistId": "PLW28qGxPmmbrZElca1SzLDg-AwqPCNxVh",
-              "position": 22,
+              "position": 23,
               "resourceId": {
                 "kind": "youtube#video",
                 "videoId": "zCk4g_4Yueg"
@@ -1250,7 +1304,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "WMKwtZuzme6yw4xG43QShS6vCTw",
+            "etag": "ymOMV21UdfKIR1suWKwJ5yIbwVs",
             "id": "UExXMjhxR3hQbW1iclpFbGNhMVN6TERnLUF3cVBDTnhWaC5ENDU4Q0M4RDExNzM1Mjcy",
             "snippet": {
               "publishedAt": "2026-04-30T17:36:09Z",
@@ -1286,7 +1340,7 @@
               },
               "channelTitle": "Тора ве-Даат",
               "playlistId": "PLW28qGxPmmbrZElca1SzLDg-AwqPCNxVh",
-              "position": 23,
+              "position": 24,
               "resourceId": {
                 "kind": "youtube#video",
                 "videoId": "z3c1Dc2XcxU"
@@ -1304,7 +1358,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "3niBB2oPV-Suib2jLPvqk6PMNZ4",
+            "etag": "9UEPwkbccWqMdDHd1x9NkpP39xU",
             "id": "UExXMjhxR3hQbW1iclpFbGNhMVN6TERnLUF3cVBDTnhWaC45RTgxNDRBMzUwRjQ0MDhC",
             "snippet": {
               "publishedAt": "2026-04-23T02:15:41Z",
@@ -1340,7 +1394,7 @@
               },
               "channelTitle": "Тора ве-Даат",
               "playlistId": "PLW28qGxPmmbrZElca1SzLDg-AwqPCNxVh",
-              "position": 24,
+              "position": 25,
               "resourceId": {
                 "kind": "youtube#video",
                 "videoId": "s-F2eyIIhnU"
@@ -1358,7 +1412,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "r7qwsgHFWNGxZyVYVKBKN6JDx4U",
+            "etag": "WT_AiR6whQf7CcC0eCmTQX2pOQQ",
             "id": "UExXMjhxR3hQbW1iclpFbGNhMVN6TERnLUF3cVBDTnhWaC4yMUQyQTQzMjRDNzMyQTMy",
             "snippet": {
               "publishedAt": "2026-04-16T02:56:32Z",
@@ -1394,7 +1448,7 @@
               },
               "channelTitle": "Тора ве-Даат",
               "playlistId": "PLW28qGxPmmbrZElca1SzLDg-AwqPCNxVh",
-              "position": 25,
+              "position": 26,
               "resourceId": {
                 "kind": "youtube#video",
                 "videoId": "maf_-tKAF24"
@@ -1412,7 +1466,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "Met6mndP7qW2XlhyjaTIpF2ROow",
+            "etag": "4Lm8lVd9cyq8cZ-CPAlllPJkxWU",
             "id": "UExXMjhxR3hQbW1iclpFbGNhMVN6TERnLUF3cVBDTnhWaC41QTY1Q0UxMTVCODczNThE",
             "snippet": {
               "publishedAt": "2026-03-26T02:47:13Z",
@@ -1448,7 +1502,7 @@
               },
               "channelTitle": "Тора ве-Даат",
               "playlistId": "PLW28qGxPmmbrZElca1SzLDg-AwqPCNxVh",
-              "position": 26,
+              "position": 27,
               "resourceId": {
                 "kind": "youtube#video",
                 "videoId": "4AkGr0TC1Jk"
@@ -1466,7 +1520,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "KXdbyM6YxTdkhPxs679NFbWcPL8",
+            "etag": "j4O3IDqEes7M94z8JtDXRFynBeI",
             "id": "UExXMjhxR3hQbW1iclpFbGNhMVN6TERnLUF3cVBDTnhWaC5EQUE1NTFDRjcwMDg0NEMz",
             "snippet": {
               "publishedAt": "2026-03-19T02:03:02Z",
@@ -1502,7 +1556,7 @@
               },
               "channelTitle": "Тора ве-Даат",
               "playlistId": "PLW28qGxPmmbrZElca1SzLDg-AwqPCNxVh",
-              "position": 27,
+              "position": 28,
               "resourceId": {
                 "kind": "youtube#video",
                 "videoId": "f5R7eOFctuw"
@@ -1520,7 +1574,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "YxZkzfzr8k699tkWaWxMVnNDFfU",
+            "etag": "ucGiQvPOfnxTqr2J1jaBvfTZDwk",
             "id": "UExXMjhxR3hQbW1iclpFbGNhMVN6TERnLUF3cVBDTnhWaC41Mzk2QTAxMTkzNDk4MDhF",
             "snippet": {
               "publishedAt": "2026-03-12T03:39:44Z",
@@ -1556,7 +1610,7 @@
               },
               "channelTitle": "Тора ве-Даат",
               "playlistId": "PLW28qGxPmmbrZElca1SzLDg-AwqPCNxVh",
-              "position": 28,
+              "position": 29,
               "resourceId": {
                 "kind": "youtube#video",
                 "videoId": "a86HJ68qXOE"
@@ -1574,7 +1628,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "XA_vhvuWORY5PFlvgQDLEN23JoI",
+            "etag": "0JIi6lq5IvbHkSJ3iN3B1d4rN-4",
             "id": "UExXMjhxR3hQbW1iclpFbGNhMVN6TERnLUF3cVBDTnhWaC4zMDg5MkQ5MEVDMEM1NTg2",
             "snippet": {
               "publishedAt": "2026-03-05T18:08:34Z",
@@ -1610,7 +1664,7 @@
               },
               "channelTitle": "Тора ве-Даат",
               "playlistId": "PLW28qGxPmmbrZElca1SzLDg-AwqPCNxVh",
-              "position": 29,
+              "position": 30,
               "resourceId": {
                 "kind": "youtube#video",
                 "videoId": "QQleeDZ4KW0"
@@ -1628,7 +1682,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "rGRLwciqZd2ii_quYeo0lnaq-Cs",
+            "etag": "QABUPHLK9JFJRxqNNh8XgHTbCWo",
             "id": "UExXMjhxR3hQbW1iclpFbGNhMVN6TERnLUF3cVBDTnhWaC45ODRDNTg0QjA4NkFBNkQy",
             "snippet": {
               "publishedAt": "2026-02-19T03:42:16Z",
@@ -1664,7 +1718,7 @@
               },
               "channelTitle": "Тора ве-Даат",
               "playlistId": "PLW28qGxPmmbrZElca1SzLDg-AwqPCNxVh",
-              "position": 30,
+              "position": 31,
               "resourceId": {
                 "kind": "youtube#video",
                 "videoId": "1KXb2f-r0wY"
@@ -1682,7 +1736,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "gZret6jy4t9u3jFGQ1z0Xpo0qgU",
+            "etag": "hNVkBS6bH0LZwNgPYxNbW148vPc",
             "id": "UExXMjhxR3hQbW1iclpFbGNhMVN6TERnLUF3cVBDTnhWaC5EMEEwRUY5M0RDRTU3NDJC",
             "snippet": {
               "publishedAt": "2026-02-12T18:21:24Z",
@@ -1718,7 +1772,7 @@
               },
               "channelTitle": "Тора ве-Даат",
               "playlistId": "PLW28qGxPmmbrZElca1SzLDg-AwqPCNxVh",
-              "position": 31,
+              "position": 32,
               "resourceId": {
                 "kind": "youtube#video",
                 "videoId": "zdzkH7aW6ZA"
@@ -1736,7 +1790,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "DgnwktsaFyfpqsNoSZ8sNpEMxI4",
+            "etag": "wtJAWl5pLSMBUjXbz_dCEulAaVE",
             "id": "UExXMjhxR3hQbW1iclpFbGNhMVN6TERnLUF3cVBDTnhWaC40NzZCMERDMjVEN0RFRThB",
             "snippet": {
               "publishedAt": "2026-02-05T04:23:26Z",
@@ -1772,7 +1826,7 @@
               },
               "channelTitle": "Тора ве-Даат",
               "playlistId": "PLW28qGxPmmbrZElca1SzLDg-AwqPCNxVh",
-              "position": 32,
+              "position": 33,
               "resourceId": {
                 "kind": "youtube#video",
                 "videoId": "sb3pneQ-tgk"
@@ -1790,7 +1844,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "EhLQ5ciwppMUD4iaQt8qD1v_dRE",
+            "etag": "pnA2tDxYCmn70um8cqnO_n4kZCQ",
             "id": "UExXMjhxR3hQbW1iclpFbGNhMVN6TERnLUF3cVBDTnhWaC5GNjNDRDREMDQxOThCMDQ2",
             "snippet": {
               "publishedAt": "2026-01-29T03:40:47Z",
@@ -1826,7 +1880,7 @@
               },
               "channelTitle": "Тора ве-Даат",
               "playlistId": "PLW28qGxPmmbrZElca1SzLDg-AwqPCNxVh",
-              "position": 33,
+              "position": 34,
               "resourceId": {
                 "kind": "youtube#video",
                 "videoId": "gV-LsDRGLTw"
@@ -1844,7 +1898,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "C_jOGqCA6qcnandmcCwOW0dwWrM",
+            "etag": "CC0MjzM5R00sLceG7SZXjWPiSu8",
             "id": "UExXMjhxR3hQbW1iclpFbGNhMVN6TERnLUF3cVBDTnhWaC45NDk1REZENzhEMzU5MDQz",
             "snippet": {
               "publishedAt": "2026-01-22T04:12:05Z",
@@ -1880,7 +1934,7 @@
               },
               "channelTitle": "Тора ве-Даат",
               "playlistId": "PLW28qGxPmmbrZElca1SzLDg-AwqPCNxVh",
-              "position": 34,
+              "position": 35,
               "resourceId": {
                 "kind": "youtube#video",
                 "videoId": "AGadGVdy81c"
@@ -1898,7 +1952,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "YS21c-Kr5He2IeGurAqTOFgHFGc",
+            "etag": "Gl9vrglxoDHl4sXezMcaBY80QzU",
             "id": "UExXMjhxR3hQbW1iclpFbGNhMVN6TERnLUF3cVBDTnhWaC5DQUNERDQ2NkIzRUQxNTY1",
             "snippet": {
               "publishedAt": "2026-01-15T03:01:28Z",
@@ -1934,7 +1988,7 @@
               },
               "channelTitle": "Тора ве-Даат",
               "playlistId": "PLW28qGxPmmbrZElca1SzLDg-AwqPCNxVh",
-              "position": 35,
+              "position": 36,
               "resourceId": {
                 "kind": "youtube#video",
                 "videoId": "CDH-5cHG3-o"
@@ -1952,7 +2006,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "hthVJj0RPw4Dc-XDJ-buwQW9SNk",
+            "etag": "EVMgGCRx3HdAWb8qvkxsj0l22cg",
             "id": "UExXMjhxR3hQbW1iclpFbGNhMVN6TERnLUF3cVBDTnhWaC41MzJCQjBCNDIyRkJDN0VD",
             "snippet": {
               "publishedAt": "2026-01-08T04:26:44Z",
@@ -1988,7 +2042,7 @@
               },
               "channelTitle": "Тора ве-Даат",
               "playlistId": "PLW28qGxPmmbrZElca1SzLDg-AwqPCNxVh",
-              "position": 36,
+              "position": 37,
               "resourceId": {
                 "kind": "youtube#video",
                 "videoId": "iY2CMNRj58Y"
@@ -2006,7 +2060,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "vG2q9RvbB-uUQga551eLU7tvfbQ",
+            "etag": "r7DqQKcsn7Tt3-PeqTNBa-SlNRc",
             "id": "UExXMjhxR3hQbW1iclpFbGNhMVN6TERnLUF3cVBDTnhWaC4xMkVGQjNCMUM1N0RFNEUx",
             "snippet": {
               "publishedAt": "2026-01-01T03:25:54Z",
@@ -2042,7 +2096,7 @@
               },
               "channelTitle": "Тора ве-Даат",
               "playlistId": "PLW28qGxPmmbrZElca1SzLDg-AwqPCNxVh",
-              "position": 37,
+              "position": 38,
               "resourceId": {
                 "kind": "youtube#video",
                 "videoId": "0-hf4-jR8pw"
@@ -2060,7 +2114,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "SMBtK8z6U1Qbn6hqmMpSMn2XU1g",
+            "etag": "QpGRmPdRghRS9ttX5Mak35RA7O8",
             "id": "UExXMjhxR3hQbW1iclpFbGNhMVN6TERnLUF3cVBDTnhWaC4wOTA3OTZBNzVEMTUzOTMy",
             "snippet": {
               "publishedAt": "2025-12-25T05:39:27Z",
@@ -2096,7 +2150,7 @@
               },
               "channelTitle": "Тора ве-Даат",
               "playlistId": "PLW28qGxPmmbrZElca1SzLDg-AwqPCNxVh",
-              "position": 38,
+              "position": 39,
               "resourceId": {
                 "kind": "youtube#video",
                 "videoId": "L9UU4dOTAeg"
@@ -2114,7 +2168,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "1me6fsIB208ytOgogam496KeB64",
+            "etag": "a2nX1GXU8WN_Qja8ip800EAqWzg",
             "id": "UExXMjhxR3hQbW1iclpFbGNhMVN6TERnLUF3cVBDTnhWaC41MjE1MkI0OTQ2QzJGNzNG",
             "snippet": {
               "publishedAt": "2025-12-18T03:32:24Z",
@@ -2150,7 +2204,7 @@
               },
               "channelTitle": "Тора ве-Даат",
               "playlistId": "PLW28qGxPmmbrZElca1SzLDg-AwqPCNxVh",
-              "position": 39,
+              "position": 40,
               "resourceId": {
                 "kind": "youtube#video",
                 "videoId": "U6DghefINus"
@@ -2168,7 +2222,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "4Gp4prr4Z1c-5Th7ds7k2K1n3Ew",
+            "etag": "RzBo0_24QVKIwI6an9nZfyhPZL0",
             "id": "UExXMjhxR3hQbW1iclpFbGNhMVN6TERnLUF3cVBDTnhWaC4wMTcyMDhGQUE4NTIzM0Y5",
             "snippet": {
               "publishedAt": "2025-12-05T13:51:33Z",
@@ -2204,7 +2258,7 @@
               },
               "channelTitle": "Тора ве-Даат",
               "playlistId": "PLW28qGxPmmbrZElca1SzLDg-AwqPCNxVh",
-              "position": 40,
+              "position": 41,
               "resourceId": {
                 "kind": "youtube#video",
                 "videoId": "fq1nP26CydQ"
@@ -2222,7 +2276,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "UPAyBCZC6IRr9eTxSxpEVwCEhSM",
+            "etag": "nJpGzKFSWY--9CS2lAajFrWA4vU",
             "id": "UExXMjhxR3hQbW1iclpFbGNhMVN6TERnLUF3cVBDTnhWaC4yODlGNEE0NkRGMEEzMEQy",
             "snippet": {
               "publishedAt": "2025-11-28T04:51:38Z",
@@ -2258,7 +2312,7 @@
               },
               "channelTitle": "Тора ве-Даат",
               "playlistId": "PLW28qGxPmmbrZElca1SzLDg-AwqPCNxVh",
-              "position": 41,
+              "position": 42,
               "resourceId": {
                 "kind": "youtube#video",
                 "videoId": "Ch_gSyO9ROo"
@@ -2276,7 +2330,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "4ArCRj5A-y6zrCyE98SESIileps",
+            "etag": "xo6n2cmkj8o4xnbTRSq6-hflyEw",
             "id": "UExXMjhxR3hQbW1iclpFbGNhMVN6TERnLUF3cVBDTnhWaC41NkI0NEY2RDEwNTU3Q0M2",
             "snippet": {
               "publishedAt": "2025-11-26T20:58:42Z",
@@ -2312,7 +2366,7 @@
               },
               "channelTitle": "Тора ве-Даат",
               "playlistId": "PLW28qGxPmmbrZElca1SzLDg-AwqPCNxVh",
-              "position": 42,
+              "position": 43,
               "resourceId": {
                 "kind": "youtube#video",
                 "videoId": "Xw5TIO6BGnU"
@@ -2330,7 +2384,7 @@
           }
         ],
         "pageInfo": {
-          "totalResults": 43,
+          "totalResults": 44,
           "resultsPerPage": 50
         }
       }
@@ -17621,7 +17675,7 @@
       },
       {
         "kind": "youtube#playlistItemListResponse",
-        "etag": "wYRdLXmVSUMAY6CvHPW6sJjojvA",
+        "etag": "8uv-mw898uJucebXX8YpbeDmOGM",
         "prevPageToken": "EAEaHlBUOkNESWlFRVkzUVRCR1F6RkJNa1l4TVVJME56VQ",
         "items": [
           {
@@ -19038,7 +19092,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "YjB2F043eqFL464SqO9ft3C4GgU",
+            "etag": "EyLuSQ8QHphEFflPas-f55ayIgg",
             "id": "UExXMjhxR3hQbW1ib0NSM1RRN1AySjJNaml4RzNHTEZVRC5CRjBFOTUzQTE4Mjg3RUJF",
             "snippet": {
               "publishedAt": "2026-03-13T04:45:49Z",
@@ -19103,7 +19157,7 @@
     "pages": [
       {
         "kind": "youtube#playlistItemListResponse",
-        "etag": "sCU6gBRD9euDmkCJa3rGqLXJMMs",
+        "etag": "LS8QWYK5G4oLFLA0rBaw8WfbSuc",
         "items": [
           {
             "kind": "youtube#playlistItem",
@@ -19377,7 +19431,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "5IImWzZ0NOz_acS4pGmtXIxQ6xw",
+            "etag": "9KBg3TRzHsUvunOShlcOqTFgpac",
             "id": "UExXMjhxR3hQbW1icEY5RHp2UXcxbUZMelZFV2RvOWlIQy4xMkVGQjNCMUM1N0RFNEUx",
             "snippet": {
               "publishedAt": "2023-04-18T20:18:41Z",
@@ -20532,7 +20586,7 @@
     "pages": [
       {
         "kind": "youtube#playlistItemListResponse",
-        "etag": "fBqMPeNAMA3vtcheQOZijhrPT24",
+        "etag": "wrh9idNmJInWNlJV93eik8j66tY",
         "nextPageToken": "EAAaHlBUOkNESWlFRGhETlVaQlJUWkNNVFkwT0RFelF6Zw",
         "items": [
           {
@@ -23103,7 +23157,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "7cy6zUCAazkIPUHwf1RfTO4PP5I",
+            "etag": "41lUfzGd_tcNJnHC62JXIK-smZk",
             "id": "UExXMjhxR3hQbW1icnItVXl3Q2RyR196TENQV25VWWtfMS5ENjI1QUI0MDI5NEQzODFE",
             "snippet": {
               "publishedAt": "2021-11-10T02:22:26Z",
@@ -23163,7 +23217,7 @@
       },
       {
         "kind": "youtube#playlistItemListResponse",
-        "etag": "JIf8FQ863zxi644iaeckvYRndm8",
+        "etag": "-qT_Tf7_XZCZonrmtTC1Iiw6MK4",
         "nextPageToken": "EAAaHlBUOkNHUWlFRGM0TURZd05VSkROamxETmtNeU5UQQ",
         "prevPageToken": "EAEaHlBUOkNESWlFRGhETlVaQlJUWkNNVFkwT0RFelF6Zw",
         "items": [
@@ -25584,7 +25638,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "0uSufMX4fUzkqyzFYbMSL9ElEAo",
+            "etag": "P1pJDN35xrKBk4ruCnWU6ksv1D0",
             "id": "UExXMjhxR3hQbW1icnItVXl3Q2RyR196TENQV25VWWtfMS41ODIyMTgwQzA4NjJCQkZC",
             "snippet": {
               "publishedAt": "2022-11-30T20:27:23Z",
@@ -25860,7 +25914,7 @@
       },
       {
         "kind": "youtube#playlistItemListResponse",
-        "etag": "ZJAwgZ5F5qZQfkfTx5-HkigX-2w",
+        "etag": "z9yG54RikWNvVvaYYzAC9ZHp29U",
         "nextPageToken": "EAAaH1BUOkNKWUJJaEEyTmpCR01rUkZORGN3TWpNMk56WXg",
         "prevPageToken": "EAEaHlBUOkNHUWlFRGM0TURZd05VSkROamxETmtNeU5UQQ",
         "items": [
@@ -26887,7 +26941,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "qXQjWh4yHiYiO7JEJ3XU9qoPbo4",
+            "etag": "XIkrm2I3kJYwQgN-xg_pyLu9S68",
             "id": "UExXMjhxR3hQbW1icnItVXl3Q2RyR196TENQV25VWWtfMS5BRUVCN0E0MzEwQzAwNjMy",
             "snippet": {
               "publishedAt": "2023-06-18T12:56:09Z",
@@ -32311,7 +32365,7 @@
     "pages": [
       {
         "kind": "youtube#playlistItemListResponse",
-        "etag": "SznvbU5zZjbuqVYEedqQs1VmVIQ",
+        "etag": "QSJhI6T7Q5u3M-tu0Zl2-eiyuGQ",
         "items": [
           {
             "kind": "youtube#playlistItem",
@@ -32565,7 +32619,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "o7d4xauP1yrIfqwwlAt_rc7M_dM",
+            "etag": "F0P-ainHlihU-jGAbgIKbgb4kec",
             "id": "UExXMjhxR3hQbW1icnI4VUdpVFRsbFNWdnBPamN3WnEtMy4xMkVGQjNCMUM1N0RFNEUx",
             "snippet": {
               "publishedAt": "2020-06-25T12:07:11Z",
@@ -36694,7 +36748,7 @@
     "pages": [
       {
         "kind": "youtube#playlistItemListResponse",
-        "etag": "q8ZZSHoGjqi3iU2MI4lTLAyAW6c",
+        "etag": "o3wLaHUnBv83jRfLMkv4keRj1JM",
         "items": [
           {
             "kind": "youtube#playlistItem",
@@ -37679,7 +37733,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "8aENvIqXdfXhwY3T6mmDQy4gxUA",
+            "etag": "TF4eSPeeqQeABu5nrKwoywZE2_U",
             "id": "UExXMjhxR3hQbW1iclBkWGlqWmlDNjM2dm5TbFgyaW5WcS4zRjM0MkVCRTg0MkYyQTM0",
             "snippet": {
               "publishedAt": "2026-03-13T04:45:49Z",
@@ -45142,7 +45196,7 @@
     "pages": [
       {
         "kind": "youtube#playlistItemListResponse",
-        "etag": "JUFHYyALbbPernA7gjVNetDNnDQ",
+        "etag": "K3seUOKXgpDSTysvNFioypVlo98",
         "items": [
           {
             "kind": "youtube#playlistItem",
@@ -45337,7 +45391,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "o3E7GEKhcBGPdsr3LT2pkz9kh4w",
+            "etag": "VMH-Jt9hc7X6wGtVY1AGQ9RXTb4",
             "id": "UExXMjhxR3hQbW1ib08xRkpnUVp2aTRnUnhULWZ0aDhPZy4xMkVGQjNCMUM1N0RFNEUx",
             "snippet": {
               "publishedAt": "2026-03-13T04:45:49Z",
@@ -51145,7 +51199,7 @@
     "pages": [
       {
         "kind": "youtube#playlistItemListResponse",
-        "etag": "EhZKcdbJPDx-DC3OS2wED9ZinCE",
+        "etag": "29XW7iLFzihmzHUtUxULfIKjTdw",
         "nextPageToken": "EAAaHlBUOkNESWlFRVJHUlRKQk16UXpNVEJDTmtJeE5qaw",
         "items": [
           {
@@ -51307,7 +51361,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "y1wNcrWTxmajeHJ_UQGnMs9QvZc",
+            "etag": "dMk_fBHGHWyi_EyEYiXCZbjnNEc",
             "id": "UExXMjhxR3hQbW1ib1FjNUpZZ1hQUXJ6MHFGc0xyWWE1OS5ENEEyOTIwNkY4NzFGMkQ2",
             "snippet": {
               "publishedAt": "2016-12-13T17:53:02Z",
@@ -53462,7 +53516,7 @@
       },
       {
         "kind": "youtube#playlistItemListResponse",
-        "etag": "oN_MDh9V3jjRCHx-iVrh6RJp0eE",
+        "etag": "UL6bdkk2769w51HFWvfYYGW11d8",
         "nextPageToken": "EAAaHlBUOkNHUWlFRFZCTmpWRFJURXhOVUk0TnpNMU9FUQ",
         "prevPageToken": "EAEaHlBUOkNESWlFRVJHUlRKQk16UXpNVEJDTmtJeE5qaw",
         "items": [
@@ -53820,7 +53874,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "CEzAH9RhRmRbAwAhxK8lkkggaUs",
+            "etag": "QTDP_ZS5EV5QcFye3D_-10ubihc",
             "id": "UExXMjhxR3hQbW1ib1FjNUpZZ1hQUXJ6MHFGc0xyWWE1OS4wNEU1MTI4NkZEMzVBN0JF",
             "snippet": {
               "publishedAt": "2016-12-13T15:46:27Z",
@@ -54304,7 +54358,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "ORRGSWmiIWEa3J2Vkxhna0DIkRM",
+            "etag": "pYBhU5cuMFydNWnA7z-GlmXIA7c",
             "id": "UExXMjhxR3hQbW1ib1FjNUpZZ1hQUXJ6MHFGc0xyWWE1OS40QzRDOEU0QUYwNUIxN0M1",
             "snippet": {
               "publishedAt": "2016-12-13T15:46:27Z",
@@ -54744,7 +54798,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "IIlGRRDDvDUPYFrvBvxVPClNzPM",
+            "etag": "WuYmKtTsZya-VlNCoWs6EQ6_qYU",
             "id": "UExXMjhxR3hQbW1ib1FjNUpZZ1hQUXJ6MHFGc0xyWWE1OS5BRjJDODk5REM0NjkzMUIy",
             "snippet": {
               "publishedAt": "2016-12-13T15:46:06Z",
@@ -56463,7 +56517,7 @@
     "pages": [
       {
         "kind": "youtube#playlistItemListResponse",
-        "etag": "ThXWOWfWyQL-AdzpERceUzVHQeo",
+        "etag": "ssCJE5Xmw0LEMvLwqzjWj2pdofE",
         "nextPageToken": "EAAaHlBUOkNESWlFRGhETlVaQlJUWkNNVFkwT0RFelF6Zw",
         "items": [
           {
@@ -58436,7 +58490,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "AGF2jAtE6h6URwHoCiZX64ao1p0",
+            "etag": "22-1v45Bms6mvXP3uqw40ES4YCU",
             "id": "UExXMjhxR3hQbW1icjF1RUVQcXRicUQta1YtUWhKOS1pRy5GNDg1Njc1QzZERjlFRjE5",
             "snippet": {
               "publishedAt": "2017-01-29T02:12:00Z",
@@ -58730,7 +58784,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "OPUICkCPnvEcO5bLb2ClkWscNEA",
+            "etag": "kTT8TEmeQ-H6B-43VO8j0mj7a4I",
             "id": "UExXMjhxR3hQbW1icjF1RUVQcXRicUQta1YtUWhKOS1pRy4yQjZFRkExQjFGODk3RUFD",
             "snippet": {
               "publishedAt": "2017-03-08T00:09:18Z",
@@ -61736,7 +61790,7 @@
       },
       {
         "kind": "youtube#playlistItemListResponse",
-        "etag": "DWRxQseEddMRgRs57jKNugFedCY",
+        "etag": "LxQFfIowRquWR0tTS5hzEXMpMKw",
         "nextPageToken": "EAAaH1BUOkNKWUJJaEEwTlRCR1JERTVNRGcyUTBORU9ESTQ",
         "prevPageToken": "EAEaHlBUOkNHUWlFRVJFUTBVMU9UaERSRFl4TmtNeE1Eaw",
         "items": [
@@ -63686,7 +63740,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "Qv2PhU4PYQkxPMTepte7d2LoaNU",
+            "etag": "K1aeYesEyKP-f20X0K1SZ83axPI",
             "id": "UExXMjhxR3hQbW1icjF1RUVQcXRicUQta1YtUWhKOS1pRy44M0Q5MzQ0QTcwQzFDMjc5",
             "snippet": {
               "publishedAt": "2019-12-20T04:06:36Z",
@@ -71652,7 +71706,7 @@
     "pages": [
       {
         "kind": "youtube#playlistItemListResponse",
-        "etag": "5PnK80SyjEqpfDrmvi1VSlpaTPw",
+        "etag": "6IgJ81ABfDf82nppPD3Oei9Irag",
         "nextPageToken": "EAAaHlBUOkNESWlFRE13UkRVd1FqSkZNVVkzT0VORE1VRQ",
         "items": [
           {
@@ -71902,7 +71956,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "k3NbRDb4gbnWSPG6xpjUgNFhuis",
+            "etag": "GXpz_AFuz3pYsm9AeZ_iVy-GmHM",
             "id": "UExXMjhxR3hQbW1ib3I2R2VPT3hYNGZFWHBTdnZ4N0lOdS4zRjM0MkVCRTg0MkYyQTM0",
             "snippet": {
               "publishedAt": "2016-12-14T18:47:31Z",
@@ -72735,7 +72789,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "3RJDrlpHxO7sMEWwC1wNOowoeJg",
+            "etag": "uIv31Cml95NTzHaJIa6AIS8a1fQ",
             "id": "UExXMjhxR3hQbW1ib3I2R2VPT3hYNGZFWHBTdnZ4N0lOdS45RjNFMDhGQ0Q2RkFCQTc1",
             "snippet": {
               "publishedAt": "2016-12-14T18:47:45Z",
@@ -78747,7 +78801,7 @@
     "pages": [
       {
         "kind": "youtube#playlistItemListResponse",
-        "etag": "TK31N_8dEiqeP36mde4mbak-dGg",
+        "etag": "WuSofcwZB5Bt7YJxaWj8VrNwuP0",
         "items": [
           {
             "kind": "youtube#playlistItem",
@@ -78849,7 +78903,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "Rlv4Ded8OYN4oyfq-eQCXUG_Q34",
+            "etag": "clhmU3GlCzN5ZWcyZzz-FtXzCIk",
             "id": "UExXMjhxR3hQbW1icUNYRXBHVlBKT21kd1NmaDJaYnBrRC4wMTcyMDhGQUE4NTIzM0Y5",
             "snippet": {
               "publishedAt": "2016-12-14T15:09:57Z",
@@ -79833,11 +79887,11 @@
     "pages": [
       {
         "kind": "youtube#playlistItemListResponse",
-        "etag": "yLNnN9Ea21pD8CKfGxsOWB9zv0c",
+        "etag": "sQXTnx2MGMJ3IK1EI1TvlmtG820",
         "items": [
           {
             "kind": "youtube#playlistItem",
-            "etag": "wVcfqnvWfbgi93XQM0phUE3Ipxc",
+            "etag": "TewtcNqQTXyjH5Do52PH5vfHsZQ",
             "id": "UExXMjhxR3hQbW1iclZhZFdHVzFJYVhLQVVZS0tCX0N0My40NzZCMERDMjVEN0RFRThB",
             "snippet": {
               "publishedAt": "2016-12-12T17:03:24Z",
@@ -82923,7 +82977,7 @@
     "pages": [
       {
         "kind": "youtube#playlistItemListResponse",
-        "etag": "Rv4SqcDge3vgqV3XBtR_sSBwArQ",
+        "etag": "rCb7I3eU7WmuSlGKltUKpsub7vc",
         "items": [
           {
             "kind": "youtube#playlistItem",
@@ -83020,7 +83074,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "h8KuZoLsbzktXnXaVjCbzUN5g4M",
+            "etag": "5i9JxhJM6yCOSW8R2AKh6mMuD-8",
             "id": "UExXMjhxR3hQbW1ib2hYSlEwV3YxRmM1ZFptdHczbVlSNi4wOTA3OTZBNzVEMTUzOTMy",
             "snippet": {
               "publishedAt": "2014-11-07T04:20:06Z",
@@ -83412,7 +83466,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "vxNlDN2sdT_YhbPLWoImWA35ue8",
+            "etag": "7rq2y2GigqJJ-HfqNDRYNUYyV5Y",
             "id": "UExXMjhxR3hQbW1ib2hYSlEwV3YxRmM1ZFptdHczbVlSNi5EMEEwRUY5M0RDRTU3NDJC",
             "snippet": {
               "publishedAt": "2015-01-02T04:32:19Z",
@@ -83461,7 +83515,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "UOPgyOedIiAzrFr17RybqjwpNDw",
+            "etag": "kjZ72uQzRZeXMNfQJyr8imdGk5o",
             "id": "UExXMjhxR3hQbW1ib2hYSlEwV3YxRmM1ZFptdHczbVlSNi45ODRDNTg0QjA4NkFBNkQy",
             "snippet": {
               "publishedAt": "2015-01-09T14:25:57Z",
@@ -85657,7 +85711,7 @@
     "pages": [
       {
         "kind": "youtube#playlistItemListResponse",
-        "etag": "Vdz-waj2bpwJUDmRdOfYkPNmbSc",
+        "etag": "j6DRdcaGq3CbKVKuOteF2t5G-K8",
         "nextPageToken": "EAAaHlBUOkNESWlFRGs0TkVNMU9EUkNNRGcyUVVFMlJESQ",
         "items": [
           {
@@ -87807,7 +87861,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "udyWEgzKx5AKSu_ZU4Lq7Pdlm9g",
+            "etag": "iuLOqgHeuhPNxmOH-D_hnWEMV90",
             "id": "UExXMjhxR3hQbW1ib3ZRZ0tnVF9JYURTemRyeDZDYVhYLS41MjE1MkI0OTQ2QzJGNzNG",
             "snippet": {
               "publishedAt": "2014-10-22T13:59:13Z",
@@ -88303,7 +88357,7 @@
       },
       {
         "kind": "youtube#playlistItemListResponse",
-        "etag": "uW8RW1ZTeNrCGIHosvw4VspWaMc",
+        "etag": "yG5E6JgHiLrFARuorexM9Ss2w5w",
         "nextPageToken": "EAAaHlBUOkNHUWlFRUpETlRCRVFqY3pPVEZDTjBFelFUUQ",
         "prevPageToken": "EAEaHlBUOkNESWlFRGs0TkVNMU9EUkNNRGcyUVVFMlJESQ",
         "items": [
@@ -88652,7 +88706,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "xOvhz9tlcpqau2QjAqcVF-edTyE",
+            "etag": "WnNDS_yy2TOlwUnNO3_Rw6HvlIY",
             "id": "UExXMjhxR3hQbW1ib3ZRZ0tnVF9JYURTemRyeDZDYVhYLS45RTgxNDRBMzUwRjQ0MDhC",
             "snippet": {
               "publishedAt": "2014-10-23T02:21:44Z",
@@ -93632,7 +93686,7 @@
       },
       {
         "kind": "youtube#playlistItemListResponse",
-        "etag": "acFgFaQ25LJmClTDcB5pHgw3MGI",
+        "etag": "Md79i1-1Z7-ilxceyzU8Qmn3Y-E",
         "prevPageToken": "EAEaH1BUOkNKWUJJaEEwTlRCR1JERTVNRGcyUTBORU9ESTQ",
         "items": [
           {
@@ -93833,7 +93887,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "LSbS_Vm5klBzJwuIwjzWPOfTZuA",
+            "etag": "VN92UB2kxE6bBXD5ybaR5RLWz8s",
             "id": "UExXMjhxR3hQbW1ib3ZRZ0tnVF9JYURTemRyeDZDYVhYLS40QTY5NjQzQkQzMjgwNjhD",
             "snippet": {
               "publishedAt": "2016-12-12T04:28:25Z",
@@ -94470,7 +94524,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "gowFUOlqvBluYXz91NFNwbVvfK0",
+            "etag": "LxvXujjCLxNC8mZa6k_Zks6SvHk",
             "id": "UExXMjhxR3hQbW1ib3ZRZ0tnVF9JYURTemRyeDZDYVhYLS4zQTkyMjEwN0U0QkU3RDg5",
             "snippet": {
               "publishedAt": "2016-12-12T04:28:25Z",
@@ -95717,7 +95771,7 @@
     "pages": [
       {
         "kind": "youtube#playlistItemListResponse",
-        "etag": "CUHjgPdE07lRQg3QLJUkbs3gJ3M",
+        "etag": "Lfd_Ex98Jl4VoCNSGqLDMNwZ5Vc",
         "items": [
           {
             "kind": "youtube#playlistItem",
@@ -95770,7 +95824,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "mi3vglOsvSqprftbEYBTYcBaN0k",
+            "etag": "NTXCUt3GFfloGA_QmmPVBYuUZcE",
             "id": "UExXMjhxR3hQbW1icm1SR2dGZF83a2E2SEplRzlycnh4WC4yODlGNEE0NkRGMEEzMEQy",
             "snippet": {
               "publishedAt": "2014-01-20T14:15:20Z",

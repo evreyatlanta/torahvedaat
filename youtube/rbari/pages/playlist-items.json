@@ -4,56 +4,114 @@
     "pages": [
       {
         "kind": "youtube#playlistItemListResponse",
-        "etag": "merY7Z030FDfHm3NmWodc4if8d0",
+        "etag": "X6B7MzYdU8zDvNy36FM3Lf4msX0",
         "items": [
           {
             "kind": "youtube#playlistItem",
-            "etag": "8WuLBIwhyjX09mqZSqNfeYdCSfc",
+            "etag": "4g2GD66VyzqJYblnbr32o9y-cog",
             "id": "UExXX1NRczYwTExvZy41NkI0NEY2RDEwNTU3Q0M2",
             "snippet": {
               "publishedAt": "2026-12-08T02:18:41Z",
               "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
-              "title": "Private video",
-              "description": "This video is private.",
-              "thumbnails": {},
+              "title": "Zohar Mikets: Living Fully While We Wait | Rav Eliyahu Bari",
+              "description": "How can we stay connected with life while an important answer has yet to arrive? In this complete consolidated drashah, Rabbi Eliyahu Bari explores Zohar Mikets, chapter 1, paragraphs 1–9, with the Sulam commentary.\n\nWe follow the movement from darkness to the Tree of Life, from forgetfulness to remembrance and a river of peace. Why does judgment separated from mercy become destructive? How does daily Torah learning help us see the whole? What does Yosef’s encounter with the cupbearer teach about confidence in human assistance?\n\nThe lesson distinguishes the Zohar’s words, the Sulam’s explanations and our contemporary illustrations. Full original verse quotations are followed by translations. Yosef’s two years are not turned into a promised deadline for everyone’s deliverance.\n\nThe practical question: what good and manageable responsibility can we fulfill today, without postponing our entire life until the answer comes?\n\nSource: Zohar Mikets, chapter 1, paragraphs 1–9, supplied pages 151–155. This is a standalone consolidated drashah; the separate five line-by-line lessons remain available in the same series.",
+              "thumbnails": {
+                "default": {
+                  "url": "https://i.ytimg.com/vi/0rzn4SS-I30/default.jpg",
+                  "width": 120,
+                  "height": 90
+                },
+                "medium": {
+                  "url": "https://i.ytimg.com/vi/0rzn4SS-I30/mqdefault.jpg",
+                  "width": 320,
+                  "height": 180
+                },
+                "high": {
+                  "url": "https://i.ytimg.com/vi/0rzn4SS-I30/hqdefault.jpg",
+                  "width": 480,
+                  "height": 360
+                },
+                "standard": {
+                  "url": "https://i.ytimg.com/vi/0rzn4SS-I30/sddefault.jpg",
+                  "width": 640,
+                  "height": 480
+                },
+                "maxres": {
+                  "url": "https://i.ytimg.com/vi/0rzn4SS-I30/maxresdefault.jpg",
+                  "width": 1280,
+                  "height": 720
+                }
+              },
               "channelTitle": "Rabbi Eliyahu Bari",
               "playlistId": "PLW_SQs60LLog",
               "position": 0,
               "resourceId": {
                 "kind": "youtube#video",
                 "videoId": "0rzn4SS-I30"
-              }
+              },
+              "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+              "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
             },
             "contentDetails": {
-              "videoId": "0rzn4SS-I30"
+              "videoId": "0rzn4SS-I30",
+              "videoPublishedAt": "2026-12-10T12:00:00Z"
             },
             "status": {
-              "privacyStatus": "private"
+              "privacyStatus": "public"
             }
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "PkRsAbSAgM8dys_agMW6MRWvioc",
+            "etag": "qOCQYl84bJMRTSbLiz9WT38_amo",
             "id": "UExXX1NRczYwTExvZy4yODlGNEE0NkRGMEEzMEQy",
             "snippet": {
               "publishedAt": "2026-12-08T02:28:34Z",
               "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
-              "title": "Private video",
-              "description": "This video is private.",
-              "thumbnails": {},
+              "title": "Zohar Miketz | Pharaoh’s Troubled Dream: The Search for Understanding | Rav Eliyahu Bari",
+              "description": "Why did Pharaoh’s dream trouble him, and why could Egypt’s wise men not explain it? Rav Eliyahu Bari explores Zohar Miketz, section 3, paragraphs 27–31: Pharaoh and Nevuchadnezzar, an unsettled spirit, and the responsibility of interpretation.\n\nThe lesson considers how to separate facts from assumptions, listen carefully, and take a responsible next step.",
+              "thumbnails": {
+                "default": {
+                  "url": "https://i.ytimg.com/vi/gie_DoC7IV0/default.jpg",
+                  "width": 120,
+                  "height": 90
+                },
+                "medium": {
+                  "url": "https://i.ytimg.com/vi/gie_DoC7IV0/mqdefault.jpg",
+                  "width": 320,
+                  "height": 180
+                },
+                "high": {
+                  "url": "https://i.ytimg.com/vi/gie_DoC7IV0/hqdefault.jpg",
+                  "width": 480,
+                  "height": 360
+                },
+                "standard": {
+                  "url": "https://i.ytimg.com/vi/gie_DoC7IV0/sddefault.jpg",
+                  "width": 640,
+                  "height": 480
+                },
+                "maxres": {
+                  "url": "https://i.ytimg.com/vi/gie_DoC7IV0/maxresdefault.jpg",
+                  "width": 1280,
+                  "height": 720
+                }
+              },
               "channelTitle": "Rabbi Eliyahu Bari",
               "playlistId": "PLW_SQs60LLog",
               "position": 1,
               "resourceId": {
                 "kind": "youtube#video",
                 "videoId": "gie_DoC7IV0"
-              }
+              },
+              "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+              "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
             },
             "contentDetails": {
-              "videoId": "gie_DoC7IV0"
+              "videoId": "gie_DoC7IV0",
+              "videoPublishedAt": "2026-12-10T12:15:21Z"
             },
             "status": {
-              "privacyStatus": "private"
+              "privacyStatus": "public"
             }
           }
         ],
@@ -15719,7 +15777,7 @@
       },
       {
         "kind": "youtube#playlistItemListResponse",
-        "etag": "0pdk1k5-Sz4g8vPF1Tf38B0Iy2A",
+        "etag": "9w9YAbTgJBht52KJwBsk4U4xZKs",
         "prevPageToken": "EAEaHlBUOkNESWlFRFUyUWpRMFJqWkVNVEExTlRkRFF6WQ",
         "items": [
           {
@@ -17781,7 +17839,115 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "sxUxrg_thPQzn_-gbgjtGFnPleg",
+            "etag": "TCMXNwS65g7adMJ9L6908PqvUxU",
+            "id": "UExVSVhRWXgwcGNwTS5EMUJFNzRCNDRFQjE5RjM4",
+            "snippet": {
+              "publishedAt": "2026-12-08T02:15:52Z",
+              "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+              "title": "Zohar Mikets: Living Fully While We Wait | Rav Eliyahu Bari",
+              "description": "How can we stay connected with life while an important answer has yet to arrive? In this complete consolidated drashah, Rabbi Eliyahu Bari explores Zohar Mikets, chapter 1, paragraphs 1–9, with the Sulam commentary.\n\nWe follow the movement from darkness to the Tree of Life, from forgetfulness to remembrance and a river of peace. Why does judgment separated from mercy become destructive? How does daily Torah learning help us see the whole? What does Yosef’s encounter with the cupbearer teach about confidence in human assistance?\n\nThe lesson distinguishes the Zohar’s words, the Sulam’s explanations and our contemporary illustrations. Full original verse quotations are followed by translations. Yosef’s two years are not turned into a promised deadline for everyone’s deliverance.\n\nThe practical question: what good and manageable responsibility can we fulfill today, without postponing our entire life until the answer comes?\n\nSource: Zohar Mikets, chapter 1, paragraphs 1–9, supplied pages 151–155. This is a standalone consolidated drashah; the separate five line-by-line lessons remain available in the same series.",
+              "thumbnails": {
+                "default": {
+                  "url": "https://i.ytimg.com/vi/0rzn4SS-I30/default.jpg",
+                  "width": 120,
+                  "height": 90
+                },
+                "medium": {
+                  "url": "https://i.ytimg.com/vi/0rzn4SS-I30/mqdefault.jpg",
+                  "width": 320,
+                  "height": 180
+                },
+                "high": {
+                  "url": "https://i.ytimg.com/vi/0rzn4SS-I30/hqdefault.jpg",
+                  "width": 480,
+                  "height": 360
+                },
+                "standard": {
+                  "url": "https://i.ytimg.com/vi/0rzn4SS-I30/sddefault.jpg",
+                  "width": 640,
+                  "height": 480
+                },
+                "maxres": {
+                  "url": "https://i.ytimg.com/vi/0rzn4SS-I30/maxresdefault.jpg",
+                  "width": 1280,
+                  "height": 720
+                }
+              },
+              "channelTitle": "Rabbi Eliyahu Bari",
+              "playlistId": "PLUIXQYx0pcpM",
+              "position": 88,
+              "resourceId": {
+                "kind": "youtube#video",
+                "videoId": "0rzn4SS-I30"
+              },
+              "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+              "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
+            },
+            "contentDetails": {
+              "videoId": "0rzn4SS-I30",
+              "videoPublishedAt": "2026-12-10T12:00:00Z"
+            },
+            "status": {
+              "privacyStatus": "public"
+            }
+          },
+          {
+            "kind": "youtube#playlistItem",
+            "etag": "vTXk-ygokSpeu-MKRBNT6iLY4yY",
+            "id": "UExVSVhRWXgwcGNwTS44QjNCNkRENjNFQTBEMUND",
+            "snippet": {
+              "publishedAt": "2026-12-08T02:28:34Z",
+              "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+              "title": "Zohar Miketz | Pharaoh’s Troubled Dream: The Search for Understanding | Rav Eliyahu Bari",
+              "description": "Why did Pharaoh’s dream trouble him, and why could Egypt’s wise men not explain it? Rav Eliyahu Bari explores Zohar Miketz, section 3, paragraphs 27–31: Pharaoh and Nevuchadnezzar, an unsettled spirit, and the responsibility of interpretation.\n\nThe lesson considers how to separate facts from assumptions, listen carefully, and take a responsible next step.",
+              "thumbnails": {
+                "default": {
+                  "url": "https://i.ytimg.com/vi/gie_DoC7IV0/default.jpg",
+                  "width": 120,
+                  "height": 90
+                },
+                "medium": {
+                  "url": "https://i.ytimg.com/vi/gie_DoC7IV0/mqdefault.jpg",
+                  "width": 320,
+                  "height": 180
+                },
+                "high": {
+                  "url": "https://i.ytimg.com/vi/gie_DoC7IV0/hqdefault.jpg",
+                  "width": 480,
+                  "height": 360
+                },
+                "standard": {
+                  "url": "https://i.ytimg.com/vi/gie_DoC7IV0/sddefault.jpg",
+                  "width": 640,
+                  "height": 480
+                },
+                "maxres": {
+                  "url": "https://i.ytimg.com/vi/gie_DoC7IV0/maxresdefault.jpg",
+                  "width": 1280,
+                  "height": 720
+                }
+              },
+              "channelTitle": "Rabbi Eliyahu Bari",
+              "playlistId": "PLUIXQYx0pcpM",
+              "position": 89,
+              "resourceId": {
+                "kind": "youtube#video",
+                "videoId": "gie_DoC7IV0"
+              },
+              "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+              "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
+            },
+            "contentDetails": {
+              "videoId": "gie_DoC7IV0",
+              "videoPublishedAt": "2026-12-10T12:15:21Z"
+            },
+            "status": {
+              "privacyStatus": "public"
+            }
+          },
+          {
+            "kind": "youtube#playlistItem",
+            "etag": "XtG6uUSYXov6TwpAIUU59nK3Pww",
             "id": "UExVSVhRWXgwcGNwTS41ODIyMTgwQzA4NjJCQkZC",
             "snippet": {
               "publishedAt": "2026-12-03T02:19:32Z",
@@ -17791,7 +17957,7 @@
               "thumbnails": {},
               "channelTitle": "Rabbi Eliyahu Bari",
               "playlistId": "PLUIXQYx0pcpM",
-              "position": 88,
+              "position": 90,
               "resourceId": {
                 "kind": "youtube#video",
                 "videoId": "kJmFxV3X4Ho"
@@ -17806,7 +17972,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "WpbFT72dGn7KWtdo1qAHeeXFONo",
+            "etag": "sJOf43OwdCgRaXNAz7oNdf8WUyo",
             "id": "UExVSVhRWXgwcGNwTS4xMzgwMzBERjQ4NjEzNUE5",
             "snippet": {
               "publishedAt": "2026-06-15T23:09:31Z",
@@ -17816,7 +17982,7 @@
               "thumbnails": {},
               "channelTitle": "Rabbi Eliyahu Bari",
               "playlistId": "PLUIXQYx0pcpM",
-              "position": 89,
+              "position": 91,
               "resourceId": {
                 "kind": "youtube#video",
                 "videoId": "f-fldiV-iI8"
@@ -17831,7 +17997,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "5pQQZMQZexLL5xzIV5q4beknQbs",
+            "etag": "8UJ76F31P2NzBJIB8VEU23Kye9M",
             "id": "UExVSVhRWXgwcGNwTS4zMEQ1MEIyRTFGNzhDQzFB",
             "snippet": {
               "publishedAt": "2026-06-15T23:09:31Z",
@@ -17841,7 +18007,7 @@
               "thumbnails": {},
               "channelTitle": "Rabbi Eliyahu Bari",
               "playlistId": "PLUIXQYx0pcpM",
-              "position": 90,
+              "position": 92,
               "resourceId": {
                 "kind": "youtube#video",
                 "videoId": "Uwp_gICTrOY"
@@ -17856,7 +18022,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "FChnQL7BK-ZMsHe51t__pqZr1Q0",
+            "etag": "uWAgYmYSM06hTIZ3IZhZo9pTVv4",
             "id": "UExVSVhRWXgwcGNwTS42Qzk5MkEzQjVFQjYwRDA4",
             "snippet": {
               "publishedAt": "2026-06-15T23:09:31Z",
@@ -17866,7 +18032,7 @@
               "thumbnails": {},
               "channelTitle": "Rabbi Eliyahu Bari",
               "playlistId": "PLUIXQYx0pcpM",
-              "position": 91,
+              "position": 93,
               "resourceId": {
                 "kind": "youtube#video",
                 "videoId": "V9HLSkdw5wk"
@@ -17881,7 +18047,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "zG3i0_zKea1kHWtKubnwnytlDZg",
+            "etag": "xOyZMTG8v2jrjJpNlQFkST51Rco",
             "id": "UExVSVhRWXgwcGNwTS41NTZEOThBNThFOUVGQkVB",
             "snippet": {
               "publishedAt": "2026-06-15T23:09:32Z",
@@ -17891,7 +18057,7 @@
               "thumbnails": {},
               "channelTitle": "Rabbi Eliyahu Bari",
               "playlistId": "PLUIXQYx0pcpM",
-              "position": 92,
+              "position": 94,
               "resourceId": {
                 "kind": "youtube#video",
                 "videoId": "kyHMXaGfp_A"
@@ -17906,7 +18072,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "iZYI0gFdjgxocrRk6b34WsRj52w",
+            "etag": "DDIRKht4Kv4ZzGfx_Bnuqv2PCWE",
             "id": "UExVSVhRWXgwcGNwTS43NERCMDIzQzFBMERCMEE3",
             "snippet": {
               "publishedAt": "2026-06-15T23:09:32Z",
@@ -17916,7 +18082,7 @@
               "thumbnails": {},
               "channelTitle": "Rabbi Eliyahu Bari",
               "playlistId": "PLUIXQYx0pcpM",
-              "position": 93,
+              "position": 95,
               "resourceId": {
                 "kind": "youtube#video",
                 "videoId": "oiJceFE8zwM"
@@ -17931,7 +18097,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "TbeMPTPaa1F8_FfroF8TuWI3XKI",
+            "etag": "K8-t1KpYk05eTbflnNFJK1if1B0",
             "id": "UExVSVhRWXgwcGNwTS5GNjAwN0Y0QTFGOTVDMEMy",
             "snippet": {
               "publishedAt": "2026-06-15T23:09:33Z",
@@ -17941,7 +18107,7 @@
               "thumbnails": {},
               "channelTitle": "Rabbi Eliyahu Bari",
               "playlistId": "PLUIXQYx0pcpM",
-              "position": 94,
+              "position": 96,
               "resourceId": {
                 "kind": "youtube#video",
                 "videoId": "MOrugV6TkZc"
@@ -17956,7 +18122,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "AreC-mXXAdnMOAOEKoo9uYelOGA",
+            "etag": "6odgK7Olzy6FRvALm6mJ8gnPEuo",
             "id": "UExVSVhRWXgwcGNwTS5CQkEwRDA0MDkwNUM2MDY1",
             "snippet": {
               "publishedAt": "2026-06-15T23:09:33Z",
@@ -17966,7 +18132,7 @@
               "thumbnails": {},
               "channelTitle": "Rabbi Eliyahu Bari",
               "playlistId": "PLUIXQYx0pcpM",
-              "position": 95,
+              "position": 97,
               "resourceId": {
                 "kind": "youtube#video",
                 "videoId": "S9iE1RdrBj8"
@@ -17981,7 +18147,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "TCQMQHZL08kmYjyP5b_WToxTPmE",
+            "etag": "YXePEai3H7JE_jGNq6e_KvU8sY8",
             "id": "UExVSVhRWXgwcGNwTS4wNEU1MTI4NkZEMzVBN0JF",
             "snippet": {
               "publishedAt": "2026-06-15T23:09:34Z",
@@ -17991,7 +18157,7 @@
               "thumbnails": {},
               "channelTitle": "Rabbi Eliyahu Bari",
               "playlistId": "PLUIXQYx0pcpM",
-              "position": 96,
+              "position": 98,
               "resourceId": {
                 "kind": "youtube#video",
                 "videoId": "ayghgglghGM"
@@ -18006,7 +18172,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "2PlQt2832MMpU1x2QXBl593hJE4",
+            "etag": "T9uaA9Qgspc5_LjkFqLSxLD7rLc",
             "id": "UExVSVhRWXgwcGNwTS4wMTYxQzVBRDI1NEVDQUZE",
             "snippet": {
               "publishedAt": "2026-06-15T23:09:35Z",
@@ -18016,7 +18182,7 @@
               "thumbnails": {},
               "channelTitle": "Rabbi Eliyahu Bari",
               "playlistId": "PLUIXQYx0pcpM",
-              "position": 97,
+              "position": 99,
               "resourceId": {
                 "kind": "youtube#video",
                 "videoId": "uYYSdWh74Nk"
@@ -18024,56 +18190,6 @@
             },
             "contentDetails": {
               "videoId": "uYYSdWh74Nk"
-            },
-            "status": {
-              "privacyStatus": "private"
-            }
-          },
-          {
-            "kind": "youtube#playlistItem",
-            "etag": "39tnkDXSg871Q634sDJ6mxJU5CI",
-            "id": "UExVSVhRWXgwcGNwTS5EMUJFNzRCNDRFQjE5RjM4",
-            "snippet": {
-              "publishedAt": "2026-12-08T02:15:52Z",
-              "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
-              "title": "Private video",
-              "description": "This video is private.",
-              "thumbnails": {},
-              "channelTitle": "Rabbi Eliyahu Bari",
-              "playlistId": "PLUIXQYx0pcpM",
-              "position": 98,
-              "resourceId": {
-                "kind": "youtube#video",
-                "videoId": "0rzn4SS-I30"
-              }
-            },
-            "contentDetails": {
-              "videoId": "0rzn4SS-I30"
-            },
-            "status": {
-              "privacyStatus": "private"
-            }
-          },
-          {
-            "kind": "youtube#playlistItem",
-            "etag": "r2S_pVMpHKq4qbgX2yia25nlaAM",
-            "id": "UExVSVhRWXgwcGNwTS44QjNCNkRENjNFQTBEMUND",
-            "snippet": {
-              "publishedAt": "2026-12-08T02:28:34Z",
-              "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
-              "title": "Private video",
-              "description": "This video is private.",
-              "thumbnails": {},
-              "channelTitle": "Rabbi Eliyahu Bari",
-              "playlistId": "PLUIXQYx0pcpM",
-              "position": 99,
-              "resourceId": {
-                "kind": "youtube#video",
-                "videoId": "gie_DoC7IV0"
-              }
-            },
-            "contentDetails": {
-              "videoId": "gie_DoC7IV0"
             },
             "status": {
               "privacyStatus": "private"

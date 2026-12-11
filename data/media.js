@@ -1,6 +1,56 @@
 {
   "items": [
     {
+      "id": "L8Dqonn6i-Q",
+      "type": "video",
+      "source": "youtube",
+      "title": "Комментарии для Субботнего Стола - глава \"МИКЕЦ\"",
+      "url": "https://www.youtube.com/watch?v=L8Dqonn6i-Q",
+      "description": [],
+      "tags": [
+        "torah",
+        "rzelman",
+        "toravedaat"
+      ],
+      "thumbnailUrl": "https://i.ytimg.com/vi/L8Dqonn6i-Q/hqdefault.jpg",
+      "date": "2026-12-10T10:44:37Z",
+      "sort": 1000000
+    },
+    {
+      "id": "0rzn4SS-I30",
+      "type": "video",
+      "source": "youtube",
+      "title": "Zohar Mikets: Living Fully While We Wait | Rav Eliyahu Bari",
+      "url": "https://www.youtube.com/watch?v=0rzn4SS-I30",
+      "description": [
+        "How can we stay connected with life while an important answer has yet to arrive? In this complete consolidated drashah, Rabbi Eliyahu Bari explores Zohar Mikets, chapter 1, paragraphs 1–9, with the Sulam commentary.\n\nWe follow the movement from darkness to the Tree of Life, from forgetfulness to remembrance and a river of peace. Why does judgment separated from mercy become destructive? How does daily Torah learning help us see the whole? What does Yosef’s encounter with the cupbearer teach about confidence in human assistance?\n\nThe lesson distinguishes the Zohar’s words, the Sulam’s explanations and our contemporary illustrations. Full original verse quotations are followed by translations. Yosef’s two years are not turned into a promised deadline for everyone’s deliverance.\n\nThe practical question: what good and manageable responsibility can we fulfill today, without postponing our entire life until the answer comes?\n\nSource: Zohar Mikets, chapter 1, paragraphs 1–9, supplied pages 151–155. This is a standalone consolidated drashah; the separate five line-by-line lessons remain available in the same series."
+      ],
+      "tags": [
+        "torah",
+        "rbari"
+      ],
+      "thumbnailUrl": "https://i.ytimg.com/vi/0rzn4SS-I30/hqdefault.jpg",
+      "date": "2026-12-10T12:00:00Z",
+      "sort": 1000000
+    },
+    {
+      "id": "gie_DoC7IV0",
+      "type": "video",
+      "source": "youtube",
+      "title": "Zohar Miketz | Pharaoh’s Troubled Dream: The Search for Understanding | Rav Eliyahu Bari",
+      "url": "https://www.youtube.com/watch?v=gie_DoC7IV0",
+      "description": [
+        "Why did Pharaoh’s dream trouble him, and why could Egypt’s wise men not explain it? Rav Eliyahu Bari explores Zohar Miketz, section 3, paragraphs 27–31: Pharaoh and Nevuchadnezzar, an unsettled spirit, and the responsibility of interpretation.\n\nThe lesson considers how to separate facts from assumptions, listen carefully, and take a responsible next step."
+      ],
+      "tags": [
+        "torah",
+        "rbari"
+      ],
+      "thumbnailUrl": "https://i.ytimg.com/vi/gie_DoC7IV0/hqdefault.jpg",
+      "date": "2026-12-10T12:15:21Z",
+      "sort": 1000000
+    },
+    {
       "id": "86YneepvlWQ",
       "type": "video",
       "source": "youtube",
@@ -33183,7 +33233,7 @@
     },
     {
       "id": "PLW_SQs60LLog",
-      "count": 0
+      "count": 2
     },
     {
       "id": "PLF054Y4_3-BU",
@@ -33231,7 +33281,7 @@
     },
     {
       "id": "PLUIXQYx0pcpM",
-      "count": 86
+      "count": 88
     },
     {
       "id": "PLDKe3hTC3Ilv2pw0JZLha--hdGnDhZrWC",
@@ -33279,11 +33329,11 @@
     },
     {
       "id": "rbari-en",
-      "count": 86
+      "count": 88
     },
     {
       "id": "rbari",
-      "count": 381
+      "count": 383
     },
     {
       "id": "PLW28qGxPmmboQc5JYgXPQrz0qFsLrYa59",
@@ -33351,7 +33401,7 @@
     },
     {
       "id": "PLW28qGxPmmbrZElca1SzLDg-AwqPCNxVh",
-      "count": 43
+      "count": 44
     },
     {
       "id": "PLW28qGxPmmbrkawdHttZ2Q4lWNRJnY9zZ",
@@ -33363,7 +33413,7 @@
     },
     {
       "id": "parsha",
-      "count": 90
+      "count": 91
     },
     {
       "id": "PLW28qGxPmmbrr8UGiTTllSVvpOjcwZq-3",
@@ -33379,7 +33429,7 @@
     },
     {
       "id": "rzelman",
-      "count": 1170
+      "count": 1171
     },
     {
       "id": "PLW28qGxPmmbqZ-8rbQJ_u4dgaXKe6Se0E",
@@ -33401,7 +33451,7 @@
     },
     {
       "tag": "rbari",
-      "count": 385
+      "count": 387
     },
     {
       "tag": "rkrelin",
@@ -33409,7 +33459,7 @@
     },
     {
       "tag": "rzelman",
-      "count": 1170
+      "count": 1171
     },
     {
       "tag": "show",
@@ -33417,11 +33467,11 @@
     },
     {
       "tag": "torah",
-      "count": 1559
+      "count": 1562
     },
     {
       "tag": "toravedaat",
-      "count": 1634
+      "count": 1635
     }
   ]
 }
