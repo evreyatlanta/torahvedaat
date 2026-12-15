@@ -1,18 +1,72 @@
 [
   {
     "kind": "youtube#playlistItemListResponse",
-    "etag": "4-TCjoaWHojW88TOa5uEstDbcXs",
-    "nextPageToken": "EAAaHlBUOkNESWlFRGRHTlRNeE0wWTFNa1l6TXpKQlJFUQ",
+    "etag": "iA0FoYCWDymH8P_iFwrDYZj1OmA",
+    "nextPageToken": "EAAaHlBUOkNESWlFRVV6UVVKRk5FVTNRamRHTkRoRVJUTQ",
     "items": [
       {
         "kind": "youtube#playlistItem",
-        "etag": "AKX8w0nL4s5W8Who-kuSJau5mwQ",
+        "etag": "WO1C1DGM1XKZV43cePYg5lZjjlY",
+        "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLmwyTFBpQzJlTml3",
+        "snippet": {
+          "publishedAt": "2026-12-15T01:53:36Z",
+          "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+          "title": "Почему Йосеф испытал братьев? | Ваигаш · Ор аХаим | Рав Элиягу Бари",
+          "description": "Что убедило Йосефа, что братья изменились? Отрывок из урока по главе Ваигаш с комментарием Ор аХаим.\n\nПолный урок: https://www.youtube.com/watch?v=XNJ5Is0p8PY\n\n#Ваигаш #Тора #Shorts",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/l2LPiC2eNiw/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/l2LPiC2eNiw/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/l2LPiC2eNiw/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/l2LPiC2eNiw/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/l2LPiC2eNiw/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Rabbi Eliyahu Bari",
+          "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
+          "position": 0,
+          "resourceId": {
+            "kind": "youtube#video",
+            "videoId": "l2LPiC2eNiw"
+          },
+          "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+          "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
+        },
+        "contentDetails": {
+          "videoId": "l2LPiC2eNiw",
+          "videoPublishedAt": "2026-12-15T01:53:36Z"
+        },
+        "status": {
+          "privacyStatus": "public"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "mr26kAYIq7i5_HzPzgP6CLBCxYc",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLnBSd0JpYUhRcVYw",
         "snippet": {
           "publishedAt": "2026-12-11T02:33:33Z",
           "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
           "title": "Зоар Микец: как жить, пока ждёшь ответа | Рав Элиягу Бари",
-          "description": "Как сохранить связь с жизнью, когда важный ответ ещё не пришёл? В этой полной сводной драше Рав Элиягу Бари разбирает первую главу Зоара Микец, §§ 1–9, с пояснениями комментария «Сулам».\n\nМы прослеживаем движение от тьмы к Древу жизни, от забвения к памятованию и реке мира. Почему суд, оторванный от милости, становится разрушительным? Как ежедневное учение Торы помогает увидеть целое? Что рассказ о Йосефе и виночерпии говорит об уверенности в человеческой помощи?\n\nВ уроке сохранены различия между словами Зоара, пояснениями «Сулам» и нашими жизненными примерами. Полные оригиналы цитируемых стихов сопровождаются переводом. Два года Йосефа не превращаются в обещание срока избавления для каждого человека.\n\nПрактический вопрос драши: какое доброе и посильное дело можно сделать сегодня, не откладывая всю жизнь до желанного ответа?\n\nИсточник: Зоар Микец, глава 1, §§ 1–9, предоставленные страницы 151–155. Это самостоятельная сводная драша; отдельные пять построчных уроков доступны в той же серии.",
+          "description": "Как сохранить связь с жизнью, когда важный ответ ещё не пришёл? В этой полной сводной драше Рав Элиягу Бари разбирает первую главу Зоара Микец, §§ 1–9, с пояснениями комментария «Сулам».\n\nМы прослеживаем движение от тьмы к Древу жизни, от забвения к памятованию и реке мира. Почему суд, оторванный от милости, становится разрушительным? Как ежедневное учение Торы помогает увидеть целое? Что рассказ о Йосефе и виночерпии говорит об уверенности в человеческой помощи?\n\nВ уроке сохранены различия между словами Зоара, пояснениями «Сулам» и нашими жизненными примерами. Полные оригиналы цитируемых стихов сопровождаются переводом. Два года Йосефа не превращаются в обещание срока избавления для каждого человека.\n\nПрактический вопрос драши: какое доброе и посильное дело можно сделать сегодня, не откладывая всю жизнь до желанного ответа?\n\nИсточник: Зоар Микец, глава 1, §§ 1–9, предоставленные страницы 151–155. Это самостоятельная сводная драша; отдельные пять построчных уроков доступны в той же серии.\n\nTorah lessons • Уроки Торы\nEnglish\nWhatsApp: https://whatsapp.com/channel/0029VbEVwa66xCSLX9N7Ra0b\nTelegram: https://t.me/RabbiEliyahuBari\nРусский\nWhatsApp: https://whatsapp.com/channel/0029VbEgEYDDuMRf7ERqmu2b\nTelegram: https://t.me/RabbiEliyahuBariRU",
           "thumbnails": {
             "default": {
               "url": "https://i.ytimg.com/vi/pRwBiaHQqV0/default.jpg",
@@ -42,7 +96,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 0,
+          "position": 1,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "pRwBiaHQqV0"
@@ -60,13 +114,13 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "bqg7tO1BbMQ2SK7_QHd2KAqwqiQ",
+        "etag": "YpAn5MiiXE-3dLuUlFCD0DyMNUY",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLnhCVzNyZlJhZkVJ",
         "snippet": {
           "publishedAt": "2026-12-11T02:29:24Z",
           "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
           "title": "Зоар Микец | Тревожный сон фараона: как найти понимание | Рав Элиягу Бари",
-          "description": "Почему сон фараона встревожил его, а египетские мудрецы не смогли объяснить увиденное? Рав Элиягу Бари разбирает Зоар Микец, раздел 3, пункты 27–31: сравнение фараона и Невухаднецара, неустойчивость духа и ответственность за толкование.\n\nУрок предлагает отличать факты от предположений, внимательно слушать и находить ответственный следующий шаг.",
+          "description": "Почему сон фараона встревожил его, а египетские мудрецы не смогли объяснить увиденное? Рав Элиягу Бари разбирает Зоар Микец, раздел 3, пункты 27–31: сравнение фараона и Невухаднецара, неустойчивость духа и ответственность за толкование.\n\nУрок предлагает отличать факты от предположений, внимательно слушать и находить ответственный следующий шаг.\n\nTorah lessons • Уроки Торы\nEnglish\nWhatsApp: https://whatsapp.com/channel/0029VbEVwa66xCSLX9N7Ra0b\nTelegram: https://t.me/RabbiEliyahuBari\nРусский\nWhatsApp: https://whatsapp.com/channel/0029VbEgEYDDuMRf7ERqmu2b\nTelegram: https://t.me/RabbiEliyahuBariRU",
           "thumbnails": {
             "default": {
               "url": "https://i.ytimg.com/vi/xBW3rfRafEI/default.jpg",
@@ -96,7 +150,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 1,
+          "position": 2,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "xBW3rfRafEI"
@@ -114,13 +168,13 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "I96TJi1v4nFrdgAacSuj4wC6Hm0",
+        "etag": "munmdeZ1_pL560RRtVi9EIrlRNA",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLmdpZV9Eb0M3SVYw",
         "snippet": {
           "publishedAt": "2026-12-10T12:15:21Z",
           "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
           "title": "Zohar Miketz | Pharaoh’s Troubled Dream: The Search for Understanding | Rav Eliyahu Bari",
-          "description": "Why did Pharaoh’s dream trouble him, and why could Egypt’s wise men not explain it? Rav Eliyahu Bari explores Zohar Miketz, section 3, paragraphs 27–31: Pharaoh and Nevuchadnezzar, an unsettled spirit, and the responsibility of interpretation.\n\nThe lesson considers how to separate facts from assumptions, listen carefully, and take a responsible next step.",
+          "description": "Why did Pharaoh’s dream trouble him, and why could Egypt’s wise men not explain it? Rav Eliyahu Bari explores Zohar Miketz, section 3, paragraphs 27–31: Pharaoh and Nevuchadnezzar, an unsettled spirit, and the responsibility of interpretation.\n\nThe lesson considers how to separate facts from assumptions, listen carefully, and take a responsible next step.\n\nTorah lessons • Уроки Торы\nEnglish\nWhatsApp: https://whatsapp.com/channel/0029VbEVwa66xCSLX9N7Ra0b\nTelegram: https://t.me/RabbiEliyahuBari\nРусский\nWhatsApp: https://whatsapp.com/channel/0029VbEgEYDDuMRf7ERqmu2b\nTelegram: https://t.me/RabbiEliyahuBariRU",
           "thumbnails": {
             "default": {
               "url": "https://i.ytimg.com/vi/gie_DoC7IV0/default.jpg",
@@ -150,7 +204,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 2,
+          "position": 3,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "gie_DoC7IV0"
@@ -168,13 +222,13 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "38bql3_nWTFdUoowRDVGucFqvIo",
+        "etag": "0Zv4jgdiU_-mDNqCvgbUlBfiFig",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLjByem40U1MtSTMw",
         "snippet": {
           "publishedAt": "2026-12-10T12:00:00Z",
           "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
           "title": "Zohar Mikets: Living Fully While We Wait | Rav Eliyahu Bari",
-          "description": "How can we stay connected with life while an important answer has yet to arrive? In this complete consolidated drashah, Rabbi Eliyahu Bari explores Zohar Mikets, chapter 1, paragraphs 1–9, with the Sulam commentary.\n\nWe follow the movement from darkness to the Tree of Life, from forgetfulness to remembrance and a river of peace. Why does judgment separated from mercy become destructive? How does daily Torah learning help us see the whole? What does Yosef’s encounter with the cupbearer teach about confidence in human assistance?\n\nThe lesson distinguishes the Zohar’s words, the Sulam’s explanations and our contemporary illustrations. Full original verse quotations are followed by translations. Yosef’s two years are not turned into a promised deadline for everyone’s deliverance.\n\nThe practical question: what good and manageable responsibility can we fulfill today, without postponing our entire life until the answer comes?\n\nSource: Zohar Mikets, chapter 1, paragraphs 1–9, supplied pages 151–155. This is a standalone consolidated drashah; the separate five line-by-line lessons remain available in the same series.",
+          "description": "How can we stay connected with life while an important answer has yet to arrive? In this complete consolidated drashah, Rabbi Eliyahu Bari explores Zohar Mikets, chapter 1, paragraphs 1–9, with the Sulam commentary.\n\nWe follow the movement from darkness to the Tree of Life, from forgetfulness to remembrance and a river of peace. Why does judgment separated from mercy become destructive? How does daily Torah learning help us see the whole? What does Yosef’s encounter with the cupbearer teach about confidence in human assistance?\n\nThe lesson distinguishes the Zohar’s words, the Sulam’s explanations and our contemporary illustrations. Full original verse quotations are followed by translations. Yosef’s two years are not turned into a promised deadline for everyone’s deliverance.\n\nThe practical question: what good and manageable responsibility can we fulfill today, without postponing our entire life until the answer comes?\n\nSource: Zohar Mikets, chapter 1, paragraphs 1–9, supplied pages 151–155. This is a standalone consolidated drashah; the separate five line-by-line lessons remain available in the same series.\n\nTorah lessons • Уроки Торы\nEnglish\nWhatsApp: https://whatsapp.com/channel/0029VbEVwa66xCSLX9N7Ra0b\nTelegram: https://t.me/RabbiEliyahuBari\nРусский\nWhatsApp: https://whatsapp.com/channel/0029VbEgEYDDuMRf7ERqmu2b\nTelegram: https://t.me/RabbiEliyahuBariRU",
           "thumbnails": {
             "default": {
               "url": "https://i.ytimg.com/vi/0rzn4SS-I30/default.jpg",
@@ -204,7 +258,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 3,
+          "position": 4,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "0rzn4SS-I30"
@@ -222,13 +276,13 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "3D4dByFhQcsPPdF99v_a9czKSvA",
+        "etag": "VH5q-n61aMaE1J9h9mEkAwfYrhc",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLldGa2tJQzB6UDlj",
         "snippet": {
           "publishedAt": "2026-12-08T18:04:23Z",
           "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
           "title": "Why the Hanukkah Flame Needs a Wick | Based on Zohar & Arizal | Rav Eliyahu Bari",
-          "description": "Tonight, on the fifth night, there are more flames burning on the menorah than unlit places for the first time. So where does this light come from? Not from the oil. Oil is just oil.\n\nIn this Hanukkah drasha for the night of the fifth candle (Tuesday evening, December 8, 2026), Rabbi Eliyahu Bari follows the light back to the first day of Creation with the Zohar and the Arizal. The hidden light was hidden like a seed, not gone. And the white flame has nowhere to sit without its dark base, the throne, fastened to a wick and a drop of oil. The highest light in the world rests on the most ordinary things, and on these nights it is permitted to come close.\n\nWHAT THIS TALK COVERS:\n1. Five (the fifth candle)\nFor the first time the flames outnumber the unlit places. The light has tipped the scale, but where does it come from?\n\n2. The Light That Was Hidden, but Not Entirely (Zohar I:31b-32a)\n\"Let there be light\" on the first day of Creation, and the light was hidden like a seed, not gone. The word \"or,\" light, is the twenty-fifth word of the Torah, Hanukkah begins on the twenty-fifth of Kislev, and \"light\" appears five times on the first day.\n\n3. The Flame That Needs a Wick (Zohar I:50b-51a)\nTwo lights in every flame: the white light on top and a darker light beneath. The Zohar calls the dark base the throne, the seat of the white light, fastened to the wick and the oil. Darkness is not the opposite of the light; it is the seat.\n\n4. The Arizal: Light in the Marketplace (Shaar HaKavanot)\nThe Talmud says we light until \"the feet have left the marketplace.\" The Arizal reads regel, foot, as a festival where the highest holiness reaches down into the lowest places. The candle goes at the door, facing the street, and the eighth sefirah counting from below is Binah.\n\n5. Five Lights of Day, Five Lights of Night (the Arizal on the Temple menorah)\nThe first day of Creation holds five lights, given from above as a gift. The menorah kindles the five lights of night, shining from within the darkness itself: a gift and a task. The teaching is about the Temple menorah, and the talk applies it to Hanukkah as a drasha.\n\n6. The Doorway (Zohar I:238b)\nThe mezuzah and the Hanukkah light as a pair, one on each side of the door. A closing question for the candles tonight: where in my life is there a darkness that is not an enemy, but a seat?\n\nSOURCES CITED:\n1. Zohar I:31b-32a (the hidden primordial light, the seed)\n2. Zohar I:50b-51a (the flame, two lights, the dark base as the throne)\n3. Zohar I:238b (Vayechi; the mezuzah and the Hanukkah light as a pair)\n4. The Arizal, Shaar HaKavanot (Ner, regel, the marketplace, the eighth sefirah Binah)\n5. The Arizal on the Temple menorah (five lights of day and five lights of night)\n\nSPEAKER:\nRabbi Eliyahu Bari shares Torah classes, parsha talks and teachings from the Zohar on building grounded, grateful and connected homes and communities.\n\n#Hanukkah #Chanukah #Zohar #Arizal #TorahTeaching #RabbiEliyahuBari",
+          "description": "Tonight, on the fifth night, there are more flames burning on the menorah than unlit places for the first time. So where does this light come from? Not from the oil. Oil is just oil.\n\nIn this Hanukkah drasha for the night of the fifth candle (Tuesday evening, December 8, 2026), Rabbi Eliyahu Bari follows the light back to the first day of Creation with the Zohar and the Arizal. The hidden light was hidden like a seed, not gone. And the white flame has nowhere to sit without its dark base, the throne, fastened to a wick and a drop of oil. The highest light in the world rests on the most ordinary things, and on these nights it is permitted to come close.\n\nWHAT THIS TALK COVERS:\n1. Five (the fifth candle)\nFor the first time the flames outnumber the unlit places. The light has tipped the scale, but where does it come from?\n\n2. The Light That Was Hidden, but Not Entirely (Zohar I:31b-32a)\n\"Let there be light\" on the first day of Creation, and the light was hidden like a seed, not gone. The word \"or,\" light, is the twenty-fifth word of the Torah, Hanukkah begins on the twenty-fifth of Kislev, and \"light\" appears five times on the first day.\n\n3. The Flame That Needs a Wick (Zohar I:50b-51a)\nTwo lights in every flame: the white light on top and a darker light beneath. The Zohar calls the dark base the throne, the seat of the white light, fastened to the wick and the oil. Darkness is not the opposite of the light; it is the seat.\n\n4. The Arizal: Light in the Marketplace (Shaar HaKavanot)\nThe Talmud says we light until \"the feet have left the marketplace.\" The Arizal reads regel, foot, as a festival where the highest holiness reaches down into the lowest places. The candle goes at the door, facing the street, and the eighth sefirah counting from below is Binah.\n\n5. Five Lights of Day, Five Lights of Night (the Arizal on the Temple menorah)\nThe first day of Creation holds five lights, given from above as a gift. The menorah kindles the five lights of night, shining from within the darkness itself: a gift and a task. The teaching is about the Temple menorah, and the talk applies it to Hanukkah as a drasha.\n\n6. The Doorway (Zohar I:238b)\nThe mezuzah and the Hanukkah light as a pair, one on each side of the door. A closing question for the candles tonight: where in my life is there a darkness that is not an enemy, but a seat?\n\nSOURCES CITED:\n1. Zohar I:31b-32a (the hidden primordial light, the seed)\n2. Zohar I:50b-51a (the flame, two lights, the dark base as the throne)\n3. Zohar I:238b (Vayechi; the mezuzah and the Hanukkah light as a pair)\n4. The Arizal, Shaar HaKavanot (Ner, regel, the marketplace, the eighth sefirah Binah)\n5. The Arizal on the Temple menorah (five lights of day and five lights of night)\n\nSPEAKER:\nRabbi Eliyahu Bari shares Torah classes, parsha talks and teachings from the Zohar on building grounded, grateful and connected homes and communities.\n\n#Hanukkah #Chanukah #Zohar #Arizal #TorahTeaching #RabbiEliyahuBari\n\nTorah lessons • Уроки Торы\nEnglish\nWhatsApp: https://whatsapp.com/channel/0029VbEVwa66xCSLX9N7Ra0b\nTelegram: https://t.me/RabbiEliyahuBari\nРусский\nWhatsApp: https://whatsapp.com/channel/0029VbEgEYDDuMRf7ERqmu2b\nTelegram: https://t.me/RabbiEliyahuBariRU",
           "thumbnails": {
             "default": {
               "url": "https://i.ytimg.com/vi/WFkkIC0zP9c/default.jpg",
@@ -258,7 +312,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 4,
+          "position": 5,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "WFkkIC0zP9c"
@@ -276,13 +330,13 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "TmZOsDXdXJ6Zpw7GPE3dnr1pcYs",
+        "etag": "YCLJYy_BmVSCAsD-7ABdi1wz5gI",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLjg2WW5lZXB2bFdR",
         "snippet": {
           "publishedAt": "2026-12-08T12:00:22Z",
           "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
           "title": "Зоар и Аризаль | Почему ханукальному пламени нужен фитиль | Рав Элиягу Бари",
-          "description": "Сегодня, в пятую ночь, на ханукии впервые горит больше огней, чем осталось незажжённых мест. Откуда же берётся этот свет? Не из масла. Масло — это просто масло.\n\nВ этой ханукальной драше на ночь пятой свечи (вторник вечером, 8 декабря 2026 года) рав Элиягу Бари вместе с Зоаром и Аризалем прослеживает свет назад — к первому дню творения. Скрытый свет скрыт, как семя, а не исчез. А белому пламени негде сидеть без его тёмной основы — престола, прикреплённого к фитилю и капле масла. Самый возвышенный свет в мире покоится на самых простых вещах, и в эти ночи ему позволено приблизиться.\n\nО ЧЁМ ЭТА ДРАША:\n1. Пять (пятая свеча)\nВпервые огней больше, чем незажжённых мест. Свет перевесил, но откуда он берётся?\n\n2. Свет, который был скрыт, но не до конца (Зоар I:31б–32а)\n«Да будет свет» в первый день творения, и этот свет скрыт, как семя, а не исчез. Слово «ор» — «свет» — двадцать пятое слово Торы, Ханука начинается двадцать пятого кислева, а в первом дне творения «свет» встречается пять раз.\n\n3. Пламя, которому нужен фитиль (Зоар I:50б–51а)\nВ каждом пламени два света: вверху белый, внизу более тёмный. Зоар называет тёмную основу престолом белого света, прикреплённым к фитилю и маслу. Тьма — не противоположность света, а его престол.\n\n4. Аризаль: свет на базарной площади («Шаар а-каванот»)\nТалмуд говорит, что свечи зажигают, пока «не уйдут ноги с базара». Аризаль видит в слове «регель» — «нога» — праздник, где высшая святость спускается в самые низкие места. Свеча стоит у двери, лицом к улице, а восьмая сфира, если считать снизу, — Бина.\n\n5. Пять светов дня, пять светов ночи (Аризаль о меноре Храма)\nВ первом дне творения пять светов, они даются свыше, как дар. Менора зажигает пять светов ночи, которые светят изнутри самой темноты: дар и задача. Это учение о Храмовой меноре, и в речи оно применено к Хануке как проповедь.\n\n6. Дверной проём (Зоар I:238б)\nМезуза и ханукальный огонь как пара — по обе стороны двери. Вопрос на сегодняшние свечи: где в моей жизни тьма, которая не враг, а престол?\n\nИСТОЧНИКИ:\n1. Зоар I:31б–32а (скрытый первый свет, семя)\n2. Зоар I:50б–51а (пламя, два света, тёмная основа как престол)\n3. Зоар I:238б (Ваехи; мезуза и ханукальный огонь как пара)\n4. Аризаль, «Шаар а-каванот» («Нэр», «регель», базар, восьмая сфира Бина)\n5. Аризаль о меноре Храма (пять светов дня и пять светов ночи)\n\nО ЛЕКТОРЕ:\nРав Элиягу Бари ведёт уроки Торы, беседы по недельной главе и занятия по книге Зоар — о том, как строить дом и общину на благодарности и близости.\n\n#Ханука #Зоар #Аризаль #УрокТоры #РавЭлиягуБари",
+          "description": "Сегодня, в пятую ночь, на ханукии впервые горит больше огней, чем осталось незажжённых мест. Откуда же берётся этот свет? Не из масла. Масло — это просто масло.\n\nВ этой ханукальной драше на ночь пятой свечи (вторник вечером, 8 декабря 2026 года) рав Элиягу Бари вместе с Зоаром и Аризалем прослеживает свет назад — к первому дню творения. Скрытый свет скрыт, как семя, а не исчез. А белому пламени негде сидеть без его тёмной основы — престола, прикреплённого к фитилю и капле масла. Самый возвышенный свет в мире покоится на самых простых вещах, и в эти ночи ему позволено приблизиться.\n\nО ЧЁМ ЭТА ДРАША:\n1. Пять (пятая свеча)\nВпервые огней больше, чем незажжённых мест. Свет перевесил, но откуда он берётся?\n\n2. Свет, который был скрыт, но не до конца (Зоар I:31б–32а)\n«Да будет свет» в первый день творения, и этот свет скрыт, как семя, а не исчез. Слово «ор» — «свет» — двадцать пятое слово Торы, Ханука начинается двадцать пятого кислева, а в первом дне творения «свет» встречается пять раз.\n\n3. Пламя, которому нужен фитиль (Зоар I:50б–51а)\nВ каждом пламени два света: вверху белый, внизу более тёмный. Зоар называет тёмную основу престолом белого света, прикреплённым к фитилю и маслу. Тьма — не противоположность света, а его престол.\n\n4. Аризаль: свет на базарной площади («Шаар а-каванот»)\nТалмуд говорит, что свечи зажигают, пока «не уйдут ноги с базара». Аризаль видит в слове «регель» — «нога» — праздник, где высшая святость спускается в самые низкие места. Свеча стоит у двери, лицом к улице, а восьмая сфира, если считать снизу, — Бина.\n\n5. Пять светов дня, пять светов ночи (Аризаль о меноре Храма)\nВ первом дне творения пять светов, они даются свыше, как дар. Менора зажигает пять светов ночи, которые светят изнутри самой темноты: дар и задача. Это учение о Храмовой меноре, и в речи оно применено к Хануке как проповедь.\n\n6. Дверной проём (Зоар I:238б)\nМезуза и ханукальный огонь как пара — по обе стороны двери. Вопрос на сегодняшние свечи: где в моей жизни тьма, которая не враг, а престол?\n\nИСТОЧНИКИ:\n1. Зоар I:31б–32а (скрытый первый свет, семя)\n2. Зоар I:50б–51а (пламя, два света, тёмная основа как престол)\n3. Зоар I:238б (Ваехи; мезуза и ханукальный огонь как пара)\n4. Аризаль, «Шаар а-каванот» («Нэр», «регель», базар, восьмая сфира Бина)\n5. Аризаль о меноре Храма (пять светов дня и пять светов ночи)\n\nО ЛЕКТОРЕ:\nРав Элиягу Бари ведёт уроки Торы, беседы по недельной главе и занятия по книге Зоар — о том, как строить дом и общину на благодарности и близости.\n\n#Ханука #Зоар #Аризаль #УрокТоры #РавЭлиягуБари\n\nTorah lessons • Уроки Торы\nEnglish\nWhatsApp: https://whatsapp.com/channel/0029VbEVwa66xCSLX9N7Ra0b\nTelegram: https://t.me/RabbiEliyahuBari\nРусский\nWhatsApp: https://whatsapp.com/channel/0029VbEgEYDDuMRf7ERqmu2b\nTelegram: https://t.me/RabbiEliyahuBariRU",
           "thumbnails": {
             "default": {
               "url": "https://i.ytimg.com/vi/86YneepvlWQ/default.jpg",
@@ -312,7 +366,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 5,
+          "position": 6,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "86YneepvlWQ"
@@ -330,13 +384,13 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "2UhLLpublvU7PvGihJEPzsbBjuA",
+        "etag": "jpbSbZlqxAFy7D6FH_tlo168oqg",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLkp4cTByaDlCMjdn",
         "snippet": {
           "publishedAt": "2026-12-04T03:04:13Z",
           "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
           "title": "Yosef and Chanukah: Finding Light in the Pit | Rabbi Eliyahu Bari",
-          "description": "What connects Yosef in the pit to the lights of Chanukah? Rabbi Eliyahu Bari explores the Zohar, the Arizal and Chassidic teachings to discover a message about faith, gratitude and bringing light to others.\n\nYosef is thrown into a pit, sold into slavery and imprisoned in Egypt. Yet his story does not end there. The Chanukah lights, too, are kindled when darkness has fallen. What can these two stories teach us about holding on to our identity and becoming a source of blessing for others?\n\nIN THIS TORAH TALK:\n\n• The pit and the Chanukah lights: In Shabbat 22a, the Gemara places a teaching about the height of a Chanukah lamp beside Rabbi Tanchum's teaching about Yosef's pit. What might their proximity invite us to consider?\n\n• The Zohar: Yosef's descent and rise are connected to the pit, and the Shechinah accompanies him even there. The story invites us to recognize Hashem's presence amid difficulty.\n\n• The Arizal and hod: Chanukah is associated with hod, a quality connected to acknowledgment and gratitude. When Pharaoh praises Yosef's gift, Yosef answers that the ability is not his alone.\n\n• Chassidut: The Sfat Emet connects Yosef's journey from the pit with Chanukah. The Me'or Einayim hears an allusion to Chanukah in Yosef's blessing to Binyamin.\n\n• A light for others: Yosef goes on to provide food in a time of famine and sustain his family. His story challenges us to turn what we have preserved into a blessing for someone else.\n\nLike the Chanukah lights, we can begin with one act: a word of gratitude, a moment of Torah learning, a faithful choice or a blessing for another person.\n\nSOURCES CITED:\nGenesis 37:24, 39:2, 41:14–16 and 43:29; Shabbat 22a; Zohar, Miketz; Shaar HaKavanot, Chanukah; Sfat Emet, Miketz 5636; Me'or Einayim, Miketz.\n\nSPEAKER:\nRabbi Eliyahu Bari shares Torah classes, parsha talks and teachings from the Zohar for Jewish life, family and community.\n\n#Hanukkah #Chanukah #Yosef #Zohar #TorahTeaching #RabbiEliyahuBari",
+          "description": "What connects Yosef in the pit to the lights of Chanukah? Rabbi Eliyahu Bari explores the Zohar, the Arizal and Chassidic teachings to discover a message about faith, gratitude and bringing light to others.\n\nYosef is thrown into a pit, sold into slavery and imprisoned in Egypt. Yet his story does not end there. The Chanukah lights, too, are kindled when darkness has fallen. What can these two stories teach us about holding on to our identity and becoming a source of blessing for others?\n\nIN THIS TORAH TALK:\n\n• The pit and the Chanukah lights: In Shabbat 22a, the Gemara places a teaching about the height of a Chanukah lamp beside Rabbi Tanchum's teaching about Yosef's pit. What might their proximity invite us to consider?\n\n• The Zohar: Yosef's descent and rise are connected to the pit, and the Shechinah accompanies him even there. The story invites us to recognize Hashem's presence amid difficulty.\n\n• The Arizal and hod: Chanukah is associated with hod, a quality connected to acknowledgment and gratitude. When Pharaoh praises Yosef's gift, Yosef answers that the ability is not his alone.\n\n• Chassidut: The Sfat Emet connects Yosef's journey from the pit with Chanukah. The Me'or Einayim hears an allusion to Chanukah in Yosef's blessing to Binyamin.\n\n• A light for others: Yosef goes on to provide food in a time of famine and sustain his family. His story challenges us to turn what we have preserved into a blessing for someone else.\n\nLike the Chanukah lights, we can begin with one act: a word of gratitude, a moment of Torah learning, a faithful choice or a blessing for another person.\n\nSOURCES CITED:\nGenesis 37:24, 39:2, 41:14–16 and 43:29; Shabbat 22a; Zohar, Miketz; Shaar HaKavanot, Chanukah; Sfat Emet, Miketz 5636; Me'or Einayim, Miketz.\n\nSPEAKER:\nRabbi Eliyahu Bari shares Torah classes, parsha talks and teachings from the Zohar for Jewish life, family and community.\n\n#Hanukkah #Chanukah #Yosef #Zohar #TorahTeaching #RabbiEliyahuBari\n\nTorah lessons • Уроки Торы\nEnglish\nWhatsApp: https://whatsapp.com/channel/0029VbEVwa66xCSLX9N7Ra0b\nTelegram: https://t.me/RabbiEliyahuBari\nРусский\nWhatsApp: https://whatsapp.com/channel/0029VbEgEYDDuMRf7ERqmu2b\nTelegram: https://t.me/RabbiEliyahuBariRU",
           "thumbnails": {
             "default": {
               "url": "https://i.ytimg.com/vi/Jxq0rh9B27g/default.jpg",
@@ -366,7 +420,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 6,
+          "position": 7,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "Jxq0rh9B27g"
@@ -384,13 +438,13 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "ecHiteDrV8eteQZLpv4pxMwho08",
+        "etag": "KjT8njVGHduLj0LHm33U5ZbB9is",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLjlRWUFqcXZheDZn",
         "snippet": {
           "publishedAt": "2026-12-04T02:59:00Z",
           "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
           "title": "Йосеф и Ханука: свет в глубине ямы | Рав Элиягу Бари",
-          "description": "Что связывает Йосефа в яме с ханукальными огнями? Рав Элиягу Бари обращается к Зоару, Аризалю и хасидским учителям, чтобы поговорить о вере, благодарности и свете для других.\n\nИСТОЧНИКИ: Шаббат 22а; Зоар, Микец; Шаар а-каванот, Ханука; Сфат Эмет, Микец 5636; Меор Эйнаим, Микец.\n\n#Ханука #Йосеф #Зоар #Аризаль",
+          "description": "Что связывает Йосефа в яме с ханукальными огнями? Рав Элиягу Бари обращается к Зоару, Аризалю и хасидским учителям, чтобы поговорить о вере, благодарности и свете для других.\n\nИСТОЧНИКИ: Шаббат 22а; Зоар, Микец; Шаар а-каванот, Ханука; Сфат Эмет, Микец 5636; Меор Эйнаим, Микец.\n\n#Ханука #Йосеф #Зоар #Аризаль\n\nTorah lessons • Уроки Торы\nEnglish\nWhatsApp: https://whatsapp.com/channel/0029VbEVwa66xCSLX9N7Ra0b\nTelegram: https://t.me/RabbiEliyahuBari\nРусский\nWhatsApp: https://whatsapp.com/channel/0029VbEgEYDDuMRf7ERqmu2b\nTelegram: https://t.me/RabbiEliyahuBariRU",
           "thumbnails": {
             "default": {
               "url": "https://i.ytimg.com/vi/9QYAjqvax6g/default.jpg",
@@ -420,7 +474,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 7,
+          "position": 8,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "9QYAjqvax6g"
@@ -438,13 +492,13 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "IM9Zi2ZGR2goQvSXC7z31ZM5bvY",
+        "etag": "dmf1JdBKnZwSBTw_gxWlPSrUZrQ",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLnpiclgwNnJjVW9r",
         "snippet": {
           "publishedAt": "2026-12-04T02:46:17Z",
           "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
           "title": "Зоар Вайешев: я ищу моих братьев — как вернуть доверие | Рав Элиягу Бари",
-          "description": "Как вернуть доверие, если прошлое всё ещё пугает? Рав Элиягу Бари раскрывает Зоар Вайешев, глава 11 «Я ищу моих братьев», §§ 106–108, в полной сводной драше примерно на десять минут.\n\nЙосеф сохраняет братское отношение, когда положение сторон меняется и братья оказываются в его руках. Он обещает заботиться о них и об их детях, утешает и говорит к сердцу. aСулам подчёркивает: пока они не поверили ему. Надёжный поступок помогает доброму слову стать опорой.\n\nВ § 106 просьба собрания Израиля о близости со Всевышним раскрывается через пример Йосефа. В § 107 другое прочтение связывает Йосефа и Шехину, духовное питание, братство и полноту, верность в изгнании и соединение духа с духом. Это духовный язык, без телесного описания Всевышнего. Завершение § 108 возвращает нас к заботе и доверию.\n\nПолные огласованные стихи Берешит 37:16–17, Берешит 50:21 и Шир а-Ширим 8:1 сопровождаются полными русскими переводами. Слова Зоара, действительные пояснения aСулам и наши семейные примеры ясно различены.\n\nНаше практическое приложение — честное обещание, помощь без упрёка и внимание к тому, услышал ли другой человек наши слова. Стремление к миру не отменяет ответственности, безопасности и возможных сегодня границ.\n\nВопрос для разговора: какое конкретное обещание я готов подкрепить надёжным действием?\n\nИсточник: Зоар Вайешев, глава 11, §§ 106–108. Одна самостоятельная полная драша; продолжительность зависит от голоса и скорости чтения.",
+          "description": "Как вернуть доверие, если прошлое всё ещё пугает? Рав Элиягу Бари раскрывает Зоар Вайешев, глава 11 «Я ищу моих братьев», §§ 106–108, в полной сводной драше примерно на десять минут.\n\nЙосеф сохраняет братское отношение, когда положение сторон меняется и братья оказываются в его руках. Он обещает заботиться о них и об их детях, утешает и говорит к сердцу. aСулам подчёркивает: пока они не поверили ему. Надёжный поступок помогает доброму слову стать опорой.\n\nВ § 106 просьба собрания Израиля о близости со Всевышним раскрывается через пример Йосефа. В § 107 другое прочтение связывает Йосефа и Шехину, духовное питание, братство и полноту, верность в изгнании и соединение духа с духом. Это духовный язык, без телесного описания Всевышнего. Завершение § 108 возвращает нас к заботе и доверию.\n\nПолные огласованные стихи Берешит 37:16–17, Берешит 50:21 и Шир а-Ширим 8:1 сопровождаются полными русскими переводами. Слова Зоара, действительные пояснения aСулам и наши семейные примеры ясно различены.\n\nНаше практическое приложение — честное обещание, помощь без упрёка и внимание к тому, услышал ли другой человек наши слова. Стремление к миру не отменяет ответственности, безопасности и возможных сегодня границ.\n\nВопрос для разговора: какое конкретное обещание я готов подкрепить надёжным действием?\n\nИсточник: Зоар Вайешев, глава 11, §§ 106–108. Одна самостоятельная полная драша; продолжительность зависит от голоса и скорости чтения.\n\nTorah lessons • Уроки Торы\nEnglish\nWhatsApp: https://whatsapp.com/channel/0029VbEVwa66xCSLX9N7Ra0b\nTelegram: https://t.me/RabbiEliyahuBari\nРусский\nWhatsApp: https://whatsapp.com/channel/0029VbEgEYDDuMRf7ERqmu2b\nTelegram: https://t.me/RabbiEliyahuBariRU",
           "thumbnails": {
             "default": {
               "url": "https://i.ytimg.com/vi/zbrX06rcUok/default.jpg",
@@ -474,7 +528,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 8,
+          "position": 9,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "zbrX06rcUok"
@@ -492,13 +546,13 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "T43TLFITvDJHDAwUnoivOLRaSSI",
+        "etag": "6mKI9VMU6sW7MjmCoZ2pIZN1BWw",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLk9iZXhrLWpGR3E0",
         "snippet": {
           "publishedAt": "2026-12-04T02:41:10Z",
           "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
           "title": "Зоар - Ваешев: добро, которое продолжается | Рав Элиягу Бари",
-          "description": "Что мы передаём дальше — только знакомые черты лица или ещё и добро, которое получили? Наш современный пример занятого сына в общине открывает разговор о внимании, благодарности и ответственности.\n\nРав Элиягу Бари разбирает цельную главу Зоара Ваешев «These are the generations of Jacob», §§ 21–24, по трём предоставленным сканам, печатные страницы 13–15. Река, чьи воды не прекращаются, ступень цадик, Йесод и Йосеф, сходство Йосефа с Яаковом и последние семнадцать лет Яакова в Египте образуют единое рассуждение о продолжении жизни. Духовные пояснения aСулам отделены от арамейского оригинала и от нашего нравственного приложения.\n\nЧетыре точных отрывка сопровождаются полными новыми русскими переводами. В непроизносимом приложении сохранены все четыре полных оригинала и полные переводы, включая окончание о реке, пропущенное в печатном английском переводе. Семнадцать — возраст Йосефа при разлуке, не длительность разлуки; другие семнадцать — годы Яакова в Египте, рядом с сыновьями.\n\nРассказ о терпеливом отце и сыне — наш пример, не событие Зоара. Урок не обещает прекращения боли по календарю или особых сил числа.",
+          "description": "Что мы передаём дальше — только знакомые черты лица или ещё и добро, которое получили? Наш современный пример занятого сына в общине открывает разговор о внимании, благодарности и ответственности.\n\nРав Элиягу Бари разбирает цельную главу Зоара Ваешев «These are the generations of Jacob», §§ 21–24, по трём предоставленным сканам, печатные страницы 13–15. Река, чьи воды не прекращаются, ступень цадик, Йесод и Йосеф, сходство Йосефа с Яаковом и последние семнадцать лет Яакова в Египте образуют единое рассуждение о продолжении жизни. Духовные пояснения aСулам отделены от арамейского оригинала и от нашего нравственного приложения.\n\nЧетыре точных отрывка сопровождаются полными новыми русскими переводами. В непроизносимом приложении сохранены все четыре полных оригинала и полные переводы, включая окончание о реке, пропущенное в печатном английском переводе. Семнадцать — возраст Йосефа при разлуке, не длительность разлуки; другие семнадцать — годы Яакова в Египте, рядом с сыновьями.\n\nРассказ о терпеливом отце и сыне — наш пример, не событие Зоара. Урок не обещает прекращения боли по календарю или особых сил числа.\n\nTorah lessons • Уроки Торы\nEnglish\nWhatsApp: https://whatsapp.com/channel/0029VbEVwa66xCSLX9N7Ra0b\nTelegram: https://t.me/RabbiEliyahuBari\nРусский\nWhatsApp: https://whatsapp.com/channel/0029VbEgEYDDuMRf7ERqmu2b\nTelegram: https://t.me/RabbiEliyahuBariRU",
           "thumbnails": {
             "default": {
               "url": "https://i.ytimg.com/vi/Obexk-jFGq4/default.jpg",
@@ -528,7 +582,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 9,
+          "position": 10,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "Obexk-jFGq4"
@@ -546,13 +600,13 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "WUok6iKWVkmSF408Xxjvd4ZdouA",
+        "etag": "3nIQoLSk8Xkie3a7HLoAJSIFNu4",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLjl3M1NubjlqTVVV",
         "snippet": {
           "publishedAt": "2026-12-02T01:25:38Z",
           "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
           "title": "Врата Реинкарнации 27.3–4 |  Первое воплощение души и царь Давид | Рав Элиягу Бари",
-          "description": "Как душа готовится к первому воплощению и почему её духовная борьба может быть особенно трудной? В уроке по «Врата Реинкарнации» 27.3–4 Рав Элиягу Бари разбирает объяснение Аризаля о выходе души из клипот и о царе Давиде.\n\nВ разделе 27.3 описаны три последовательных включения души в окружающий свет людей из общего корня до её первого воплощения как внутреннего света. Также рассматривается, как предыдущие души могут присоединиться к этому воплощению для завершения своего исправления.\n\nРаздел 27.4 посвящён трудностям нового воплощения, борьбе с дурным началом и тому, как Аризаль объясняет испытания царя Давида. Урок призывает к осторожности в суждениях: внешние обстоятельства не раскрывают всей глубины духовного пути человека.\n\nВ уроке:\n• Смешение добра и зла и очищение души от клипот.\n• Три стадии окружающего света перед первым воплощением.\n• Души-гости и общий корень.\n• Первое воплощение, внутреннее испытание и царь Давид.\n\nИсточник: «Врата Реинкарнации», Начало 27, разделы 3–4. Урок на русском языке по учению Аризаля.\n\n#ВратаРеинкарнации #Аризаль #Каббала #ЦарьДавид #РавЭлиягуБари",
+          "description": "Как душа готовится к первому воплощению и почему её духовная борьба может быть особенно трудной? В уроке по «Врата Реинкарнации» 27.3–4 Рав Элиягу Бари разбирает объяснение Аризаля о выходе души из клипот и о царе Давиде.\n\nВ разделе 27.3 описаны три последовательных включения души в окружающий свет людей из общего корня до её первого воплощения как внутреннего света. Также рассматривается, как предыдущие души могут присоединиться к этому воплощению для завершения своего исправления.\n\nРаздел 27.4 посвящён трудностям нового воплощения, борьбе с дурным началом и тому, как Аризаль объясняет испытания царя Давида. Урок призывает к осторожности в суждениях: внешние обстоятельства не раскрывают всей глубины духовного пути человека.\n\nВ уроке:\n• Смешение добра и зла и очищение души от клипот.\n• Три стадии окружающего света перед первым воплощением.\n• Души-гости и общий корень.\n• Первое воплощение, внутреннее испытание и царь Давид.\n\nИсточник: «Врата Реинкарнации», Начало 27, разделы 3–4. Урок на русском языке по учению Аризаля.\n\n#ВратаРеинкарнации #Аризаль #Каббала #ЦарьДавид #РавЭлиягуБари\n\nTorah lessons • Уроки Торы\nEnglish\nWhatsApp: https://whatsapp.com/channel/0029VbEVwa66xCSLX9N7Ra0b\nTelegram: https://t.me/RabbiEliyahuBari\nРусский\nWhatsApp: https://whatsapp.com/channel/0029VbEgEYDDuMRf7ERqmu2b\nTelegram: https://t.me/RabbiEliyahuBariRU",
           "thumbnails": {
             "default": {
               "url": "https://i.ytimg.com/vi/9w3Snn9jMUU/default.jpg",
@@ -582,7 +636,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 10,
+          "position": 11,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "9w3Snn9jMUU"
@@ -600,13 +654,13 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "eYqSdomTQUawQ3rNyKR_TreudgI",
+        "etag": "_q0JzqVr9g-ab0Ok4IRlCxqCw3k",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLkJFdjdHR01pd3FN",
         "snippet": {
           "publishedAt": "2026-11-27T02:24:57Z",
           "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
           "title": "Zohar Vayishlach: Wrestling the Night — From Fear to Israel | Rav Eliyahu Bari",
-          "description": "Why do our fears feel largest in the middle of the night—and what changes when morning comes? In this 10-minute consolidated English drashah on Zohar Parshat Vayishlach, Rav Eliyahu Bari brings the Zohar’s deep teaching on Yaakov’s nocturnal struggle into clear, relatable language while preserving the depth of the text and Baal aSulam’s commentary.\n\nIn this drashah:\n• Why Yaakov had to be 'left alone' across the Yabok even though he was surrounded by holiness\n• Why opposing spiritual forces only have power in the 'night' and flee at dawn\n• Why Yaakov refused to let go without a blessing—and became Israel\n• How winning the inner battle in the dark transforms the meeting with Esav in the daylight\n\nSource: Zohar, Parshat Vayishlach (Zohar I, 165b–171a; Bereshit 32:4–33:10), with Baal aSulam commentary.\nRav Eliyahu Bari.\n\n#Zohar #Vayishlach #RavEliyahuBari",
+          "description": "Why do our fears feel largest in the middle of the night—and what changes when morning comes? In this 10-minute consolidated English drashah on Zohar Parshat Vayishlach, Rav Eliyahu Bari brings the Zohar’s deep teaching on Yaakov’s nocturnal struggle into clear, relatable language while preserving the depth of the text and Baal aSulam’s commentary.\n\nIn this drashah:\n• Why Yaakov had to be 'left alone' across the Yabok even though he was surrounded by holiness\n• Why opposing spiritual forces only have power in the 'night' and flee at dawn\n• Why Yaakov refused to let go without a blessing—and became Israel\n• How winning the inner battle in the dark transforms the meeting with Esav in the daylight\n\nSource: Zohar, Parshat Vayishlach (Zohar I, 165b–171a; Bereshit 32:4–33:10), with Baal aSulam commentary.\nRav Eliyahu Bari.\n\n#Zohar #Vayishlach #RavEliyahuBari\n\nTorah lessons • Уроки Торы\nEnglish\nWhatsApp: https://whatsapp.com/channel/0029VbEVwa66xCSLX9N7Ra0b\nTelegram: https://t.me/RabbiEliyahuBari\nРусский\nWhatsApp: https://whatsapp.com/channel/0029VbEgEYDDuMRf7ERqmu2b\nTelegram: https://t.me/RabbiEliyahuBariRU",
           "thumbnails": {
             "default": {
               "url": "https://i.ytimg.com/vi/BEv7GGMiwqM/default.jpg",
@@ -641,7 +695,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 11,
+          "position": 12,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "BEv7GGMiwqM"
@@ -659,13 +713,13 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "vx_-CAFVBgusOvzqXeyWfRy2NMw",
+        "etag": "SaufN44cUwGSZQ5kPLqzpkiANtI",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLmYxbkhjbi1OaVNN",
         "snippet": {
           "publishedAt": "2026-11-27T02:18:42Z",
           "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
           "title": "Dust and Earth: Wrestling Until Dawn | Zohar Vayishlach | Rabbi Eliyahu Bari",
-          "description": "Why does the Torah call Yaakov’s night struggle ‘vaye’avek’—from the word avak (dust)?\n\nIn this 10-minute Zohar Vayishlach drashah, Rabbi Eliyahu Bari explores §§87–89 with Baal aSulam’s Perush HaSulam. Rabbi Shimon contrasts barren dust (avak—ash left from fire that never bears fruit) with living earth (afar—the humble vessel, Nukva, that brings forth every blessing when united with Zeir Anpin). We learn why Samael rides upon barren dust to accuse Yaakov in the night of exile, and why that dominion vanishes at daybreak.\n\nSource: Zohar, Parshat Vayishlach, Section 5, §§87–89; printed pages 271–273. Tanakh citations: Bereishit 32:25, I Shmuel 2:8, Kohelet 3:20, Daniel 7:27.\n\n#Zohar #Vayishlach #BaalHaSulam #RabbiEliyahuBari",
+          "description": "Why does the Torah call Yaakov’s night struggle ‘vaye’avek’—from the word avak (dust)?\n\nIn this 10-minute Zohar Vayishlach drashah, Rabbi Eliyahu Bari explores §§87–89 with Baal aSulam’s Perush HaSulam. Rabbi Shimon contrasts barren dust (avak—ash left from fire that never bears fruit) with living earth (afar—the humble vessel, Nukva, that brings forth every blessing when united with Zeir Anpin). We learn why Samael rides upon barren dust to accuse Yaakov in the night of exile, and why that dominion vanishes at daybreak.\n\nSource: Zohar, Parshat Vayishlach, Section 5, §§87–89; printed pages 271–273. Tanakh citations: Bereishit 32:25, I Shmuel 2:8, Kohelet 3:20, Daniel 7:27.\n\n#Zohar #Vayishlach #BaalHaSulam #RabbiEliyahuBari\n\nTorah lessons • Уроки Торы\nEnglish\nWhatsApp: https://whatsapp.com/channel/0029VbEVwa66xCSLX9N7Ra0b\nTelegram: https://t.me/RabbiEliyahuBari\nРусский\nWhatsApp: https://whatsapp.com/channel/0029VbEgEYDDuMRf7ERqmu2b\nTelegram: https://t.me/RabbiEliyahuBariRU",
           "thumbnails": {
             "default": {
               "url": "https://i.ytimg.com/vi/f1nHcn-NiSM/default.jpg",
@@ -695,7 +749,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 12,
+          "position": 13,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "f1nHcn-NiSM"
@@ -713,13 +767,13 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "zmQhAL65k18196mxb6lxMaaCpPw",
+        "etag": "WzXs2YX-pLae-PTGop_GUEHG9DQ",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLjltdjA4TEVJMllv",
         "snippet": {
           "publishedAt": "2026-11-27T02:12:01Z",
           "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
           "title": "Зоар Ваишлах | Пыль и земля: борьба до рассвета | Рав Элиягу Бари",
-          "description": "Почему Тора называет ночную борьбу Яакова словом «вайеавек» — от корня «авак» (пыль)?\n\nВ этой 10-минутной драше по Зоару (глава Ваишлах §§87–89) с комментарием Бааль аСулама Рав Элиягу Бари раскрывает различие между бесплодной золой (авак) и живой землёй (афар). Узнаем, почему без Света Творца душа подобна тёмной луне, как в единстве с Зеир Анпином рождаются плоды благословения в семье и делах, и почему власть ночи исчезает на рассвете.\n\nИсточник: Зоар, Ваишлах, раздел 5, §§87–89; печатные страницы 271–273. Стихи Танаха: Берешит 32:25, Шмуэль I 2:8, Коэлет 3:20, Даниэль 7:27.\n\n#Зоар #Ваишлах #БаальАСулам #РавЭлиягуБари",
+          "description": "Почему Тора называет ночную борьбу Яакова словом «вайеавек» — от корня «авак» (пыль)?\n\nВ этой 10-минутной драше по Зоару (глава Ваишлах §§87–89) с комментарием Бааль аСулама Рав Элиягу Бари раскрывает различие между бесплодной золой (авак) и живой землёй (афар). Узнаем, почему без Света Творца душа подобна тёмной луне, как в единстве с Зеир Анпином рождаются плоды благословения в семье и делах, и почему власть ночи исчезает на рассвете.\n\nИсточник: Зоар, Ваишлах, раздел 5, §§87–89; печатные страницы 271–273. Стихи Танаха: Берешит 32:25, Шмуэль I 2:8, Коэлет 3:20, Даниэль 7:27.\n\n#Зоар #Ваишлах #БаальАСулам #РавЭлиягуБари\n\nTorah lessons • Уроки Торы\nEnglish\nWhatsApp: https://whatsapp.com/channel/0029VbEVwa66xCSLX9N7Ra0b\nTelegram: https://t.me/RabbiEliyahuBari\nРусский\nWhatsApp: https://whatsapp.com/channel/0029VbEgEYDDuMRf7ERqmu2b\nTelegram: https://t.me/RabbiEliyahuBariRU",
           "thumbnails": {
             "default": {
               "url": "https://i.ytimg.com/vi/9mv08LEI2Yo/default.jpg",
@@ -749,7 +803,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 13,
+          "position": 14,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "9mv08LEI2Yo"
@@ -767,13 +821,13 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "VFzhtaxnS9I9DsQqXP40DI2Hjqw",
+        "etag": "Sz9o1bv7uCy6nFFE9q-7L7Ydy40",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLmZWcXZqSjR2dk93",
         "snippet": {
           "publishedAt": "2026-11-27T02:09:56Z",
           "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
           "title": "Зоар Ваишлах: Борьба в ночи — от страха к имени Исраэль | Рав Элиягу Бари",
-          "description": "Почему страхи кажутся самыми большими посреди ночи — и что меняется с приходом утра? В этой 10-минутной сводной драше по книге Зоар на недельную главу Ваишлах рав Элиягу Бари раскрывает учение Зоара и Бааль aСулама о ночной борьбе Яакова простым и близким каждому языком.\n\nВ этом уроке:\n• Почему Яаков остался один у реки Ябок, хотя его окружали Шхина и ангелы\n• Почему силы страха и Ситра Ахра имеют власть только в ночи и отступают на рассвете\n• Почему Яаков не отпустил испытание без благословения и получил имя Исраэль\n• Как победа внутри в темноте изменила встречу с Эсавом при свете дня\n\nИсточник: Зоар, глава Ваишлах (Зоар I, 165б–171а; Берешит 32:4–33:10), комментарий Бааль aСулама.\nРав Элиягу Бари.\n\n#Зоар #Ваишлах #РавЭлиягуБари",
+          "description": "Почему страхи кажутся самыми большими посреди ночи — и что меняется с приходом утра? В этой 10-минутной сводной драше по книге Зоар на недельную главу Ваишлах рав Элиягу Бари раскрывает учение Зоара и Бааль aСулама о ночной борьбе Яакова простым и близким каждому языком.\n\nВ этом уроке:\n• Почему Яаков остался один у реки Ябок, хотя его окружали Шхина и ангелы\n• Почему силы страха и Ситра Ахра имеют власть только в ночи и отступают на рассвете\n• Почему Яаков не отпустил испытание без благословения и получил имя Исраэль\n• Как победа внутри в темноте изменила встречу с Эсавом при свете дня\n\nИсточник: Зоар, глава Ваишлах (Зоар I, 165б–171а; Берешит 32:4–33:10), комментарий Бааль aСулама.\nРав Элиягу Бари.\n\n#Зоар #Ваишлах #РавЭлиягуБари\n\nTorah lessons • Уроки Торы\nEnglish\nWhatsApp: https://whatsapp.com/channel/0029VbEVwa66xCSLX9N7Ra0b\nTelegram: https://t.me/RabbiEliyahuBari\nРусский\nWhatsApp: https://whatsapp.com/channel/0029VbEgEYDDuMRf7ERqmu2b\nTelegram: https://t.me/RabbiEliyahuBariRU",
           "thumbnails": {
             "default": {
               "url": "https://i.ytimg.com/vi/fVqvjJ4vvOw/default.jpg",
@@ -808,7 +862,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 14,
+          "position": 15,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "fVqvjJ4vvOw"
@@ -826,13 +880,13 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "gTaKZibs8_juSfIJk61R2s1OwRk",
+        "etag": "2w0gpLjJZoCBq89Yw_yn0EaNjEs",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLjViVlVKQk9XdVVF",
         "snippet": {
           "publishedAt": "2026-11-27T02:02:27Z",
           "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
           "title": "Почему благодарность держит Престол | Престол стоит на благодарности · Ваеце | Рав Элиягу Бари",
-          "description": "В День благодарения миллионы людей садятся за стол и хотя бы на один вечер стараются сказать «спасибо». Для еврея благодарность — не праздник. Это наше имя: Йеуда, от слов «На этот раз возблагодарю Всевышнего».\n\nВ этой драше к неделе Дня благодарения, по главе Ваеце, рав Элиягу Бари раскрывает учение Зоара о ходае — благодарности: четыре сына Леи — четыре ножки Б-жественного Престола, и Престол встаёт только с Йеудой. Всевышний даёт через милость, строгость и гармонию, но Его Царство встаёт в мире тогда, когда получающий говорит: «Это от Тебя».\n\nО ЧЁМ ЭТА ДРАША:\n1. Наше имя — благодарность (Берешит 29:35; Брахот 7б)\nЛея называет четвёртого сына Йеудой, и Талмуд говорит: с сотворения мира никто не благодарил Всевышнего, пока не пришла Лея. Но ведь Ноах, Авраам и Элиэзер благодарили — что же нового принесла Лея?\n\n2. Сверх моей доли (Раши на Берешит 29:35)\nЛея знала, что у Яакова будет двенадцать сыновей от четырёх жён. Четвёртый сын был сверх её доли. Хвала говорит: «Всевышний велик»; благодарность говорит: «Я этого не заслужил».\n\n3. Престол встаёт на Йеуде (Зоар I:154б–155а; Зоар I:237а)\nРеувен, Шимон, Леви и Йеуда — Хесед, Гвура, Тиферет и Малхут. «Ватаамод» — «и встала»: с Йеудой Престол встал на свои опоры. Царство дано Йеуде, потому что он — четвёртая ножка, и «Йеуда, тебя восхвалят братья твои».\n\n4. Поклон в «Модим» (Брахот 12а; Зоар III:236б, Рая мегемна)\nКланяются на слове «Барух» и выпрямляются на Имени. Малхут вначале «падает», и Имя поднимает её. Поднять можно только того, кто склонился в благодарности.\n\n5. Ходаа: благодарить — значит признать (Берешит 38:26; рав Ицхак Хутнер, «Пахад Ицхак»)\nХодаа — это и благодарность, и признание. Йеуда говорит о Тамар: «Она праведнее меня». Кто умеет признать ошибку, сумеет сказать «спасибо».\n\n6. Жертва, которая не прекратится (Ваикра Раба 9:7)\nВ грядущем отменятся все жертвы, кроме благодарственной: всегда будут Дающий и получающий. В завершение — одно «а-паам оде» за праздничным столом и «Моде ани» утром.\n\nИСТОЧНИКИ:\n1. Берешит 29:35 и Раши там\n2. Талмуд, Брахот 7б\n3. Зоар I:154б–155а (Ваеце)\n4. Зоар I:237а (Ваехи)\n5. Талмуд, Брахот 12а; Шульхан Арух, Орах Хаим 113:1\n6. Зоар III:236б (Пинхас, Рая мегемна)\n7. Берешит 38:26; рав Ицхак Хутнер, «Пахад Ицхак» (Ханука)\n8. Ваикра Раба 9:7\n\nО ЛЕКТОРЕ:\nРав Элиягу Бари ведёт уроки Торы, беседы по недельной главе и занятия по книге Зоар — о том, как строить дом и общину на благодарности и близости.\n\n#ДеньБлагодарения #Благодарность #Зоар #Ваеце #НедельнаяГлава #РавЭлиягуБари",
+          "description": "В День благодарения миллионы людей садятся за стол и хотя бы на один вечер стараются сказать «спасибо». Для еврея благодарность — не праздник. Это наше имя: Йеуда, от слов «На этот раз возблагодарю Всевышнего».\n\nВ этой драше к неделе Дня благодарения, по главе Ваеце, рав Элиягу Бари раскрывает учение Зоара о ходае — благодарности: четыре сына Леи — четыре ножки Б-жественного Престола, и Престол встаёт только с Йеудой. Всевышний даёт через милость, строгость и гармонию, но Его Царство встаёт в мире тогда, когда получающий говорит: «Это от Тебя».\n\nО ЧЁМ ЭТА ДРАША:\n1. Наше имя — благодарность (Берешит 29:35; Брахот 7б)\nЛея называет четвёртого сына Йеудой, и Талмуд говорит: с сотворения мира никто не благодарил Всевышнего, пока не пришла Лея. Но ведь Ноах, Авраам и Элиэзер благодарили — что же нового принесла Лея?\n\n2. Сверх моей доли (Раши на Берешит 29:35)\nЛея знала, что у Яакова будет двенадцать сыновей от четырёх жён. Четвёртый сын был сверх её доли. Хвала говорит: «Всевышний велик»; благодарность говорит: «Я этого не заслужил».\n\n3. Престол встаёт на Йеуде (Зоар I:154б–155а; Зоар I:237а)\nРеувен, Шимон, Леви и Йеуда — Хесед, Гвура, Тиферет и Малхут. «Ватаамод» — «и встала»: с Йеудой Престол встал на свои опоры. Царство дано Йеуде, потому что он — четвёртая ножка, и «Йеуда, тебя восхвалят братья твои».\n\n4. Поклон в «Модим» (Брахот 12а; Зоар III:236б, Рая мегемна)\nКланяются на слове «Барух» и выпрямляются на Имени. Малхут вначале «падает», и Имя поднимает её. Поднять можно только того, кто склонился в благодарности.\n\n5. Ходаа: благодарить — значит признать (Берешит 38:26; рав Ицхак Хутнер, «Пахад Ицхак»)\nХодаа — это и благодарность, и признание. Йеуда говорит о Тамар: «Она праведнее меня». Кто умеет признать ошибку, сумеет сказать «спасибо».\n\n6. Жертва, которая не прекратится (Ваикра Раба 9:7)\nВ грядущем отменятся все жертвы, кроме благодарственной: всегда будут Дающий и получающий. В завершение — одно «а-паам оде» за праздничным столом и «Моде ани» утром.\n\nИСТОЧНИКИ:\n1. Берешит 29:35 и Раши там\n2. Талмуд, Брахот 7б\n3. Зоар I:154б–155а (Ваеце)\n4. Зоар I:237а (Ваехи)\n5. Талмуд, Брахот 12а; Шульхан Арух, Орах Хаим 113:1\n6. Зоар III:236б (Пинхас, Рая мегемна)\n7. Берешит 38:26; рав Ицхак Хутнер, «Пахад Ицхак» (Ханука)\n8. Ваикра Раба 9:7\n\nО ЛЕКТОРЕ:\nРав Элиягу Бари ведёт уроки Торы, беседы по недельной главе и занятия по книге Зоар — о том, как строить дом и общину на благодарности и близости.\n\n#ДеньБлагодарения #Благодарность #Зоар #Ваеце #НедельнаяГлава #РавЭлиягуБари\n\nTorah lessons • Уроки Торы\nEnglish\nWhatsApp: https://whatsapp.com/channel/0029VbEVwa66xCSLX9N7Ra0b\nTelegram: https://t.me/RabbiEliyahuBari\nРусский\nWhatsApp: https://whatsapp.com/channel/0029VbEgEYDDuMRf7ERqmu2b\nTelegram: https://t.me/RabbiEliyahuBariRU",
           "thumbnails": {
             "default": {
               "url": "https://i.ytimg.com/vi/5bVUJBOWuUE/default.jpg",
@@ -862,7 +916,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 15,
+          "position": 16,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "5bVUJBOWuUE"
@@ -880,13 +934,13 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "4LpxE0NRFyHGSA1DfqsuhNt1vYM",
+        "etag": "bn_S2z1hx_ODcQtTJT4QlKNFBCA",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLmo5SS00WnlCS0p3",
         "snippet": {
           "publishedAt": "2026-11-26T01:40:17Z",
           "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
           "title": "Zohar - | The Throne Stands on Thanksgiving · Vayetze | Rav Eliyahu Bari",
-          "description": "This Thursday millions of people will sit down and try to say thank you for one evening. For a Jew, thanksgiving is not a holiday. It is our name: Yehudah, from \"This time I will thank Creator.\"\n\nIn this Thanksgiving-week drasha on Parshat Vayetze, Rabbi Eliyahu Bari opens the Zohar's teaching on hodaya: Leah's four sons are the four legs of the Divine Throne, and the Throne only stands with Yehudah. Creator gives through kindness, strength and harmony, but His Kingship stands in the world when the one who receives says, \"This is from You.\"\n\nWHAT THIS TALK COVERS:\n1. Our Name Is Thanksgiving (Bereishit 29:35; Berachot 7b)\nLeah names her fourth son Yehudah, and the Talmud says that from the creation of the world no one thanked Creator until Leah. Noah, Abraham and Eliezer all gave thanks, so what was new?\n\n2. More Than My Share (Rashi on Bereishit 29:35)\nLeah knew Jacob would have twelve sons from four wives. The fourth was more than her portion. Praise says \"Creator is great\"; thanks says \"I did not deserve this.\"\n\n3. The Throne Stands on Yehudah (Zohar I:154b-155a; Zohar I:237a)\nReuven, Shimon, Levi and Yehudah as Chesed, Gevurah, Tiferet and Malchut. Vata'amod, \"she stood\": with Yehudah the Throne stood on its legs. Kingship is given to Yehudah because he is the fourth leg, and \"Yehudah, your brothers shall thank you.\"\n\n4. Bowing in Modim (Berachot 12a; Zohar III:236b, Ra'aya Meheimna)\nWe bow at Baruch and straighten at the Name. Malchut starts out falling and the Name raises her. Only the one who bends in thanks can be lifted.\n\n5. Hodaah: To Thank Is to Admit (Bereishit 38:26; Rav Yitzchak Hutner, Pachad Yitzchak)\nHodaah means both thanks and admission. Yehudah says of Tamar, \"She is more righteous than I.\" The person who can admit a mistake can say thank you.\n\n6. The Offering That Never Ends (Vayikra Rabbah 9:7)\nIn the time to come every offering will cease except the thanksgiving offering, because there will always be a Giver and a receiver. Closing: one \"hapa'am odeh\" at the Thanksgiving table, and Modeh Ani in the morning.\n\nSOURCES CITED:\n1. Bereishit 29:35 and Rashi there\n2. Talmud, Berachot 7b\n3. Zohar I:154b-155a (Vayetze)\n4. Zohar I:237a (Vayechi)\n5. Talmud, Berachot 12a; Shulchan Aruch, Orach Chaim 113:1\n6. Zohar III:236b (Pinchas, Ra'aya Meheimna)\n7. Bereishit 38:26; Rav Yitzchak Hutner, Pachad Yitzchak (Chanukah)\n8. Vayikra Rabbah 9:7\n\nSPEAKER:\nRabbi Eliyahu Bari shares Torah classes, parsha talks and teachings from the Zohar on building grounded, grateful and connected homes and communities.\n\n#Thanksgiving #Gratitude #Zohar #Vayetze #TorahPortion #RabbiEliyahuBari",
+          "description": "This Thursday millions of people will sit down and try to say thank you for one evening. For a Jew, thanksgiving is not a holiday. It is our name: Yehudah, from \"This time I will thank Creator.\"\n\nIn this Thanksgiving-week drasha on Parshat Vayetze, Rabbi Eliyahu Bari opens the Zohar's teaching on hodaya: Leah's four sons are the four legs of the Divine Throne, and the Throne only stands with Yehudah. Creator gives through kindness, strength and harmony, but His Kingship stands in the world when the one who receives says, \"This is from You.\"\n\nWHAT THIS TALK COVERS:\n1. Our Name Is Thanksgiving (Bereishit 29:35; Berachot 7b)\nLeah names her fourth son Yehudah, and the Talmud says that from the creation of the world no one thanked Creator until Leah. Noah, Abraham and Eliezer all gave thanks, so what was new?\n\n2. More Than My Share (Rashi on Bereishit 29:35)\nLeah knew Jacob would have twelve sons from four wives. The fourth was more than her portion. Praise says \"Creator is great\"; thanks says \"I did not deserve this.\"\n\n3. The Throne Stands on Yehudah (Zohar I:154b-155a; Zohar I:237a)\nReuven, Shimon, Levi and Yehudah as Chesed, Gevurah, Tiferet and Malchut. Vata'amod, \"she stood\": with Yehudah the Throne stood on its legs. Kingship is given to Yehudah because he is the fourth leg, and \"Yehudah, your brothers shall thank you.\"\n\n4. Bowing in Modim (Berachot 12a; Zohar III:236b, Ra'aya Meheimna)\nWe bow at Baruch and straighten at the Name. Malchut starts out falling and the Name raises her. Only the one who bends in thanks can be lifted.\n\n5. Hodaah: To Thank Is to Admit (Bereishit 38:26; Rav Yitzchak Hutner, Pachad Yitzchak)\nHodaah means both thanks and admission. Yehudah says of Tamar, \"She is more righteous than I.\" The person who can admit a mistake can say thank you.\n\n6. The Offering That Never Ends (Vayikra Rabbah 9:7)\nIn the time to come every offering will cease except the thanksgiving offering, because there will always be a Giver and a receiver. Closing: one \"hapa'am odeh\" at the Thanksgiving table, and Modeh Ani in the morning.\n\nSOURCES CITED:\n1. Bereishit 29:35 and Rashi there\n2. Talmud, Berachot 7b\n3. Zohar I:154b-155a (Vayetze)\n4. Zohar I:237a (Vayechi)\n5. Talmud, Berachot 12a; Shulchan Aruch, Orach Chaim 113:1\n6. Zohar III:236b (Pinchas, Ra'aya Meheimna)\n7. Bereishit 38:26; Rav Yitzchak Hutner, Pachad Yitzchak (Chanukah)\n8. Vayikra Rabbah 9:7\n\nSPEAKER:\nRabbi Eliyahu Bari shares Torah classes, parsha talks and teachings from the Zohar on building grounded, grateful and connected homes and communities.\n\n#Thanksgiving #Gratitude #Zohar #Vayetze #TorahPortion #RabbiEliyahuBari\n\nTorah lessons • Уроки Торы\nEnglish\nWhatsApp: https://whatsapp.com/channel/0029VbEVwa66xCSLX9N7Ra0b\nTelegram: https://t.me/RabbiEliyahuBari\nРусский\nWhatsApp: https://whatsapp.com/channel/0029VbEgEYDDuMRf7ERqmu2b\nTelegram: https://t.me/RabbiEliyahuBariRU",
           "thumbnails": {
             "default": {
               "url": "https://i.ytimg.com/vi/j9I-4ZyBKJw/default.jpg",
@@ -916,7 +970,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 16,
+          "position": 17,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "j9I-4ZyBKJw"
@@ -934,13 +988,13 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "zllmiIJs_U0DqjGFuDOyOBTJZFE",
+        "etag": "4t9GZvQC2v_t7u6OawhJStDhIec",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLnk5Qk1VSmt3aTEw",
         "snippet": {
           "publishedAt": "2026-11-25T01:26:31Z",
           "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
           "title": "Врата Реинкарнации 27.1–2 | Свет души и её освобождение из клипот | Рав Элиягу Бари",
-          "description": "Что такое внутренний и окружающий свет души? В уроке по «Врата Реинкарнации» 27.1–2 Рав Элиягу Бари объясняет учение Аризаля об очищении душ, корне Каина и выходе из клипот.\n\nАризаль описывает внутренний свет как раскрытие души и окружающий свет как связанный с ней уровень, ещё не вошедший внутрь. На примере Надава и Авиу рассматривается начало исправления корня Каина и постепенное очищение связанных с ним душ.\n\nПочему души приходят в мир не обязательно в порядке своей высоты? В разделе 27.2 разбирается связь их выхода с соответствующим очищением, а также случай, когда душа, скрытая среди клипот, с Божественной помощью раскрывает свою святость и помогает человеку делать добро.\n\nВ уроке:\n• Внутренний и окружающий свет нешамы.\n• Надав и Авиу и исправление корня Каина.\n• Почему порядок очищения не совпадает с духовной высотой.\n• Выход души из клипот и помощь в добрых делах.\n\nИсточник: «Врата Реинкарнации», Начало 27, разделы 1–2. Урок на русском языке по учению Аризаля.\n\n#ВратаРеинкарнации #Аризаль #Каббала #КореньДуши #РавЭлиягуБари",
+          "description": "Что такое внутренний и окружающий свет души? В уроке по «Врата Реинкарнации» 27.1–2 Рав Элиягу Бари объясняет учение Аризаля об очищении душ, корне Каина и выходе из клипот.\n\nАризаль описывает внутренний свет как раскрытие души и окружающий свет как связанный с ней уровень, ещё не вошедший внутрь. На примере Надава и Авиу рассматривается начало исправления корня Каина и постепенное очищение связанных с ним душ.\n\nПочему души приходят в мир не обязательно в порядке своей высоты? В разделе 27.2 разбирается связь их выхода с соответствующим очищением, а также случай, когда душа, скрытая среди клипот, с Божественной помощью раскрывает свою святость и помогает человеку делать добро.\n\nВ уроке:\n• Внутренний и окружающий свет нешамы.\n• Надав и Авиу и исправление корня Каина.\n• Почему порядок очищения не совпадает с духовной высотой.\n• Выход души из клипот и помощь в добрых делах.\n\nИсточник: «Врата Реинкарнации», Начало 27, разделы 1–2. Урок на русском языке по учению Аризаля.\n\n#ВратаРеинкарнации #Аризаль #Каббала #КореньДуши #РавЭлиягуБари\n\nTorah lessons • Уроки Торы\nEnglish\nWhatsApp: https://whatsapp.com/channel/0029VbEVwa66xCSLX9N7Ra0b\nTelegram: https://t.me/RabbiEliyahuBari\nРусский\nWhatsApp: https://whatsapp.com/channel/0029VbEgEYDDuMRf7ERqmu2b\nTelegram: https://t.me/RabbiEliyahuBariRU",
           "thumbnails": {
             "default": {
               "url": "https://i.ytimg.com/vi/y9BMUJkwi10/default.jpg",
@@ -970,7 +1024,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 17,
+          "position": 18,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "y9BMUJkwi10"
@@ -988,7 +1042,7 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "atYxVQ08v6C6KS-l1aRf-nxn3WU",
+        "etag": "-pYjB735BuzlVQ6mVH9mzEWZPtA",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLmM3bGR2WVBhT0tr",
         "snippet": {
           "publishedAt": "2026-11-23T01:30:22Z",
@@ -1024,7 +1078,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 18,
+          "position": 19,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "c7ldvYPaOKk"
@@ -1042,13 +1096,13 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "mQi1p9ps7cbCtMofzPPlSzAl30E",
+        "etag": "ELlv5i3Rhye27lK-3etjKOAon4M",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLkpqblhtZTd4TTFV",
         "snippet": {
           "publishedAt": "2026-11-23T01:15:22Z",
           "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
           "title": "When the Children Leave Home | The Quiet House · Vayetze | Rav Eliyahu Bari",
-          "description": "There is a particular sound a house makes after a child moves out — not quite silence, but the sound of a bedroom door that stays open because no one is behind it to close it.\n\nIn this Parshat Vayetze talk, Rabbi Eliyahu Bari explores what the Torah teaches parents in the quiet house: how to let go without losing connection, why we raise children, who accompanies them when our shift changes, and how empty nesters and communities hold each other up.\n\nWHAT THIS TALK COVERS:\n1. Opening — The Quiet House (Bereishit 28:10 with Rashi)\nWhy the Torah pauses to tell us Jacob \"went out\" from Beersheba, and Rashi's insight that a righteous person's departure leaves a real mark on the place left behind — acknowledging the parents in the kitchen, not only the child on the road.\n\n2. How to Send — Yitzchak and Lavan (Bereishit 28:1, 28:3–5; 27:44; 31:43; 35:8)\nIsaac calls, blesses, and only then sends. Rebecca hopes for \"a few days\" (yamim achadim) that become twenty years. Laban looks at his grandchildren and can only say \"mine.\" The first test of letting go: moving from \"mine\" to \"blessed.\"\n\n3. Why We Have Kids — Leah's Names (Bereishit 29:32–35 with Rashi)\nFrom Reuven, Shimon, and Levi — named from longing and need — to Yehuda, named in gratitude (\"This time I will thank God\"), from whom kings descend. Why the empty nest exposes what we asked our children to fill, and why vata'amod miledet (\"she stood still from bearing\") is a pause before new fruit, not a finish line.\n\n4. Who Goes With Them — The Ladder (Bereishit 28:12, 28:15–16 with Rashi)\nWhy the angels ascend before they descend: a changing of the guard at the border. Our job does not end when a child leaves home — it shifts from carrying to blessing and praying, with the promise \"Behold, I am with you\" and \"Surely God is in this place\" applying to the quiet house too.\n\n5. Where We Go From Here — The Stones and the Well (Bereishit 28:11, 28:18; 29:2–8 with Rashi)\nStones that stop competing and become one support for a lonely traveler; shepherds gathering together to roll the stone off the well. Why empty nesters need community more than ever — and why young families, students, and newcomers need the time, patience, and experience of parents whose children have grown.\n\n6. Closing — Two Camps (Bereishit 32:1–3 with Rashi)\nEven Laban learns to kiss, bless, and return home, and Jacob names the place Machanayim (\"two camps\"): the parents' camp and the children's camp, both escorted. Letting go does not divide a family; it multiplies its camps.\n\nTORAH SOURCES CITED (BEREISHIT / GENESIS):\n• 27:44 — Rivka: yamim achadim (\"a few days\")\n• 28:1, 28:3–5 — Yitzchak calls, blesses, sends\n• 28:10 with Rashi — A tzaddik's departure leaves a mark\n• 28:11, 28:18 with Rashi — The stones become one stone\n• 28:12 with Rashi — Angels ascend, then descend\n• 28:15–16 — Hinei anochi imach; Achen yesh Hashem bamakom hazeh\n• 29:2–8 — The well and the gathered flocks\n• 29:32–35 with Rashi — Leah's names and vata'amod miledet\n• 31:43 — Lavan: \"The daughters are my daughters\"\n• 32:1–3 with Rashi — Lavan kisses and returns; Machanayim\n• 35:8 with Rashi — Alon Bachut\n\nSPEAKER:\nRabbi Eliyahu Bari shares Torah classes, parsha talks, and Jewish family insights on building grounded, grateful, and connected homes and communities.\n\n#Vayetze #EmptyNest #TorahPortion #JewishParenting #ParshaTalk #RabbiEliyahuBari",
+          "description": "There is a particular sound a house makes after a child moves out — not quite silence, but the sound of a bedroom door that stays open because no one is behind it to close it.\n\nIn this Parshat Vayetze talk, Rabbi Eliyahu Bari explores what the Torah teaches parents in the quiet house: how to let go without losing connection, why we raise children, who accompanies them when our shift changes, and how empty nesters and communities hold each other up.\n\nWHAT THIS TALK COVERS:\n1. Opening — The Quiet House (Bereishit 28:10 with Rashi)\nWhy the Torah pauses to tell us Jacob \"went out\" from Beersheba, and Rashi's insight that a righteous person's departure leaves a real mark on the place left behind — acknowledging the parents in the kitchen, not only the child on the road.\n\n2. How to Send — Yitzchak and Lavan (Bereishit 28:1, 28:3–5; 27:44; 31:43; 35:8)\nIsaac calls, blesses, and only then sends. Rebecca hopes for \"a few days\" (yamim achadim) that become twenty years. Laban looks at his grandchildren and can only say \"mine.\" The first test of letting go: moving from \"mine\" to \"blessed.\"\n\n3. Why We Have Kids — Leah's Names (Bereishit 29:32–35 with Rashi)\nFrom Reuven, Shimon, and Levi — named from longing and need — to Yehuda, named in gratitude (\"This time I will thank God\"), from whom kings descend. Why the empty nest exposes what we asked our children to fill, and why vata'amod miledet (\"she stood still from bearing\") is a pause before new fruit, not a finish line.\n\n4. Who Goes With Them — The Ladder (Bereishit 28:12, 28:15–16 with Rashi)\nWhy the angels ascend before they descend: a changing of the guard at the border. Our job does not end when a child leaves home — it shifts from carrying to blessing and praying, with the promise \"Behold, I am with you\" and \"Surely God is in this place\" applying to the quiet house too.\n\n5. Where We Go From Here — The Stones and the Well (Bereishit 28:11, 28:18; 29:2–8 with Rashi)\nStones that stop competing and become one support for a lonely traveler; shepherds gathering together to roll the stone off the well. Why empty nesters need community more than ever — and why young families, students, and newcomers need the time, patience, and experience of parents whose children have grown.\n\n6. Closing — Two Camps (Bereishit 32:1–3 with Rashi)\nEven Laban learns to kiss, bless, and return home, and Jacob names the place Machanayim (\"two camps\"): the parents' camp and the children's camp, both escorted. Letting go does not divide a family; it multiplies its camps.\n\nTORAH SOURCES CITED (BEREISHIT / GENESIS):\n• 27:44 — Rivka: yamim achadim (\"a few days\")\n• 28:1, 28:3–5 — Yitzchak calls, blesses, sends\n• 28:10 with Rashi — A tzaddik's departure leaves a mark\n• 28:11, 28:18 with Rashi — The stones become one stone\n• 28:12 with Rashi — Angels ascend, then descend\n• 28:15–16 — Hinei anochi imach; Achen yesh Hashem bamakom hazeh\n• 29:2–8 — The well and the gathered flocks\n• 29:32–35 with Rashi — Leah's names and vata'amod miledet\n• 31:43 — Lavan: \"The daughters are my daughters\"\n• 32:1–3 with Rashi — Lavan kisses and returns; Machanayim\n• 35:8 with Rashi — Alon Bachut\n\nSPEAKER:\nRabbi Eliyahu Bari shares Torah classes, parsha talks, and Jewish family insights on building grounded, grateful, and connected homes and communities.\n\n#Vayetze #EmptyNest #TorahPortion #JewishParenting #ParshaTalk #RabbiEliyahuBari\n\nTorah lessons • Уроки Торы\nEnglish\nWhatsApp: https://whatsapp.com/channel/0029VbEVwa66xCSLX9N7Ra0b\nTelegram: https://t.me/RabbiEliyahuBari\nРусский\nWhatsApp: https://whatsapp.com/channel/0029VbEgEYDDuMRf7ERqmu2b\nTelegram: https://t.me/RabbiEliyahuBariRU",
           "thumbnails": {
             "default": {
               "url": "https://i.ytimg.com/vi/JjnXme7xM1U/default.jpg",
@@ -1078,7 +1132,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 19,
+          "position": 20,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "JjnXme7xM1U"
@@ -1096,13 +1150,13 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "5HgG85vW7ryCQhncIGH9Hg6Y9bI",
+        "etag": "6tUVLZJq5YJsoWagLYtoW64HFIA",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLkppSHRnV2JiWE5r",
         "snippet": {
           "publishedAt": "2026-11-20T03:08:49Z",
           "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
           "title": "Зоар: Что такое врата неба | Ваеце 5/5 | Рав Элиягу Бари",
-          "description": "Как связаны власть в этом мире, лестница Яакова и врата неба? Почему Зоар соединяет слова «дом Элоким», «врата праведности» и «врата Всевышнего»? Завершаем одиннадцатую главу Зоара к Ваеце, параграф семьдесят четвёртый. Прочитаем его до конца и соберём путь от сна Яакова к пробуждению и благодарности.\n\nВ этом уроке:\n• врата неба\n• дом Элоким\n• врата праведности\n• пробуждение Яакова\n• Всевышний властвует над всеми\n• Теилим 118\n\nИсточник: Зоар, Ваеце, глава 11 «И вот лестница, установленная на земле», Ситрей Тора, §74 полностью и завершение Ситрей Тора. Печатные страницы исходного отрывка 51–54. Читаем арамейский текст по фразам, отдельно от пояснений Сулама и наших примеров.\n\nСерия из пяти уроков «Ваеце — лестница Яакова: сон, Тора и врата неба». Урок 5 из 5.\nРав Элиягу Бари.",
+          "description": "Как связаны власть в этом мире, лестница Яакова и врата неба? Почему Зоар соединяет слова «дом Элоким», «врата праведности» и «врата Всевышнего»? Завершаем одиннадцатую главу Зоара к Ваеце, параграф семьдесят четвёртый. Прочитаем его до конца и соберём путь от сна Яакова к пробуждению и благодарности.\n\nВ этом уроке:\n• врата неба\n• дом Элоким\n• врата праведности\n• пробуждение Яакова\n• Всевышний властвует над всеми\n• Теилим 118\n\nИсточник: Зоар, Ваеце, глава 11 «И вот лестница, установленная на земле», Ситрей Тора, §74 полностью и завершение Ситрей Тора. Печатные страницы исходного отрывка 51–54. Читаем арамейский текст по фразам, отдельно от пояснений Сулама и наших примеров.\n\nСерия из пяти уроков «Ваеце — лестница Яакова: сон, Тора и врата неба». Урок 5 из 5.\nРав Элиягу Бари.\n\nTorah lessons • Уроки Торы\nEnglish\nWhatsApp: https://whatsapp.com/channel/0029VbEVwa66xCSLX9N7Ra0b\nTelegram: https://t.me/RabbiEliyahuBari\nРусский\nWhatsApp: https://whatsapp.com/channel/0029VbEgEYDDuMRf7ERqmu2b\nTelegram: https://t.me/RabbiEliyahuBariRU",
           "thumbnails": {
             "default": {
               "url": "https://i.ytimg.com/vi/JiHtgWbbXNk/default.jpg",
@@ -1132,7 +1186,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 20,
+          "position": 21,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "JiHtgWbbXNk"
@@ -1150,13 +1204,13 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "oi8dEMXsZKqVY5UbeZMqBsRZ-go",
+        "etag": "i7hEnkASqjWO4CpasHI7dkIRD3k",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLlhhbFVoLXBWdm9z",
         "snippet": {
           "publishedAt": "2026-11-20T02:40:42Z",
           "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
           "title": "Зоар: Почему ангелы поднимаются и спускаются | Ваеце 4/5 | Рав Элиягу Бари",
-          "description": "Одинаков ли смысл каждого спуска в Зоаре? Почему одни силы удаляются от святости, а святые ангелы тоже могут спускаться? Откуда берутся двенадцать жемчужин и какие образы скрываются в слове «шинан»? В семьдесят втором и семьдесят третьем параграфах Зоара к Ваеце проследим эти различия по самому тексту.\n\nВ этом уроке:\n• ангелы лестницы\n• восхождение и нисхождение\n• двенадцать жемчужин\n• Малхут\n• святость и иная сторона\n• шинан\n\nИсточник: Зоар, Ваеце, глава 11 «И вот лестница, установленная на земле», Ситрей Тора, §§72–73 полностью. Печатные страницы исходного отрывка 51–54. Читаем арамейский текст по фразам, отдельно от пояснений Сулама и наших примеров.\n\nСерия из пяти уроков «Ваеце — лестница Яакова: сон, Тора и врата неба». Урок 4 из 5.\nРав Элиягу Бари.",
+          "description": "Одинаков ли смысл каждого спуска в Зоаре? Почему одни силы удаляются от святости, а святые ангелы тоже могут спускаться? Откуда берутся двенадцать жемчужин и какие образы скрываются в слове «шинан»? В семьдесят втором и семьдесят третьем параграфах Зоара к Ваеце проследим эти различия по самому тексту.\n\nВ этом уроке:\n• ангелы лестницы\n• восхождение и нисхождение\n• двенадцать жемчужин\n• Малхут\n• святость и иная сторона\n• шинан\n\nИсточник: Зоар, Ваеце, глава 11 «И вот лестница, установленная на земле», Ситрей Тора, §§72–73 полностью. Печатные страницы исходного отрывка 51–54. Читаем арамейский текст по фразам, отдельно от пояснений Сулама и наших примеров.\n\nСерия из пяти уроков «Ваеце — лестница Яакова: сон, Тора и врата неба». Урок 4 из 5.\nРав Элиягу Бари.\n\nTorah lessons • Уроки Торы\nEnglish\nWhatsApp: https://whatsapp.com/channel/0029VbEVwa66xCSLX9N7Ra0b\nTelegram: https://t.me/RabbiEliyahuBari\nРусский\nWhatsApp: https://whatsapp.com/channel/0029VbEgEYDDuMRf7ERqmu2b\nTelegram: https://t.me/RabbiEliyahuBariRU",
           "thumbnails": {
             "default": {
               "url": "https://i.ytimg.com/vi/XalUh-pVvos/default.jpg",
@@ -1186,7 +1240,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 21,
+          "position": 22,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "XalUh-pVvos"
@@ -1204,13 +1258,13 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "eR-LIqaCq_YzCMJcOso6yv9C_z8",
+        "etag": "Oh3UJjvjuq-DeQ7s5wL-gbYxtZY",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLjliWFlBa2RkcVpn",
         "snippet": {
           "publishedAt": "2026-11-20T02:38:12Z",
           "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
           "title": "Зоар: Кто ведёт ангелов по лестнице | Ваеце 3/5 | Рав Элиягу Бари",
-          "description": "Кого Яаков видит в своём сне? Почему Зоар говорит об ангеле, управляющем миром, и одновременно связывает всё его служение с Именем Всевышнего? И почему буква йуд названа «головой» имени? В семьдесят первом параграфе Зоара к Ваеце разберём этот трудный язык, сохраняя различие между Творцом и Его посланником.\n\nВ этом уроке:\n• ангельское служение\n• Матат\n• порученная ответственность\n• Имена Всевышнего\n• йуд и духовная граница\n• имя Авайя\n\nИсточник: Зоар, Ваеце, глава 11 «И вот лестница, установленная на земле», Ситрей Тора, §71 полностью. Печатные страницы исходного отрывка 51–54. Читаем арамейский текст по фразам, отдельно от пояснений Сулама и наших примеров.\n\nСерия из пяти уроков «Ваеце — лестница Яакова: сон, Тора и врата неба». Урок 3 из 5.\nРав Элиягу Бари.",
+          "description": "Кого Яаков видит в своём сне? Почему Зоар говорит об ангеле, управляющем миром, и одновременно связывает всё его служение с Именем Всевышнего? И почему буква йуд названа «головой» имени? В семьдесят первом параграфе Зоара к Ваеце разберём этот трудный язык, сохраняя различие между Творцом и Его посланником.\n\nВ этом уроке:\n• ангельское служение\n• Матат\n• порученная ответственность\n• Имена Всевышнего\n• йуд и духовная граница\n• имя Авайя\n\nИсточник: Зоар, Ваеце, глава 11 «И вот лестница, установленная на земле», Ситрей Тора, §71 полностью. Печатные страницы исходного отрывка 51–54. Читаем арамейский текст по фразам, отдельно от пояснений Сулама и наших примеров.\n\nСерия из пяти уроков «Ваеце — лестница Яакова: сон, Тора и врата неба». Урок 3 из 5.\nРав Элиягу Бари.\n\nTorah lessons • Уроки Торы\nEnglish\nWhatsApp: https://whatsapp.com/channel/0029VbEVwa66xCSLX9N7Ra0b\nTelegram: https://t.me/RabbiEliyahuBari\nРусский\nWhatsApp: https://whatsapp.com/channel/0029VbEgEYDDuMRf7ERqmu2b\nTelegram: https://t.me/RabbiEliyahuBariRU",
           "thumbnails": {
             "default": {
               "url": "https://i.ytimg.com/vi/9bXYAkddqZg/default.jpg",
@@ -1240,7 +1294,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 22,
+          "position": 23,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "9bXYAkddqZg"
@@ -1258,13 +1312,13 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "t9M_5Cr1fYJ_deu7Ig1zhZE-LKQ",
+        "etag": "LDRZItLusVKbmouAEB1Z8gbMYx4",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLjB4SnI4SzRZNElv",
         "snippet": {
           "publishedAt": "2026-11-20T02:36:11Z",
           "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
           "title": "Зоар: Почему лестница ведёт к Синаю | Ваеце 2/5 | Рав Элиягу Бари",
-          "description": "Как сон одного человека становится видением будущего его потомков? Почему Зоар называет лестницу Синаем и соединяет землю, небо и дарование Торы? Продолжаем семидесятый параграф Зоара к Ваеце. Разберём, как в словах о лестнице раскрывается встреча земной жизни с учением, которое даёт Всевышний.\n\nВ этом уроке:\n• лестница и Синай\n• дарование Торы\n• сон Яакова\n• земля и небо\n• потомки Яакова\n• ангельские станы\n\nИсточник: Зоар, Ваеце, глава 11 «И вот лестница, установленная на земле», Ситрей Тора, окончание §70 от слова «лестница». Печатные страницы исходного отрывка 51–54. Читаем арамейский текст по фразам, отдельно от пояснений Сулама и наших примеров.\n\nСерия из пяти уроков «Ваеце — лестница Яакова: сон, Тора и врата неба». Урок 2 из 5.\nРав Элиягу Бари.",
+          "description": "Как сон одного человека становится видением будущего его потомков? Почему Зоар называет лестницу Синаем и соединяет землю, небо и дарование Торы? Продолжаем семидесятый параграф Зоара к Ваеце. Разберём, как в словах о лестнице раскрывается встреча земной жизни с учением, которое даёт Всевышний.\n\nВ этом уроке:\n• лестница и Синай\n• дарование Торы\n• сон Яакова\n• земля и небо\n• потомки Яакова\n• ангельские станы\n\nИсточник: Зоар, Ваеце, глава 11 «И вот лестница, установленная на земле», Ситрей Тора, окончание §70 от слова «лестница». Печатные страницы исходного отрывка 51–54. Читаем арамейский текст по фразам, отдельно от пояснений Сулама и наших примеров.\n\nСерия из пяти уроков «Ваеце — лестница Яакова: сон, Тора и врата неба». Урок 2 из 5.\nРав Элиягу Бари.\n\nTorah lessons • Уроки Торы\nEnglish\nWhatsApp: https://whatsapp.com/channel/0029VbEVwa66xCSLX9N7Ra0b\nTelegram: https://t.me/RabbiEliyahuBari\nРусский\nWhatsApp: https://whatsapp.com/channel/0029VbEgEYDDuMRf7ERqmu2b\nTelegram: https://t.me/RabbiEliyahuBariRU",
           "thumbnails": {
             "default": {
               "url": "https://i.ytimg.com/vi/0xJr8K4Y4Io/default.jpg",
@@ -1294,7 +1348,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 23,
+          "position": 24,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "0xJr8K4Y4Io"
@@ -1312,13 +1366,13 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "JC9LGbUTGq53xf_yHYUxldmVZps",
+        "etag": "R9PpmfC5nKZgvRDAFVPaQmXgAkY",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLm1NZ05zanFnendF",
         "snippet": {
           "publishedAt": "2026-11-20T02:33:56Z",
           "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
           "title": "Зоар: Что связывает сон и пророчество | Ваеце 1/5 | Рав Элиягу Бари",
-          "description": "Почему рассказ о лестнице Яакова начинается с различия между сном и пророчеством? Откуда берётся число шестьдесят и что именно оно измеряет? Мы открываем одиннадцатую главу Зоара к Ваеце, раздел «Ситрей Тора», параграф семидесятый. Прочитаем его начало вместе и посмотрим, как образ лестницы помогает говорить о разных ступенях духовного восприятия.\n\nВ этом уроке:\n• сон и пророчество\n• лестница Яакова\n• одна шестидесятая\n• шесть духовных ступеней\n• Ход Нуквы\n• Нецах и Ход\n\nИсточник: Зоар, Ваеце, глава 11 «И вот лестница, установленная на земле», Ситрей Тора, §70 от начала до слов об одной шестидесятой пророчества. Печатные страницы исходного отрывка 51–54. Читаем арамейский текст по фразам, отдельно от пояснений Сулама и наших примеров.\n\nСерия из пяти уроков «Ваеце — лестница Яакова: сон, Тора и врата неба». Урок 1 из 5.\nРав Элиягу Бари.",
+          "description": "Почему рассказ о лестнице Яакова начинается с различия между сном и пророчеством? Откуда берётся число шестьдесят и что именно оно измеряет? Мы открываем одиннадцатую главу Зоара к Ваеце, раздел «Ситрей Тора», параграф семидесятый. Прочитаем его начало вместе и посмотрим, как образ лестницы помогает говорить о разных ступенях духовного восприятия.\n\nВ этом уроке:\n• сон и пророчество\n• лестница Яакова\n• одна шестидесятая\n• шесть духовных ступеней\n• Ход Нуквы\n• Нецах и Ход\n\nИсточник: Зоар, Ваеце, глава 11 «И вот лестница, установленная на земле», Ситрей Тора, §70 от начала до слов об одной шестидесятой пророчества. Печатные страницы исходного отрывка 51–54. Читаем арамейский текст по фразам, отдельно от пояснений Сулама и наших примеров.\n\nСерия из пяти уроков «Ваеце — лестница Яакова: сон, Тора и врата неба». Урок 1 из 5.\nРав Элиягу Бари.\n\nTorah lessons • Уроки Торы\nEnglish\nWhatsApp: https://whatsapp.com/channel/0029VbEVwa66xCSLX9N7Ra0b\nTelegram: https://t.me/RabbiEliyahuBari\nРусский\nWhatsApp: https://whatsapp.com/channel/0029VbEgEYDDuMRf7ERqmu2b\nTelegram: https://t.me/RabbiEliyahuBariRU",
           "thumbnails": {
             "default": {
               "url": "https://i.ytimg.com/vi/mMgNsjqgzwE/default.jpg",
@@ -1348,7 +1402,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 24,
+          "position": 25,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "mMgNsjqgzwE"
@@ -1366,13 +1420,13 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "ICBTvc-bOUYWlWzqkboaUuCjUCA",
+        "etag": "MyK7MrDBODfjk5d_ip4dwFKQf40",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLmk4TnNoRmd2YkM4",
         "snippet": {
           "publishedAt": "2026-11-18T01:46:57Z",
           "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
           "title": "Врата Реинкарнации 26.22 | Когда закончится ночь изгнания? | Рав Элиягу Бари",
-          "description": "Когда закончится ночь изгнания и что означает обещание «утро наступает, но ещё ночь»? В уроке по «Врата Реинкарнации» 26.22 Рав Элиягу Бари разбирает пророчество Йешайи и объяснение Аризаля о душах последнего поколения.\n\nДвадцать четыре капли третьего зивуга рассматриваются как две группы по двенадцать. Обе связаны с раскрытием после полуночи, но одна сохраняет связь с состоянием первой половины ночи. Различие между «лейль» и «лайла» становится ключом к пониманию слов пророка: «Страж! Сколько от ночи?»\n\nРассматриваем образ утра, которое наступает, когда ночь ещё продолжается, и связь двух упоминаний «остатка» с двумя группами. В центре урока — не попытка вычислить сроки избавления, а духовная работа: тшува, молитва и просьба о Геуле.\n\nВ этом уроке:\n• Две группы по двенадцать и третий зивуг.\n• Лейль и лайла: два значения ночи в объяснении Аризаля.\n• Пророчество Йешайи о страже, ночи и утре.\n• «Остаток обратится»: тшува и молитва в последнем изгнании.\n\nИсточник: «Врата Реинкарнации», Начало 26, раздел 22. Урок на русском языке по учению Аризаля.\n\n#ВратаРеинкарнации #Аризаль #Каббала #Геула #РавЭлиягуБари",
+          "description": "Когда закончится ночь изгнания и что означает обещание «утро наступает, но ещё ночь»? В уроке по «Врата Реинкарнации» 26.22 Рав Элиягу Бари разбирает пророчество Йешайи и объяснение Аризаля о душах последнего поколения.\n\nДвадцать четыре капли третьего зивуга рассматриваются как две группы по двенадцать. Обе связаны с раскрытием после полуночи, но одна сохраняет связь с состоянием первой половины ночи. Различие между «лейль» и «лайла» становится ключом к пониманию слов пророка: «Страж! Сколько от ночи?»\n\nРассматриваем образ утра, которое наступает, когда ночь ещё продолжается, и связь двух упоминаний «остатка» с двумя группами. В центре урока — не попытка вычислить сроки избавления, а духовная работа: тшува, молитва и просьба о Геуле.\n\nВ этом уроке:\n• Две группы по двенадцать и третий зивуг.\n• Лейль и лайла: два значения ночи в объяснении Аризаля.\n• Пророчество Йешайи о страже, ночи и утре.\n• «Остаток обратится»: тшува и молитва в последнем изгнании.\n\nИсточник: «Врата Реинкарнации», Начало 26, раздел 22. Урок на русском языке по учению Аризаля.\n\n#ВратаРеинкарнации #Аризаль #Каббала #Геула #РавЭлиягуБари\n\nTorah lessons • Уроки Торы\nEnglish\nWhatsApp: https://whatsapp.com/channel/0029VbEVwa66xCSLX9N7Ra0b\nTelegram: https://t.me/RabbiEliyahuBari\nРусский\nWhatsApp: https://whatsapp.com/channel/0029VbEgEYDDuMRf7ERqmu2b\nTelegram: https://t.me/RabbiEliyahuBariRU",
           "thumbnails": {
             "default": {
               "url": "https://i.ytimg.com/vi/i8NshFgvbC8/default.jpg",
@@ -1402,7 +1456,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 25,
+          "position": 26,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "i8NshFgvbC8"
@@ -1420,13 +1474,13 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "CcMIslhCTbyf_3skE5Yx5Zh658M",
+        "etag": "9lm7GMAthwPhSVvqgrDFvNbp_V0",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLmpSMVlzZExweUV3",
         "snippet": {
           "publishedAt": "2026-11-12T01:01:18Z",
           "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
           "title": "Зоар: Святая земля и еврейский дом | Толдот 5/5 | Рав Элиягу Бари",
-          "description": "Как место связано с раскрытием Шехины? И почему после слов о Святой земле Зоар заканчивает разговор присутствием Шехины в Ривке? Завершаем двенадцатую главу Зоара к Толдот, параграф сотый. Внимательно прочитаем объяснение рабби Элазара и соберём вместе то, что отрывок говорит о близости, вере и духовной силе дома.\n\nВ этом уроке:\n• Святая земля\n• еврейский дом\n• Шехина и Ривка\n• Земля Израиля\n• рабби Элазар\n• вера и духовная сила\n\nИсточник: Зоар, Толдот, глава 12 «И сказал: сестра моя она», §100 полностью и итог всей главы. Печатные страницы исходного отрывка 221–223. Читаем арамейский текст по фразам, отдельно от пояснений Сулама и наших примеров.\n\nСерия из пяти уроков «Толдот — близость, вера и еврейский дом». Урок 5 из 5.\nРав Элиягу Бари.",
+          "description": "Как место связано с раскрытием Шехины? И почему после слов о Святой земле Зоар заканчивает разговор присутствием Шехины в Ривке? Завершаем двенадцатую главу Зоара к Толдот, параграф сотый. Внимательно прочитаем объяснение рабби Элазара и соберём вместе то, что отрывок говорит о близости, вере и духовной силе дома.\n\nВ этом уроке:\n• Святая земля\n• еврейский дом\n• Шехина и Ривка\n• Земля Израиля\n• рабби Элазар\n• вера и духовная сила\n\nИсточник: Зоар, Толдот, глава 12 «И сказал: сестра моя она», §100 полностью и итог всей главы. Печатные страницы исходного отрывка 221–223. Читаем арамейский текст по фразам, отдельно от пояснений Сулама и наших примеров.\n\nСерия из пяти уроков «Толдот — близость, вера и еврейский дом». Урок 5 из 5.\nРав Элиягу Бари.\n\nTorah lessons • Уроки Торы\nEnglish\nWhatsApp: https://whatsapp.com/channel/0029VbEVwa66xCSLX9N7Ra0b\nTelegram: https://t.me/RabbiEliyahuBari\nРусский\nWhatsApp: https://whatsapp.com/channel/0029VbEgEYDDuMRf7ERqmu2b\nTelegram: https://t.me/RabbiEliyahuBariRU",
           "thumbnails": {
             "default": {
               "url": "https://i.ytimg.com/vi/jR1YsdLpyEw/default.jpg",
@@ -1456,7 +1510,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 26,
+          "position": 27,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "jR1YsdLpyEw"
@@ -1474,13 +1528,13 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "QVrRN2_E0YGsD7NsKZbc0AtiW8Y",
+        "etag": "c_l4Y4FcIDQUYzoxnkwSFVjLHOQ",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLlNKM3BuVGVwaXow",
         "snippet": {
           "publishedAt": "2026-11-12T00:57:26Z",
           "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
           "title": "Зоар: Когда нет доверия | Толдот 4/5 | Рав Элиягу Бари",
-          "description": "Можно ли чувствовать себя в безопасности там, где нет страха перед Всевышним? Почему Зоар связывает это отсутствие с верой и снова возвращается к словам «сестра моя она»? В окончании девяносто восьмого и в девяносто девятом параграфе Толдот рядом стоят опасность, прежнее предупреждение Авимелеху и духовная опора праотца. Разберём эту связь вместе.\n\nВ этом уроке:\n• вера и доверие\n• страх перед Всевышним\n• Авраам и Авимелех\n• мехемнута\n• Берешит 20:11\n• нравственная ответственность\n\nИсточник: Зоар, Толдот, глава 12 «И сказал: сестра моя она», окончание §98 и §99 полностью. Печатные страницы исходного отрывка 221–223. Читаем арамейский текст по фразам, отдельно от пояснений Сулама и наших примеров.\n\nСерия из пяти уроков «Толдот — близость, вера и еврейский дом». Урок 4 из 5.\nРав Элиягу Бари.",
+          "description": "Можно ли чувствовать себя в безопасности там, где нет страха перед Всевышним? Почему Зоар связывает это отсутствие с верой и снова возвращается к словам «сестра моя она»? В окончании девяносто восьмого и в девяносто девятом параграфе Толдот рядом стоят опасность, прежнее предупреждение Авимелеху и духовная опора праотца. Разберём эту связь вместе.\n\nВ этом уроке:\n• вера и доверие\n• страх перед Всевышним\n• Авраам и Авимелех\n• мехемнута\n• Берешит 20:11\n• нравственная ответственность\n\nИсточник: Зоар, Толдот, глава 12 «И сказал: сестра моя она», окончание §98 и §99 полностью. Печатные страницы исходного отрывка 221–223. Читаем арамейский текст по фразам, отдельно от пояснений Сулама и наших примеров.\n\nСерия из пяти уроков «Толдот — близость, вера и еврейский дом». Урок 4 из 5.\nРав Элиягу Бари.\n\nTorah lessons • Уроки Торы\nEnglish\nWhatsApp: https://whatsapp.com/channel/0029VbEVwa66xCSLX9N7Ra0b\nTelegram: https://t.me/RabbiEliyahuBari\nРусский\nWhatsApp: https://whatsapp.com/channel/0029VbEgEYDDuMRf7ERqmu2b\nTelegram: https://t.me/RabbiEliyahuBariRU",
           "thumbnails": {
             "default": {
               "url": "https://i.ytimg.com/vi/SJ3pnTepiz0/default.jpg",
@@ -1510,7 +1564,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 27,
+          "position": 28,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "SJ3pnTepiz0"
@@ -1528,13 +1582,13 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "tjT8JdlYsjNJJwCcld61vNAn02Q",
+        "etag": "tW0cstgMRUq61mJpUPQlLB0cPmg",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLk80NnFQcEEyZW9F",
         "snippet": {
           "publishedAt": "2026-11-12T00:55:34Z",
           "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
           "title": "Зоар: Почему Ицхак назвал Ривку сестрой | Толдот 1/5 | Рав Элиягу Бари",
-          "description": "Почему Ицхак называет Ривку сестрой? Тора говорит о его страхе перед жителями места, а Зоар открывает в этих словах ещё одно обращение. Как связаны жена, мудрость и Шехина? Начинаем двенадцатую главу Зоара к Толдот, параграфы с девяносто шестого по сотый. Прочитаем начало вместе и разберёмся, что именно даёт Ицхаку опору.\n\nВ этом уроке:\n• Ицхак и Ривка\n• сестра моя она\n• Шехина и мудрость\n• Мишлей 7:4\n• духовная близость\n• опора в минуту страха\n\nИсточник: Зоар, Толдот, глава 12 «И сказал: сестра моя она», §96 от начала до повторения слов «сестра моя она». Печатные страницы исходного отрывка 221–223. Читаем арамейский текст по фразам, отдельно от пояснений Сулама и наших примеров.\n\nСерия из пяти уроков «Толдот — близость, вера и еврейский дом». Урок 1 из 5.\nРав Элиягу Бари.",
+          "description": "Почему Ицхак называет Ривку сестрой? Тора говорит о его страхе перед жителями места, а Зоар открывает в этих словах ещё одно обращение. Как связаны жена, мудрость и Шехина? Начинаем двенадцатую главу Зоара к Толдот, параграфы с девяносто шестого по сотый. Прочитаем начало вместе и разберёмся, что именно даёт Ицхаку опору.\n\nВ этом уроке:\n• Ицхак и Ривка\n• сестра моя она\n• Шехина и мудрость\n• Мишлей 7:4\n• духовная близость\n• опора в минуту страха\n\nИсточник: Зоар, Толдот, глава 12 «И сказал: сестра моя она», §96 от начала до повторения слов «сестра моя она». Печатные страницы исходного отрывка 221–223. Читаем арамейский текст по фразам, отдельно от пояснений Сулама и наших примеров.\n\nСерия из пяти уроков «Толдот — близость, вера и еврейский дом». Урок 1 из 5.\nРав Элиягу Бари.\n\nTorah lessons • Уроки Торы\nEnglish\nWhatsApp: https://whatsapp.com/channel/0029VbEVwa66xCSLX9N7Ra0b\nTelegram: https://t.me/RabbiEliyahuBari\nРусский\nWhatsApp: https://whatsapp.com/channel/0029VbEgEYDDuMRf7ERqmu2b\nTelegram: https://t.me/RabbiEliyahuBariRU",
           "thumbnails": {
             "default": {
               "url": "https://i.ytimg.com/vi/O46qPpA2eoE/default.jpg",
@@ -1564,7 +1618,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 28,
+          "position": 29,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "O46qPpA2eoE"
@@ -1582,13 +1636,13 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "VrRDnp0S12cU1A8NOe9XX3Xbh58",
+        "etag": "SW_ByefsrTyuwj7Z-Ff2WLCln9c",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLi1NeVVRMFMwX2dz",
         "snippet": {
           "publishedAt": "2026-11-12T00:54:20Z",
           "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
           "title": "Зоар: Что открыло окно Авимелеха | Толдот 3/5 | Рав Элиягу Бари",
-          "description": "Окно кажется самой простой деталью рассказа. Почему Зоар читает его как указание на астрологию и связывает с матерью Сисры? Как такое чтение отвечает на вопрос о сокровенности Ицхака и Ривки? В девяносто восьмом параграфе Зоара к Толдот проследим, как одно повторённое выражение связывает два стиха Танаха.\n\nВ этом уроке:\n• окно Авимелеха\n• астрология в Зоаре\n• мать Сисры\n• Шофтим 5:28\n• Берешит 26:8\n• супружеская связь\n\nИсточник: Зоар, Толдот, глава 12 «И сказал: сестра моя она», §98 от начала до слов об обращении Авимелеха к Ицхаку. Печатные страницы исходного отрывка 221–223. Читаем арамейский текст по фразам, отдельно от пояснений Сулама и наших примеров.\n\nСерия из пяти уроков «Толдот — близость, вера и еврейский дом». Урок 3 из 5.\nРав Элиягу Бари.",
+          "description": "Окно кажется самой простой деталью рассказа. Почему Зоар читает его как указание на астрологию и связывает с матерью Сисры? Как такое чтение отвечает на вопрос о сокровенности Ицхака и Ривки? В девяносто восьмом параграфе Зоара к Толдот проследим, как одно повторённое выражение связывает два стиха Танаха.\n\nВ этом уроке:\n• окно Авимелеха\n• астрология в Зоаре\n• мать Сисры\n• Шофтим 5:28\n• Берешит 26:8\n• супружеская связь\n\nИсточник: Зоар, Толдот, глава 12 «И сказал: сестра моя она», §98 от начала до слов об обращении Авимелеха к Ицхаку. Печатные страницы исходного отрывка 221–223. Читаем арамейский текст по фразам, отдельно от пояснений Сулама и наших примеров.\n\nСерия из пяти уроков «Толдот — близость, вера и еврейский дом». Урок 3 из 5.\nРав Элиягу Бари.\n\nTorah lessons • Уроки Торы\nEnglish\nWhatsApp: https://whatsapp.com/channel/0029VbEVwa66xCSLX9N7Ra0b\nTelegram: https://t.me/RabbiEliyahuBari\nРусский\nWhatsApp: https://whatsapp.com/channel/0029VbEgEYDDuMRf7ERqmu2b\nTelegram: https://t.me/RabbiEliyahuBariRU",
           "thumbnails": {
             "default": {
               "url": "https://i.ytimg.com/vi/-MyUQ0S0_gs/default.jpg",
@@ -1618,7 +1672,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 29,
+          "position": 30,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "-MyUQ0S0_gs"
@@ -1636,13 +1690,13 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "LCXu8vXyEISuGyw7g13srKpdqUw",
+        "etag": "l0XT98m9xWagv6xksZKuWiEgbZw",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLmZfNGNsTjFDT3Jz",
         "snippet": {
           "publishedAt": "2026-11-12T00:50:40Z",
           "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
           "title": "Зоар: Дом для Шехины | Толдот 2/5 | Рав Элиягу Бари",
-          "description": "Как семейная близость становится местом для Шехины? Почему Зоар приводит сразу четыре обращения из Шир а-Ширим и задерживается на маленьком слове «эт» рядом с именем Ривки? Продолжаем главу Толдот, параграфы девяносто шестой и девяносто седьмой. Разберём связь духовной близости с достоинством и сокровенностью супружеской жизни.\n\nВ этом уроке:\n• Шехина в семье\n• Авраам и Ицхак\n• образ колесницы\n• Зеир Анпин\n• Шир а-Ширим 5:2\n• эт Ривка\n\nИсточник: Зоар, Толдот, глава 12 «И сказал: сестра моя она», окончание §96 и §97 полностью. Печатные страницы исходного отрывка 221–223. Читаем арамейский текст по фразам, отдельно от пояснений Сулама и наших примеров.\n\nСерия из пяти уроков «Толдот — близость, вера и еврейский дом». Урок 2 из 5.\nРав Элиягу Бари.",
+          "description": "Как семейная близость становится местом для Шехины? Почему Зоар приводит сразу четыре обращения из Шир а-Ширим и задерживается на маленьком слове «эт» рядом с именем Ривки? Продолжаем главу Толдот, параграфы девяносто шестой и девяносто седьмой. Разберём связь духовной близости с достоинством и сокровенностью супружеской жизни.\n\nВ этом уроке:\n• Шехина в семье\n• Авраам и Ицхак\n• образ колесницы\n• Зеир Анпин\n• Шир а-Ширим 5:2\n• эт Ривка\n\nИсточник: Зоар, Толдот, глава 12 «И сказал: сестра моя она», окончание §96 и §97 полностью. Печатные страницы исходного отрывка 221–223. Читаем арамейский текст по фразам, отдельно от пояснений Сулама и наших примеров.\n\nСерия из пяти уроков «Толдот — близость, вера и еврейский дом». Урок 2 из 5.\nРав Элиягу Бари.\n\nTorah lessons • Уроки Торы\nEnglish\nWhatsApp: https://whatsapp.com/channel/0029VbEVwa66xCSLX9N7Ra0b\nTelegram: https://t.me/RabbiEliyahuBari\nРусский\nWhatsApp: https://whatsapp.com/channel/0029VbEgEYDDuMRf7ERqmu2b\nTelegram: https://t.me/RabbiEliyahuBariRU",
           "thumbnails": {
             "default": {
               "url": "https://i.ytimg.com/vi/f_4clN1COrs/default.jpg",
@@ -1672,7 +1726,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 30,
+          "position": 31,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "f_4clN1COrs"
@@ -1690,13 +1744,13 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "-OaWXd63YsE2AIMFqW4RV7sGJHI",
+        "etag": "4h_GpSKkDMFL6bL9eAANHdXFSyE",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLi1aVHZzTHVOanpr",
         "snippet": {
           "publishedAt": "2026-11-11T01:40:35Z",
           "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
           "title": "Врата Реинкарнации 26.19–21 | Свет и облачения души | Рав Элиягу Бари",
-          "description": "Чем отличается внутренний свет от внешнего облачения души? В уроке по «Врата Реинкарнации» 26.19–26.21 Рав Элиягу Бари разбирает внутренние и внешние капли, их соответствие и смысл понятия «остаток» — шеэрит.\n\nАризаль различает капли, исходящие от внутренних мохин, и капли от сосудов, которые их облачают. Обе категории связаны с высшим Даат и присутствуют в описанных духовных структурах. Внутренним каплям соответствует внешний ряд, но источник не раскрывает, какие праведники получили эти внешние облачения.\n\nДалее рассматриваются «остаток Исраэля» и «остаток Яакова» — две категории, связанные с разными состояниями и сохранённые для последующих поколений.\n\nВ уроке:\n• Внутреннее и внешнее: свет мохин и сосуды.\n• Соответствие внутренних и внешних капель.\n• Почему нельзя предполагать имена получателей внешних облачений.\n• Шеэрит: остаток Исраэля и остаток Яакова.\n\nИсточник: «Врата Реинкарнации», Начало 26, разделы 19–21. Урок на русском языке по учению Аризаля.\n\n#ВратаРеинкарнации #Аризаль #Каббала #Душа #РавЭлиягуБари",
+          "description": "Чем отличается внутренний свет от внешнего облачения души? В уроке по «Врата Реинкарнации» 26.19–26.21 Рав Элиягу Бари разбирает внутренние и внешние капли, их соответствие и смысл понятия «остаток» — шеэрит.\n\nАризаль различает капли, исходящие от внутренних мохин, и капли от сосудов, которые их облачают. Обе категории связаны с высшим Даат и присутствуют в описанных духовных структурах. Внутренним каплям соответствует внешний ряд, но источник не раскрывает, какие праведники получили эти внешние облачения.\n\nДалее рассматриваются «остаток Исраэля» и «остаток Яакова» — две категории, связанные с разными состояниями и сохранённые для последующих поколений.\n\nВ уроке:\n• Внутреннее и внешнее: свет мохин и сосуды.\n• Соответствие внутренних и внешних капель.\n• Почему нельзя предполагать имена получателей внешних облачений.\n• Шеэрит: остаток Исраэля и остаток Яакова.\n\nИсточник: «Врата Реинкарнации», Начало 26, разделы 19–21. Урок на русском языке по учению Аризаля.\n\n#ВратаРеинкарнации #Аризаль #Каббала #Душа #РавЭлиягуБари\n\nTorah lessons • Уроки Торы\nEnglish\nWhatsApp: https://whatsapp.com/channel/0029VbEVwa66xCSLX9N7Ra0b\nTelegram: https://t.me/RabbiEliyahuBari\nРусский\nWhatsApp: https://whatsapp.com/channel/0029VbEgEYDDuMRf7ERqmu2b\nTelegram: https://t.me/RabbiEliyahuBariRU",
           "thumbnails": {
             "default": {
               "url": "https://i.ytimg.com/vi/-ZTvsLuNjzk/default.jpg",
@@ -1726,7 +1780,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 31,
+          "position": 32,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "-ZTvsLuNjzk"
@@ -1744,13 +1798,13 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "xiyoE02wgXX1y7jtCwYDXOigK-Q",
+        "etag": "hI8ryW5CPhZfBV23kr88B9B9Emc",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLng1bDhYRFp0R2Zr",
         "snippet": {
           "publishedAt": "2026-11-06T02:33:10Z",
           "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
           "title": "Зоар: Книга жизни | Хаей Сара 5/5 | Рав Элиягу Бари",
-          "description": "Почему Зоар завершает отрывок вопросом о том, кто востребует человека? Как противопоставлены молчание Думы и речь Сихона? И что означает заключительный стих о Книге жизни? Мы заканчиваем Тосефту главы Хаей Сара. Соберём вместе её образы и посмотрим, к какой ответственности они обращают нас сегодня.\n\nВ этом уроке:\n• Книга жизни\n• Дума и Сихон\n• Метатрон\n• Теилим 69:29\n• воскресение мёртвых\n• безмолвие и речь\n\nИсточник: Зоар, Хаей Сара, глава 2, Тосефта, §12 от вопроса кто востребует их до конца Тосефты. Читаем арамейский оригинал по фразам, отделяя его от пояснений Сулама и наших примеров.\n\nСерия из пяти уроков «Хаей Сара — пробуждение и счёт жизни». Урок 5 из 5.\nРав Элиягу Бари.",
+          "description": "Почему Зоар завершает отрывок вопросом о том, кто востребует человека? Как противопоставлены молчание Думы и речь Сихона? И что означает заключительный стих о Книге жизни? Мы заканчиваем Тосефту главы Хаей Сара. Соберём вместе её образы и посмотрим, к какой ответственности они обращают нас сегодня.\n\nВ этом уроке:\n• Книга жизни\n• Дума и Сихон\n• Метатрон\n• Теилим 69:29\n• воскресение мёртвых\n• безмолвие и речь\n\nИсточник: Зоар, Хаей Сара, глава 2, Тосефта, §12 от вопроса кто востребует их до конца Тосефты. Читаем арамейский оригинал по фразам, отделяя его от пояснений Сулама и наших примеров.\n\nСерия из пяти уроков «Хаей Сара — пробуждение и счёт жизни». Урок 5 из 5.\nРав Элиягу Бари.\n\nTorah lessons • Уроки Торы\nEnglish\nWhatsApp: https://whatsapp.com/channel/0029VbEVwa66xCSLX9N7Ra0b\nTelegram: https://t.me/RabbiEliyahuBari\nРусский\nWhatsApp: https://whatsapp.com/channel/0029VbEgEYDDuMRf7ERqmu2b\nTelegram: https://t.me/RabbiEliyahuBariRU",
           "thumbnails": {
             "default": {
               "url": "https://i.ytimg.com/vi/x5l8XDZtGfk/default.jpg",
@@ -1780,7 +1834,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 32,
+          "position": 33,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "x5l8XDZtGfk"
@@ -1798,13 +1852,13 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "0hB4b6Ij_96wt4jCQxuA-0IlHNw",
+        "etag": "WmVUD1QgVLkQhcanW7rej6a0gck",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLk9Ba2VDT1dWc2F3",
         "snippet": {
           "publishedAt": "2026-11-06T02:31:02Z",
           "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
           "title": "Зоар: Поворот к жизни | Хаей Сара 4/5 | Рав Элиягу Бари",
-          "description": "Можно ли желать добра и отвергать тот порядок, в котором оно приходит? Зоар говорит о приближающемся добре, а затем об отказе от гилгула и ипуха, прохождения и изменения порядка. Что эти слова означают в рассуждении о воскресении мёртвых? Продолжаем Тосефту главы Хаей Сара и внимательно проследим связь между принятием света и сопротивлением ему.\n\nВ этом уроке:\n• средняя линия\n• Йесод\n• добро приближается\n• поворот к жизни\n• гилгула и ипух\n• порядок духовных ступеней\n\nИсточник: Зоар, Хаей Сара, глава 2, Тосефта, §11 окончание и §12 до слов о книге Думы. Читаем арамейский оригинал по фразам, отделяя его от пояснений Сулама и наших примеров.\n\nСерия из пяти уроков «Хаей Сара — пробуждение и счёт жизни». Урок 4 из 5.\nРав Элиягу Бари.",
+          "description": "Можно ли желать добра и отвергать тот порядок, в котором оно приходит? Зоар говорит о приближающемся добре, а затем об отказе от гилгула и ипуха, прохождения и изменения порядка. Что эти слова означают в рассуждении о воскресении мёртвых? Продолжаем Тосефту главы Хаей Сара и внимательно проследим связь между принятием света и сопротивлением ему.\n\nВ этом уроке:\n• средняя линия\n• Йесод\n• добро приближается\n• поворот к жизни\n• гилгула и ипух\n• порядок духовных ступеней\n\nИсточник: Зоар, Хаей Сара, глава 2, Тосефта, §11 окончание и §12 до слов о книге Думы. Читаем арамейский оригинал по фразам, отделяя его от пояснений Сулама и наших примеров.\n\nСерия из пяти уроков «Хаей Сара — пробуждение и счёт жизни». Урок 4 из 5.\nРав Элиягу Бари.\n\nTorah lessons • Уроки Торы\nEnglish\nWhatsApp: https://whatsapp.com/channel/0029VbEVwa66xCSLX9N7Ra0b\nTelegram: https://t.me/RabbiEliyahuBari\nРусский\nWhatsApp: https://whatsapp.com/channel/0029VbEgEYDDuMRf7ERqmu2b\nTelegram: https://t.me/RabbiEliyahuBariRU",
           "thumbnails": {
             "default": {
               "url": "https://i.ytimg.com/vi/OAkeCOWVsaw/default.jpg",
@@ -1834,7 +1888,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 33,
+          "position": 34,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "OAkeCOWVsaw"
@@ -1852,13 +1906,13 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "HkENk26FBTRXKX7oPeM7i1Y2XnY",
+        "etag": "TrcDbqIDjRbjGnjJieJCRfEh5DU",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLnFpTEFwRWR5dDZ3",
         "snippet": {
           "publishedAt": "2026-11-06T02:28:59Z",
           "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
           "title": "Зоар: Открытая книга и счёт жизни | Хаей Сара 3/5 | Рав Элиягу Бари",
-          "description": "Зоар говорит, что книга открыта, но люди этого не чувствуют и не знают. Что меняет образ именной записи? Кто такой Дума и как его имя связано с учётом жизни? Мы продолжаем Тосефту главы Хаей Сара, начало одиннадцатого параграфа. Разберём эти образы и попробуем понять, почему отсутствие нашего внимания не отменяет значения прожитого.\n\nВ этом уроке:\n• Дума и счёт жизни\n• открытая книга\n• запись по имени\n• обитатели праха\n• ответственность за поступки\n• ангел Дума\n\nИсточник: Зоар, Хаей Сара, глава 2, Тосефта, §11 от начала до возвращения обитателей праха наружу. Читаем арамейский оригинал по фразам, отделяя его от пояснений Сулама и наших примеров.\n\nСерия из пяти уроков «Хаей Сара — пробуждение и счёт жизни». Урок 3 из 5.\nРав Элиягу Бари.",
+          "description": "Зоар говорит, что книга открыта, но люди этого не чувствуют и не знают. Что меняет образ именной записи? Кто такой Дума и как его имя связано с учётом жизни? Мы продолжаем Тосефту главы Хаей Сара, начало одиннадцатого параграфа. Разберём эти образы и попробуем понять, почему отсутствие нашего внимания не отменяет значения прожитого.\n\nВ этом уроке:\n• Дума и счёт жизни\n• открытая книга\n• запись по имени\n• обитатели праха\n• ответственность за поступки\n• ангел Дума\n\nИсточник: Зоар, Хаей Сара, глава 2, Тосефта, §11 от начала до возвращения обитателей праха наружу. Читаем арамейский оригинал по фразам, отделяя его от пояснений Сулама и наших примеров.\n\nСерия из пяти уроков «Хаей Сара — пробуждение и счёт жизни». Урок 3 из 5.\nРав Элиягу Бари.\n\nTorah lessons • Уроки Торы\nEnglish\nWhatsApp: https://whatsapp.com/channel/0029VbEVwa66xCSLX9N7Ra0b\nTelegram: https://t.me/RabbiEliyahuBari\nРусский\nWhatsApp: https://whatsapp.com/channel/0029VbEgEYDDuMRf7ERqmu2b\nTelegram: https://t.me/RabbiEliyahuBariRU",
           "thumbnails": {
             "default": {
               "url": "https://i.ytimg.com/vi/qiLApEdyt6w/default.jpg",
@@ -1888,7 +1942,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 34,
+          "position": 35,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "qiLApEdyt6w"
@@ -1906,13 +1960,13 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "mc6elu26AnuMAAoVZDqpeLuiwtE",
+        "etag": "zpz_T7F2_mFRGbPVzXLW80zI30A",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLlQ0OXhKa1pDNEhF",
         "snippet": {
           "publishedAt": "2026-11-06T02:25:45Z",
           "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
           "title": "Зоар: Сон, речь и врата | Хаей Сара 2/5 | Рав Элиягу Бари",
-          "description": "Почему пробуждение в Зоаре связано с отсечением части и охраной врат? Что означает царь, который говорит, и почему после движения голоса появляется образ порядка? Продолжаем Тосефту главы Хаей Сара, параграф десятый. Разберём её слова по фразам и посмотрим, как раскрытие света связано с границей и способностью его принять.\n\nВ этом уроке:\n• сон и пробуждение\n• говорящий царь\n• охрана врат\n• Нуква и Малхут\n• ограничение левой линии\n• правая и левая линии\n\nИсточник: Зоар, Хаей Сара, глава 2, Тосефта, §10 полностью. Читаем арамейский оригинал по фразам, отделяя его от пояснений Сулама и наших примеров.\n\nСерия из пяти уроков «Хаей Сара — пробуждение и счёт жизни». Урок 2 из 5.\nРав Элиягу Бари.",
+          "description": "Почему пробуждение в Зоаре связано с отсечением части и охраной врат? Что означает царь, который говорит, и почему после движения голоса появляется образ порядка? Продолжаем Тосефту главы Хаей Сара, параграф десятый. Разберём её слова по фразам и посмотрим, как раскрытие света связано с границей и способностью его принять.\n\nВ этом уроке:\n• сон и пробуждение\n• говорящий царь\n• охрана врат\n• Нуква и Малхут\n• ограничение левой линии\n• правая и левая линии\n\nИсточник: Зоар, Хаей Сара, глава 2, Тосефта, §10 полностью. Читаем арамейский оригинал по фразам, отделяя его от пояснений Сулама и наших примеров.\n\nСерия из пяти уроков «Хаей Сара — пробуждение и счёт жизни». Урок 2 из 5.\nРав Элиягу Бари.\n\nTorah lessons • Уроки Торы\nEnglish\nWhatsApp: https://whatsapp.com/channel/0029VbEVwa66xCSLX9N7Ra0b\nTelegram: https://t.me/RabbiEliyahuBari\nРусский\nWhatsApp: https://whatsapp.com/channel/0029VbEgEYDDuMRf7ERqmu2b\nTelegram: https://t.me/RabbiEliyahuBariRU",
           "thumbnails": {
             "default": {
               "url": "https://i.ytimg.com/vi/T49xJkZC4HE/default.jpg",
@@ -1942,7 +1996,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 35,
+          "position": 36,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "T49xJkZC4HE"
@@ -1960,13 +2014,13 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "UjhMk4m5pLIAQZmJYbHA7Q-WAV8",
+        "etag": "L50pJfv1qMMszLKMjkqs9LXF23I",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLlA1SFpYWFFteXE0",
         "snippet": {
           "publishedAt": "2026-11-06T02:23:38Z",
           "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
           "title": "Зоар: Голос пробуждения | Хаей Сара 1/5 | Рав Элиягу Бари",
-          "description": "Как можно услышать призыв к перемене и всё же остаться прежним? Почему Зоар говорит о голосе, который сокрушает скалы, и об открытых ушах? Мы начинаем Тосефту из главы Хаей Сара, параграфы с девятого по двенадцатый. Прочитаем её начало вместе и попробуем понять, какое препятствие может стоять между услышанным словом и нашей жизнью.\n\nВ этом уроке:\n• голос пробуждения\n• сокрушает горы\n• открытые уши\n• клипот\n• внутренняя сторона ступени\n• жизнь Сары\n\nИсточник: Зоар, Хаей Сара, глава 2, Тосефта, §9 полностью. Читаем арамейский оригинал по фразам, отделяя его от пояснений Сулама и наших примеров.\n\nСерия из пяти уроков «Хаей Сара — пробуждение и счёт жизни». Урок 1 из 5.\nРав Элиягу Бари.",
+          "description": "Как можно услышать призыв к перемене и всё же остаться прежним? Почему Зоар говорит о голосе, который сокрушает скалы, и об открытых ушах? Мы начинаем Тосефту из главы Хаей Сара, параграфы с девятого по двенадцатый. Прочитаем её начало вместе и попробуем понять, какое препятствие может стоять между услышанным словом и нашей жизнью.\n\nВ этом уроке:\n• голос пробуждения\n• сокрушает горы\n• открытые уши\n• клипот\n• внутренняя сторона ступени\n• жизнь Сары\n\nИсточник: Зоар, Хаей Сара, глава 2, Тосефта, §9 полностью. Читаем арамейский оригинал по фразам, отделяя его от пояснений Сулама и наших примеров.\n\nСерия из пяти уроков «Хаей Сара — пробуждение и счёт жизни». Урок 1 из 5.\nРав Элиягу Бари.\n\nTorah lessons • Уроки Торы\nEnglish\nWhatsApp: https://whatsapp.com/channel/0029VbEVwa66xCSLX9N7Ra0b\nTelegram: https://t.me/RabbiEliyahuBari\nРусский\nWhatsApp: https://whatsapp.com/channel/0029VbEgEYDDuMRf7ERqmu2b\nTelegram: https://t.me/RabbiEliyahuBariRU",
           "thumbnails": {
             "default": {
               "url": "https://i.ytimg.com/vi/P5HZXXQmyq4/default.jpg",
@@ -1996,7 +2050,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 36,
+          "position": 37,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "P5HZXXQmyq4"
@@ -2014,13 +2068,13 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "tT56hzIRZNU3z3RFK0f4HtFVnzU",
+        "etag": "6hTH0Zhw4vmgLTuVEvKltgjL22A",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLlpkTEZDZ2xUa1B3",
         "snippet": {
           "publishedAt": "2026-11-05T01:14:13Z",
           "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
           "title": "Зоар - Ваера | Душа в час смерти и радость будущего мира | Рав Элиягу Бари",
-          "description": "Почему отрывок Зоара о смерти приводит нас к радости души праведника? Что остаётся с человеком из поступков всей его жизни?\n\nРав Элиягу Бари читает короткий отрывок главы Ваера по фразам. Три посетителя Авраама становятся отправной точкой духовного толкования о рассмотрении поступков, признании ошибок и переходе души. Разбираем видуй, образ доверенного на хранение и радость души праведника в будущем мире. В конце возвращаемся к сегодняшнему дню: какое доброе дело мы можем сделать сейчас, чтобы оно стало частью такой жизни?\n\nОдин полный урок на русском языке.\n\nИсточник: Зоар, Ваера. Глава 3, §31 полностью; предоставленная печатная страница 261. Стих Торы: Берешит 18:2.\n\nЧитаем исходный текст с переводом и объяснением. Духовные образы рассматриваются в контексте самого отрывка.\n\n#Зоар #Ваера #РавЭлиягуБари",
+          "description": "Почему отрывок Зоара о смерти приводит нас к радости души праведника? Что остаётся с человеком из поступков всей его жизни?\n\nРав Элиягу Бари читает короткий отрывок главы Ваера по фразам. Три посетителя Авраама становятся отправной точкой духовного толкования о рассмотрении поступков, признании ошибок и переходе души. Разбираем видуй, образ доверенного на хранение и радость души праведника в будущем мире. В конце возвращаемся к сегодняшнему дню: какое доброе дело мы можем сделать сейчас, чтобы оно стало частью такой жизни?\n\nОдин полный урок на русском языке.\n\nИсточник: Зоар, Ваера. Глава 3, §31 полностью; предоставленная печатная страница 261. Стих Торы: Берешит 18:2.\n\nЧитаем исходный текст с переводом и объяснением. Духовные образы рассматриваются в контексте самого отрывка.\n\n#Зоар #Ваера #РавЭлиягуБари\n\nTorah lessons • Уроки Торы\nEnglish\nWhatsApp: https://whatsapp.com/channel/0029VbEVwa66xCSLX9N7Ra0b\nTelegram: https://t.me/RabbiEliyahuBari\nРусский\nWhatsApp: https://whatsapp.com/channel/0029VbEgEYDDuMRf7ERqmu2b\nTelegram: https://t.me/RabbiEliyahuBariRU",
           "thumbnails": {
             "default": {
               "url": "https://i.ytimg.com/vi/ZdLFCglTkPw/default.jpg",
@@ -2050,7 +2104,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 37,
+          "position": 38,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "ZdLFCglTkPw"
@@ -2068,13 +2122,13 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "7-Q_kkZJctp6hcd8RGrivh8gROA",
+        "etag": "GZU4vyDXkZAmzQuprRWSwTr07R8",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLmQ1UFNsV1h6ZWpZ",
         "snippet": {
           "publishedAt": "2026-11-04T01:28:38Z",
           "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
           "title": "Врата Реинкарнации 26.18 | У каждой души свой корень | Рав Элиягу Бари",
-          "description": "Почему связанные облачения ещё не означают общий корень душ? В уроке по «Врата Реинкарнации» 26.18 Рав Элиягу Бари объясняет различие между самой нешамой, её духовным облачением и индивидуальным источником.\n\nОблачение души — левуш — описывается как духовное тело из 248 членов, соответствующих 248 заповедям «делай». Через него нешама раскрывается в мире. В разделе рассматриваются облачения от изначальных хасадим ЗоН мира Ацилут и их соответствие высоким душам, связанным с самим моахом высшего Даат.\n\nГлавный вопрос урока: как общая высокая ступень сочетается с разными корнями? Крепкая связь между каплями, ставшими облачениями, относится к уровню левушим. При этом каждая душа сохраняет свой частный источник. На примере рабби Акивы разбирается, как корень души со стороны Каина может сочетаться с облачением от гвурот Аббы.\n\nТемы урока:\n• Душа и её облачение: что необходимо различать.\n• 248 членов духовного облачения и 248 заповедей «делай».\n• Изначальные хасадим, ЗоН Ацилута и высший Даат.\n• Связь облачений и индивидуальные корни нешамот.\n\nИсточник: «Врата Реинкарнации», Начало 26, раздел 18. Урок на русском языке по учению Аризаля.\n\n#ВратаРеинкарнации #Аризаль #Каббала #КореньДуши #РавЭлиягуБари",
+          "description": "Почему связанные облачения ещё не означают общий корень душ? В уроке по «Врата Реинкарнации» 26.18 Рав Элиягу Бари объясняет различие между самой нешамой, её духовным облачением и индивидуальным источником.\n\nОблачение души — левуш — описывается как духовное тело из 248 членов, соответствующих 248 заповедям «делай». Через него нешама раскрывается в мире. В разделе рассматриваются облачения от изначальных хасадим ЗоН мира Ацилут и их соответствие высоким душам, связанным с самим моахом высшего Даат.\n\nГлавный вопрос урока: как общая высокая ступень сочетается с разными корнями? Крепкая связь между каплями, ставшими облачениями, относится к уровню левушим. При этом каждая душа сохраняет свой частный источник. На примере рабби Акивы разбирается, как корень души со стороны Каина может сочетаться с облачением от гвурот Аббы.\n\nТемы урока:\n• Душа и её облачение: что необходимо различать.\n• 248 членов духовного облачения и 248 заповедей «делай».\n• Изначальные хасадим, ЗоН Ацилута и высший Даат.\n• Связь облачений и индивидуальные корни нешамот.\n\nИсточник: «Врата Реинкарнации», Начало 26, раздел 18. Урок на русском языке по учению Аризаля.\n\n#ВратаРеинкарнации #Аризаль #Каббала #КореньДуши #РавЭлиягуБари\n\nTorah lessons • Уроки Торы\nEnglish\nWhatsApp: https://whatsapp.com/channel/0029VbEVwa66xCSLX9N7Ra0b\nTelegram: https://t.me/RabbiEliyahuBari\nРусский\nWhatsApp: https://whatsapp.com/channel/0029VbEgEYDDuMRf7ERqmu2b\nTelegram: https://t.me/RabbiEliyahuBariRU",
           "thumbnails": {
             "default": {
               "url": "https://i.ytimg.com/vi/d5PSlWXzejY/default.jpg",
@@ -2104,7 +2158,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 38,
+          "position": 39,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "d5PSlWXzejY"
@@ -2122,13 +2176,13 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "NuFlEFsEpFmxdg6N8crTIGxtrqc",
+        "etag": "zYJuwICuxKTjZeSTZdcI_ybGj2o",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLk9vc2x2UWJZaG9V",
         "snippet": {
           "publishedAt": "2026-10-22T11:20:25Z",
           "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
           "title": "Зоар - Авраам и любовь к Всевышнему | Лех Леха 5/5 | Рав Элиягу Бари",
-          "description": "Почему Зоар связывает любовь Авраама ко Всевышнему с его любовью к праведности? Что определяет направление его сердца?\n\nВ заключительном уроке Рав Элиягу Бари разбирает окончание третьего параграфа главы Лех Леха. Рассматриваем слова об Аврааме, любящем Всевышнего, и соединяем темы упрямства, возвращения, праведности и мира. В конце задаём вопрос к себе: как истина Торы, которую мы уже понимаем, может изменить конкретный поступок?\n\nСерия «Лех Леха — закрытое сердце и любовь Авраама». Урок 5 из 5. Язык: русский.\n\nИсточник: Зоар, Лех Леха. §3, окончание, от слов об Аврааме, любящем Всевышнего, до сопоставления с его поколением; печатная страница 4. Танах: Йешаягу 41:8; Теилим 45:8.\n\nЧитаем арамейский текст с переводом. Слова Зоара, пояснения Сулама Бааль Сулама и объяснение преподавателя рассматриваются отдельно.\n\n#Зоар #ЛехЛеха #РавЭлиягуБари",
+          "description": "Почему Зоар связывает любовь Авраама ко Всевышнему с его любовью к праведности? Что определяет направление его сердца?\n\nВ заключительном уроке Рав Элиягу Бари разбирает окончание третьего параграфа главы Лех Леха. Рассматриваем слова об Аврааме, любящем Всевышнего, и соединяем темы упрямства, возвращения, праведности и мира. В конце задаём вопрос к себе: как истина Торы, которую мы уже понимаем, может изменить конкретный поступок?\n\nСерия «Лех Леха — закрытое сердце и любовь Авраама». Урок 5 из 5. Язык: русский.\n\nИсточник: Зоар, Лех Леха. §3, окончание, от слов об Аврааме, любящем Всевышнего, до сопоставления с его поколением; печатная страница 4. Танах: Йешаягу 41:8; Теилим 45:8.\n\nЧитаем арамейский текст с переводом. Слова Зоара, пояснения Сулама Бааль Сулама и объяснение преподавателя рассматриваются отдельно.\n\n#Зоар #ЛехЛеха #РавЭлиягуБари\n\nTorah lessons • Уроки Торы\nEnglish\nWhatsApp: https://whatsapp.com/channel/0029VbEVwa66xCSLX9N7Ra0b\nTelegram: https://t.me/RabbiEliyahuBari\nРусский\nWhatsApp: https://whatsapp.com/channel/0029VbEgEYDDuMRf7ERqmu2b\nTelegram: https://t.me/RabbiEliyahuBariRU",
           "thumbnails": {
             "default": {
               "url": "https://i.ytimg.com/vi/OoslvQbYhoU/default.jpg",
@@ -2158,7 +2212,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 39,
+          "position": 40,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "OoslvQbYhoU"
@@ -2176,13 +2230,13 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "FWY8a8lLukTdytK-eh4yaFdHM3c",
+        "etag": "kriRj5UvstwUGlXuebIsjkwn3Wc",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLk9VMWFockl2aEY4",
         "snippet": {
           "publishedAt": "2026-10-22T11:15:17Z",
           "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
           "title": "Зоар - Авраам выбирает праведность | Лех Леха 4/5 | Рав Элиягу Бари",
-          "description": "Что значит любить праведность? Стремление Авраама приблизиться к Всевышнему получает выражение в его выборе и поступках.\n\nРав Элиягу Бари разбирает начало третьего параграфа главы Лех Леха книги Зоар. Слова «Ты любил праведность и ненавидел нечестие» раскрывают путь Авраама. Рассматриваем связь желания приблизиться, любви к правде и отказа от зла, а затем размышляем о решениях, в которых эта любовь может проявиться.\n\nСерия «Лех Леха — закрытое сердце и любовь Авраама». Урок 4 из 5. Язык: русский.\n\nИсточник: Зоар, Лех Леха. §3, от начала до слов о приближении Авраама к праведности; печатная страница 4. Танах: Теилим 45:8.\n\nЧитаем арамейский текст с переводом. Слова Зоара, пояснения Сулама Бааль Сулама и объяснение преподавателя рассматриваются отдельно.\n\n#Зоар #ЛехЛеха #РавЭлиягуБари",
+          "description": "Что значит любить праведность? Стремление Авраама приблизиться к Всевышнему получает выражение в его выборе и поступках.\n\nРав Элиягу Бари разбирает начало третьего параграфа главы Лех Леха книги Зоар. Слова «Ты любил праведность и ненавидел нечестие» раскрывают путь Авраама. Рассматриваем связь желания приблизиться, любви к правде и отказа от зла, а затем размышляем о решениях, в которых эта любовь может проявиться.\n\nСерия «Лех Леха — закрытое сердце и любовь Авраама». Урок 4 из 5. Язык: русский.\n\nИсточник: Зоар, Лех Леха. §3, от начала до слов о приближении Авраама к праведности; печатная страница 4. Танах: Теилим 45:8.\n\nЧитаем арамейский текст с переводом. Слова Зоара, пояснения Сулама Бааль Сулама и объяснение преподавателя рассматриваются отдельно.\n\n#Зоар #ЛехЛеха #РавЭлиягуБари\n\nTorah lessons • Уроки Торы\nEnglish\nWhatsApp: https://whatsapp.com/channel/0029VbEVwa66xCSLX9N7Ra0b\nTelegram: https://t.me/RabbiEliyahuBari\nРусский\nWhatsApp: https://whatsapp.com/channel/0029VbEgEYDDuMRf7ERqmu2b\nTelegram: https://t.me/RabbiEliyahuBariRU",
           "thumbnails": {
             "default": {
               "url": "https://i.ytimg.com/vi/OU1ahrIvhF8/default.jpg",
@@ -2212,7 +2266,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 40,
+          "position": 41,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "OU1ahrIvhF8"
@@ -2230,13 +2284,13 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "4yAe1qzszekygX1ZY2bt3zLUQPM",
+        "etag": "eCbv2AFL6Wyhhpl-KqXu_bOpqbE",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLnYzU3pjbTJGVnJB",
         "snippet": {
           "publishedAt": "2026-10-22T11:10:16Z",
           "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
           "title": "Зоар - Праведность и мир | Лех Леха 3/5 | Рав Элиягу Бари",
-          "description": "Можно ли требовать мира и при этом не желать исправлять неправду? Зоар связывает отдаление от праведности с отдалением от мира.\n\nРав Элиягу Бари продолжает разбор слов рабби Хизкии во втором параграфе главы Лех Леха. Рассматриваем нежелание приблизиться к Всевышнему и стих Йешаягу об отсутствии мира. Обращаем вопрос к собственным решениям и отношениям: что мы готовы исправить ради настоящего мира?\n\nСерия «Лех Леха — закрытое сердце и любовь Авраама». Урок 3 из 5. Язык: русский.\n\nИсточник: Зоар, Лех Леха. §2, продолжение и окончание; печатная страница 4. Танах: Йешаягу 48:22.\n\nЧитаем арамейский текст с переводом. Слова Зоара, пояснения Сулама Бааль Сулама и объяснение преподавателя рассматриваются отдельно.\n\n#Зоар #ЛехЛеха #РавЭлиягуБари",
+          "description": "Можно ли требовать мира и при этом не желать исправлять неправду? Зоар связывает отдаление от праведности с отдалением от мира.\n\nРав Элиягу Бари продолжает разбор слов рабби Хизкии во втором параграфе главы Лех Леха. Рассматриваем нежелание приблизиться к Всевышнему и стих Йешаягу об отсутствии мира. Обращаем вопрос к собственным решениям и отношениям: что мы готовы исправить ради настоящего мира?\n\nСерия «Лех Леха — закрытое сердце и любовь Авраама». Урок 3 из 5. Язык: русский.\n\nИсточник: Зоар, Лех Леха. §2, продолжение и окончание; печатная страница 4. Танах: Йешаягу 48:22.\n\nЧитаем арамейский текст с переводом. Слова Зоара, пояснения Сулама Бааль Сулама и объяснение преподавателя рассматриваются отдельно.\n\n#Зоар #ЛехЛеха #РавЭлиягуБари\n\nTorah lessons • Уроки Торы\nEnglish\nWhatsApp: https://whatsapp.com/channel/0029VbEVwa66xCSLX9N7Ra0b\nTelegram: https://t.me/RabbiEliyahuBari\nРусский\nWhatsApp: https://whatsapp.com/channel/0029VbEgEYDDuMRf7ERqmu2b\nTelegram: https://t.me/RabbiEliyahuBariRU",
           "thumbnails": {
             "default": {
               "url": "https://i.ytimg.com/vi/v3Szcm2FVrA/default.jpg",
@@ -2266,7 +2320,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 41,
+          "position": 42,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "v3Szcm2FVrA"
@@ -2284,13 +2338,13 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "hq5KInPFaTRHQJXgMjY2zv4quHw",
+        "etag": "kJ3CH1GiKe-PVizYvvWEUEB0Cac",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLjdYMXVPQTE2QXVz",
         "snippet": {
           "publishedAt": "2026-10-22T11:05:26Z",
           "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
           "title": "Зоар - Тшува и путь возвращения | Лех Леха 2/5 | Рав Элиягу Бари",
-          "description": "Почему человек может понимать, что правильно, и всё же отказываться меняться? Зоар связывает закрытость сердца с нежеланием возвращаться.\n\nРав Элиягу Бари разбирает окончание первого и начало второго параграфа главы Лех Леха. Рабби Абба связывает отдаление от праведности с отдалением от Торы, а рабби Хизкия раскрывает эту тему через отношения со Всевышним. Объясняем тшуву как возвращение, которое меняет направление жизни и конкретные поступки.\n\nСерия «Лех Леха — закрытое сердце и любовь Авраама». Урок 2 из 5. Язык: русский.\n\nИсточник: Зоар, Лех Леха. Окончание §1 и начало §2, до пояснения рабби Хизкии о твёрдом сердце; печатные страницы 3–4.\n\nЧитаем арамейский текст с переводом. Слова Зоара, пояснения Сулама Бааль Сулама и объяснение преподавателя рассматриваются отдельно.\n\n#Зоар #ЛехЛеха #РавЭлиягуБари",
+          "description": "Почему человек может понимать, что правильно, и всё же отказываться меняться? Зоар связывает закрытость сердца с нежеланием возвращаться.\n\nРав Элиягу Бари разбирает окончание первого и начало второго параграфа главы Лех Леха. Рабби Абба связывает отдаление от праведности с отдалением от Торы, а рабби Хизкия раскрывает эту тему через отношения со Всевышним. Объясняем тшуву как возвращение, которое меняет направление жизни и конкретные поступки.\n\nСерия «Лех Леха — закрытое сердце и любовь Авраама». Урок 2 из 5. Язык: русский.\n\nИсточник: Зоар, Лех Леха. Окончание §1 и начало §2, до пояснения рабби Хизкии о твёрдом сердце; печатные страницы 3–4.\n\nЧитаем арамейский текст с переводом. Слова Зоара, пояснения Сулама Бааль Сулама и объяснение преподавателя рассматриваются отдельно.\n\n#Зоар #ЛехЛеха #РавЭлиягуБари\n\nTorah lessons • Уроки Торы\nEnglish\nWhatsApp: https://whatsapp.com/channel/0029VbEVwa66xCSLX9N7Ra0b\nTelegram: https://t.me/RabbiEliyahuBari\nРусский\nWhatsApp: https://whatsapp.com/channel/0029VbEgEYDDuMRf7ERqmu2b\nTelegram: https://t.me/RabbiEliyahuBariRU",
           "thumbnails": {
             "default": {
               "url": "https://i.ytimg.com/vi/7X1uOA16Aus/default.jpg",
@@ -2320,7 +2374,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 42,
+          "position": 43,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "7X1uOA16Aus"
@@ -2338,13 +2392,13 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "SqE2fcbVpOyYnFhGCTMOOcbi2HI",
+        "etag": "ww29Auq6FOjnDwGHlW872j5xjUc",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLkUyYURDNGhNbjRJ",
         "snippet": {
           "publishedAt": "2026-10-22T11:00:02Z",
           "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
           "title": "Зоар - Сильное сердце или закрытое сердце? | Лех Леха 1/5 | Рав Элиягу Бари",
-          "description": "Чем внутренняя сила отличается от упрямства? Почему начало главы Лех Леха в Зоаре обращает нас к людям, чьи сердца сопротивляются переменам?\n\nРав Элиягу Бари читает начало главы по фразам. Связываем призыв Всевышнего к Авраму с вопросом о его заслуге. Разбираем обращение «слушайте Меня», различие между знанием путей Торы и следованием им, а также пояснение Сулама о внутренних тропах и внешних путях.\n\nСерия «Лех Леха — закрытое сердце и любовь Авраама». Урок 1 из 5. Язык: русский.\n\nИсточник: Зоар, Лех Леха. §1, от начала до слов о тех, кто видит пути Торы, но не обращает на них внимания; печатная страница 3. Танах: Берешит 12:1; Йешаягу 46:12.\n\nЧитаем арамейский текст с переводом. Слова Зоара, пояснения Сулама Бааль Сулама и объяснение преподавателя рассматриваются отдельно.\n\n#Зоар #ЛехЛеха #РавЭлиягуБари",
+          "description": "Чем внутренняя сила отличается от упрямства? Почему начало главы Лех Леха в Зоаре обращает нас к людям, чьи сердца сопротивляются переменам?\n\nРав Элиягу Бари читает начало главы по фразам. Связываем призыв Всевышнего к Авраму с вопросом о его заслуге. Разбираем обращение «слушайте Меня», различие между знанием путей Торы и следованием им, а также пояснение Сулама о внутренних тропах и внешних путях.\n\nСерия «Лех Леха — закрытое сердце и любовь Авраама». Урок 1 из 5. Язык: русский.\n\nИсточник: Зоар, Лех Леха. §1, от начала до слов о тех, кто видит пути Торы, но не обращает на них внимания; печатная страница 3. Танах: Берешит 12:1; Йешаягу 46:12.\n\nЧитаем арамейский текст с переводом. Слова Зоара, пояснения Сулама Бааль Сулама и объяснение преподавателя рассматриваются отдельно.\n\n#Зоар #ЛехЛеха #РавЭлиягуБари\n\nTorah lessons • Уроки Торы\nEnglish\nWhatsApp: https://whatsapp.com/channel/0029VbEVwa66xCSLX9N7Ra0b\nTelegram: https://t.me/RabbiEliyahuBari\nРусский\nWhatsApp: https://whatsapp.com/channel/0029VbEgEYDDuMRf7ERqmu2b\nTelegram: https://t.me/RabbiEliyahuBariRU",
           "thumbnails": {
             "default": {
               "url": "https://i.ytimg.com/vi/E2aDC4hMn4I/default.jpg",
@@ -2374,7 +2428,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 43,
+          "position": 44,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "E2aDC4hMn4I"
@@ -2392,13 +2446,13 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "ifGieSRgTApq0NPY4ZzDRMOc0mQ",
+        "etag": "V_dKYLzX3dnuzrOijmgM9sM7YsM",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLkRxS3g2YzRabTc0",
         "snippet": {
           "publishedAt": "2026-10-16T02:02:55Z",
           "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
           "title": "Зоар 5/5 | Ковчег Ноаха: новое начало человечества | Рав Элиягу Бари",
-          "description": "Как у человечества появляется будущее после Потопа? Рассуждение Зоара об Адаме завершается историей Ноаха и ковчега.\n\nВ заключительном уроке Рав Элиягу Бари разбирает конец параграфа 38 главы Ноах книги Зоар: от рождения детей вне Ган Эдена до расселения человечества по четырём сторонам мира. Рассматриваем образ укоренения, праведность Ноаха и ковчег как место сохранения жизни. Соединяем идеи пяти уроков и размышляем об основании, которое передаём следующему поколению.\n\nВ этом уроке:\n• Что значит поколениям укорениться в этом мире\n• Почему Зоар называет Ноаха праведником\n• Вход в ковчег, выход из него и продолжение человечества\n• Применение идей урока к семье, учёбе и передаче Торы\n\nСерия «От Адама до Ноаха: новое начало человечества». Урок 5 из 5. Язык: русский.\n\nИсточник: Зоар, Ноах, глава 6. Окончание §38, от детей Адама вне сада до четырёх сторон мира; арамейский текст на печатной странице 287, продолжение английского перевода на странице 288.\n\nЧитаем арамейский текст по фразам с переводом. Пояснения Сулама Бааль Сулама и объяснение преподавателя рассматриваются отдельно.\n\n#Зоар #Ноах #РавЭлиягуБари",
+          "description": "Как у человечества появляется будущее после Потопа? Рассуждение Зоара об Адаме завершается историей Ноаха и ковчега.\n\nВ заключительном уроке Рав Элиягу Бари разбирает конец параграфа 38 главы Ноах книги Зоар: от рождения детей вне Ган Эдена до расселения человечества по четырём сторонам мира. Рассматриваем образ укоренения, праведность Ноаха и ковчег как место сохранения жизни. Соединяем идеи пяти уроков и размышляем об основании, которое передаём следующему поколению.\n\nВ этом уроке:\n• Что значит поколениям укорениться в этом мире\n• Почему Зоар называет Ноаха праведником\n• Вход в ковчег, выход из него и продолжение человечества\n• Применение идей урока к семье, учёбе и передаче Торы\n\nСерия «От Адама до Ноаха: новое начало человечества». Урок 5 из 5. Язык: русский.\n\nИсточник: Зоар, Ноах, глава 6. Окончание §38, от детей Адама вне сада до четырёх сторон мира; арамейский текст на печатной странице 287, продолжение английского перевода на странице 288.\n\nЧитаем арамейский текст по фразам с переводом. Пояснения Сулама Бааль Сулама и объяснение преподавателя рассматриваются отдельно.\n\n#Зоар #Ноах #РавЭлиягуБари\n\nTorah lessons • Уроки Торы\nEnglish\nWhatsApp: https://whatsapp.com/channel/0029VbEVwa66xCSLX9N7Ra0b\nTelegram: https://t.me/RabbiEliyahuBari\nРусский\nWhatsApp: https://whatsapp.com/channel/0029VbEgEYDDuMRf7ERqmu2b\nTelegram: https://t.me/RabbiEliyahuBariRU",
           "thumbnails": {
             "default": {
               "url": "https://i.ytimg.com/vi/DqKx6c4Zm74/default.jpg",
@@ -2428,7 +2482,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 44,
+          "position": 45,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "DqKx6c4Zm74"
@@ -2446,13 +2500,13 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "MsthILuAg95-ImRnCUy_vPzUatI",
+        "etag": "RwbEEIQQmdPC0aDaqQEeILYlSB0",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLmUzZl9XQlZwWGdF",
         "snippet": {
           "publishedAt": "2026-10-16T02:00:59Z",
           "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
           "title": "Зоар 4/5 | Почему человеческая жизнь стала хрупкой | Рав Элиягу Бари",
-          "description": "Почему человеческая жизнь утратила постоянство, которое Зоар описывает в Ган Эдене? Как качество источника связано с хрупкостью жизни?\n\nРав Элиягу Бари читает окончание параграфа 37 и начало параграфа 38 главы Ноах книги Зоар. Разбираем понятие «другая сторона», утрату непрерывного существования и возможность жизни со стороны святости. Сулам различает два вида соединения: духовное соединение ангелов и соединение Йесод для душ. Объясняем эти слова обычным языком в контексте вопроса о продолжении жизни.\n\nВ этом уроке:\n• Ситра ахра — другая сторона — и утрата постоянства\n• Жизнь со стороны святости и сравнение с высшими ангелами\n• Что означает зивуг — соединение — в этом отрывке\n• Два вида соединения в пояснении Сулама\n\nСерия «От Адама до Ноаха: новое начало человечества». Урок 4 из 5. Язык: русский.\n\nИсточник: Зоар, Ноах, глава 6. Окончание §37 и начало §38, включая пояснение Сулама о двух видах соединения; печатная страница 287.\n\nЧитаем арамейский текст по фразам с переводом. Пояснения Сулама Бааль Сулама и объяснение преподавателя рассматриваются отдельно.\n\n#Зоар #Ноах #РавЭлиягуБари",
+          "description": "Почему человеческая жизнь утратила постоянство, которое Зоар описывает в Ган Эдене? Как качество источника связано с хрупкостью жизни?\n\nРав Элиягу Бари читает окончание параграфа 37 и начало параграфа 38 главы Ноах книги Зоар. Разбираем понятие «другая сторона», утрату непрерывного существования и возможность жизни со стороны святости. Сулам различает два вида соединения: духовное соединение ангелов и соединение Йесод для душ. Объясняем эти слова обычным языком в контексте вопроса о продолжении жизни.\n\nВ этом уроке:\n• Ситра ахра — другая сторона — и утрата постоянства\n• Жизнь со стороны святости и сравнение с высшими ангелами\n• Что означает зивуг — соединение — в этом отрывке\n• Два вида соединения в пояснении Сулама\n\nСерия «От Адама до Ноаха: новое начало человечества». Урок 4 из 5. Язык: русский.\n\nИсточник: Зоар, Ноах, глава 6. Окончание §37 и начало §38, включая пояснение Сулама о двух видах соединения; печатная страница 287.\n\nЧитаем арамейский текст по фразам с переводом. Пояснения Сулама Бааль Сулама и объяснение преподавателя рассматриваются отдельно.\n\n#Зоар #Ноах #РавЭлиягуБари\n\nTorah lessons • Уроки Торы\nEnglish\nWhatsApp: https://whatsapp.com/channel/0029VbEVwa66xCSLX9N7Ra0b\nTelegram: https://t.me/RabbiEliyahuBari\nРусский\nWhatsApp: https://whatsapp.com/channel/0029VbEgEYDDuMRf7ERqmu2b\nTelegram: https://t.me/RabbiEliyahuBariRU",
           "thumbnails": {
             "default": {
               "url": "https://i.ytimg.com/vi/e3f_WBVpXgE/default.jpg",
@@ -2482,7 +2536,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 45,
+          "position": 46,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "e3f_WBVpXgE"
@@ -2500,13 +2554,13 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "yF4rsxbFjYyomEim2bZLg4HAVkM",
+        "etag": "hIUstcBoSwm-if3enht7qLBFv_o",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLndZWG56c2FLLUVN",
         "snippet": {
           "publishedAt": "2026-10-16T01:58:37Z",
           "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
           "title": "Зоар 3/5 | Желание, святость и начало новой жизни | Рав Элиягу Бари",
-          "description": "Означает ли связь желания с рождением детей, что без греха новая жизнь была бы невозможна? В ответе Зоара решающее значение имеют слова «таким образом».\n\nРав Элиягу Бари продолжает вопрос рабби Хизкии и разбирает начало ответа в главе Ноах книги Зоар. Выясняем, почему рядом с историей Адама появляется грех золотого тельца, что Сулам поясняет о силе влечения и как Зоар говорит о потомстве со стороны святости. Рассуждение различает знакомый нам способ продолжения жизни и возможность иного духовного источника.\n\nВ этом уроке:\n• Сопоставление Адама и Исраэля после греха золотого тельца\n• Йецер а-ра — дурное начало в этом рассуждении\n• Почему важны слова «таким образом» и «со стороны»\n• Продолжение жизни со стороны духа святости\n\nСерия «От Адама до Ноаха: новое начало человечества». Урок 3 из 5. Язык: русский.\n\nИсточник: Зоар, Ноах, глава 6. Окончание §36 и начало §37, до слов о потомстве со стороны святости; печатные страницы 286–287.\n\nЧитаем арамейский текст по фразам с переводом. Пояснения Сулама Бааль Сулама и объяснение преподавателя рассматриваются отдельно.\n\n#Зоар #Ноах #РавЭлиягуБари",
+          "description": "Означает ли связь желания с рождением детей, что без греха новая жизнь была бы невозможна? В ответе Зоара решающее значение имеют слова «таким образом».\n\nРав Элиягу Бари продолжает вопрос рабби Хизкии и разбирает начало ответа в главе Ноах книги Зоар. Выясняем, почему рядом с историей Адама появляется грех золотого тельца, что Сулам поясняет о силе влечения и как Зоар говорит о потомстве со стороны святости. Рассуждение различает знакомый нам способ продолжения жизни и возможность иного духовного источника.\n\nВ этом уроке:\n• Сопоставление Адама и Исраэля после греха золотого тельца\n• Йецер а-ра — дурное начало в этом рассуждении\n• Почему важны слова «таким образом» и «со стороны»\n• Продолжение жизни со стороны духа святости\n\nСерия «От Адама до Ноаха: новое начало человечества». Урок 3 из 5. Язык: русский.\n\nИсточник: Зоар, Ноах, глава 6. Окончание §36 и начало §37, до слов о потомстве со стороны святости; печатные страницы 286–287.\n\nЧитаем арамейский текст по фразам с переводом. Пояснения Сулама Бааль Сулама и объяснение преподавателя рассматриваются отдельно.\n\n#Зоар #Ноах #РавЭлиягуБари\n\nTorah lessons • Уроки Торы\nEnglish\nWhatsApp: https://whatsapp.com/channel/0029VbEVwa66xCSLX9N7Ra0b\nTelegram: https://t.me/RabbiEliyahuBari\nРусский\nWhatsApp: https://whatsapp.com/channel/0029VbEgEYDDuMRf7ERqmu2b\nTelegram: https://t.me/RabbiEliyahuBariRU",
           "thumbnails": {
             "default": {
               "url": "https://i.ytimg.com/vi/wYXnzsaK-EM/default.jpg",
@@ -2536,7 +2590,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 46,
+          "position": 47,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "wYXnzsaK-EM"
@@ -2554,13 +2608,13 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "Q7nbfCovCWg8eSD6H_rg-mTre_g",
+        "etag": "4u2CEgAVgo27Djt4kWwUZNuJJvU",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLl9iUXpJdktEc2ZZ",
         "snippet": {
           "publishedAt": "2026-10-16T01:55:11Z",
           "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
           "title": "Зоар 2/5 | Были бы у Адама дети, если бы он не согрешил? | Рав Элиягу Бари",
-          "description": "Были бы у Адама дети, если бы он не согрешил? Вопрос рабби Хизкии заставляет внимательнее посмотреть на то, как мы представляем себе жизнь в Ган Эдене.\n\nРав Элиягу Бари разбирает окончание параграфа 35 и начало параграфа 36 главы Ноах книги Зоар. Начинаем со слов Торы об образе Элоким и прослеживаем переход от жизни в саду к жизни за его пределами. Затем рассматриваем вопрос рабби Хизкии: откуда могло бы появиться потомство без влечения, с которым связано продолжение жизни в знакомом нам мире?\n\nВ этом уроке:\n• Образ Элоким и духовное достоинство человека\n• Стих Берешит 1:27 в рассуждении Зоара\n• Выход Адама из Ган Эдена и утрата постоянства жизни\n• Вопрос рабби Хизкии о влечении и потомстве\n\nСерия «От Адама до Ноаха: новое начало человечества». Урок 2 из 5. Язык: русский.\n\nИсточник: Зоар, Ноах, глава 6. Окончание §35 и начало §36, до вопроса об Адаме без потомства; печатная страница 286. Стих Торы: Берешит 1:27.\n\nЧитаем арамейский текст по фразам с переводом. Пояснения Сулама Бааль Сулама и объяснение преподавателя рассматриваются отдельно.\n\n#Зоар #Ноах #РавЭлиягуБари",
+          "description": "Были бы у Адама дети, если бы он не согрешил? Вопрос рабби Хизкии заставляет внимательнее посмотреть на то, как мы представляем себе жизнь в Ган Эдене.\n\nРав Элиягу Бари разбирает окончание параграфа 35 и начало параграфа 36 главы Ноах книги Зоар. Начинаем со слов Торы об образе Элоким и прослеживаем переход от жизни в саду к жизни за его пределами. Затем рассматриваем вопрос рабби Хизкии: откуда могло бы появиться потомство без влечения, с которым связано продолжение жизни в знакомом нам мире?\n\nВ этом уроке:\n• Образ Элоким и духовное достоинство человека\n• Стих Берешит 1:27 в рассуждении Зоара\n• Выход Адама из Ган Эдена и утрата постоянства жизни\n• Вопрос рабби Хизкии о влечении и потомстве\n\nСерия «От Адама до Ноаха: новое начало человечества». Урок 2 из 5. Язык: русский.\n\nИсточник: Зоар, Ноах, глава 6. Окончание §35 и начало §36, до вопроса об Адаме без потомства; печатная страница 286. Стих Торы: Берешит 1:27.\n\nЧитаем арамейский текст по фразам с переводом. Пояснения Сулама Бааль Сулама и объяснение преподавателя рассматриваются отдельно.\n\n#Зоар #Ноах #РавЭлиягуБари\n\nTorah lessons • Уроки Торы\nEnglish\nWhatsApp: https://whatsapp.com/channel/0029VbEVwa66xCSLX9N7Ra0b\nTelegram: https://t.me/RabbiEliyahuBari\nРусский\nWhatsApp: https://whatsapp.com/channel/0029VbEgEYDDuMRf7ERqmu2b\nTelegram: https://t.me/RabbiEliyahuBariRU",
           "thumbnails": {
             "default": {
               "url": "https://i.ytimg.com/vi/_bQzIvKDsfY/default.jpg",
@@ -2590,7 +2644,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 47,
+          "position": 48,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "_bQzIvKDsfY"
@@ -2608,13 +2662,13 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "T96NteiMPJCGOOCjQO1nYCq8ppo",
+        "etag": "RigfHJZCONXz9ELjEsGaNf1ZYX4",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLnFGMURIQWNiczUw",
         "snippet": {
           "publishedAt": "2026-10-16T01:51:53Z",
           "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
           "title": "Зоар 1/5 | Жизнь в Эдене: что изменилось после греха Адама? | Рав Элиягу Бари",
-          "description": "Какой могла быть человеческая жизнь, если бы Адам сохранил связь с Ган Эденом? Почему Зоар говорит о неугасающем свете луны и сравнивает возможности человека с ангелами?\n\nРав Элиягу Бари начинает серию из пяти уроков по главе Ноах книги Зоар. Читаем начало параграфа 35 по фразам и разбираем связь между источником жизни, её непрерывностью, светом и мудростью. Зоар описывает возможность, которая открывалась бы перед потомством Адама при сохранении его первоначального состояния.\n\nВ этом уроке:\n• Ган Эден и духовный источник человеческой жизни\n• Свет луны и пояснение Сулама о Малхут\n• Поколения, которые могли бы существовать непрерывно\n• Свет, сияние и мудрость в сравнении человека с ангелами\n\nСерия «От Адама до Ноаха: новое начало человечества». Урок 1 из 5. Язык: русский.\n\nИсточник: Зоар, Ноах, глава 6. §35, от начала до слов о свете, сиянии и мудрости; печатная страница 286.\n\nЧитаем арамейский текст по фразам с переводом. Пояснения Сулама Бааль Сулама и объяснение преподавателя рассматриваются отдельно.\n\n#Зоар #Ноах #РавЭлиягуБари",
+          "description": "Какой могла быть человеческая жизнь, если бы Адам сохранил связь с Ган Эденом? Почему Зоар говорит о неугасающем свете луны и сравнивает возможности человека с ангелами?\n\nРав Элиягу Бари начинает серию из пяти уроков по главе Ноах книги Зоар. Читаем начало параграфа 35 по фразам и разбираем связь между источником жизни, её непрерывностью, светом и мудростью. Зоар описывает возможность, которая открывалась бы перед потомством Адама при сохранении его первоначального состояния.\n\nВ этом уроке:\n• Ган Эден и духовный источник человеческой жизни\n• Свет луны и пояснение Сулама о Малхут\n• Поколения, которые могли бы существовать непрерывно\n• Свет, сияние и мудрость в сравнении человека с ангелами\n\nСерия «От Адама до Ноаха: новое начало человечества». Урок 1 из 5. Язык: русский.\n\nИсточник: Зоар, Ноах, глава 6. §35, от начала до слов о свете, сиянии и мудрости; печатная страница 286.\n\nЧитаем арамейский текст по фразам с переводом. Пояснения Сулама Бааль Сулама и объяснение преподавателя рассматриваются отдельно.\n\n#Зоар #Ноах #РавЭлиягуБари\n\nTorah lessons • Уроки Торы\nEnglish\nWhatsApp: https://whatsapp.com/channel/0029VbEVwa66xCSLX9N7Ra0b\nTelegram: https://t.me/RabbiEliyahuBari\nРусский\nWhatsApp: https://whatsapp.com/channel/0029VbEgEYDDuMRf7ERqmu2b\nTelegram: https://t.me/RabbiEliyahuBariRU",
           "thumbnails": {
             "default": {
               "url": "https://i.ytimg.com/vi/qF1DHAcbs50/default.jpg",
@@ -2644,7 +2698,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 48,
+          "position": 49,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "qF1DHAcbs50"
@@ -2659,69 +2713,10 @@
         "status": {
           "privacyStatus": "public"
         }
-      },
-      {
-        "kind": "youtube#playlistItem",
-        "etag": "VFBK2lP87AnS40ky7f2XCHeownQ",
-        "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLkVwR3NqeTZmSVBR",
-        "snippet": {
-          "publishedAt": "2026-10-14T00:59:48Z",
-          "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
-          "title": "Врата Реинкарнации 26.17: Даат и облачения души | Рав Элиягу Бари",
-          "description": "Почему особые капли пяти зивугов связаны с самим Даат, а обычный порядок нисхождения начинается с пробуждения снизу? Рав Элиягу Бари разбирает раздел 26.17 «Врата Реинкарнации» — различие духовного истока и сохранение первоначальной чистоты.\n\nВ уроке рассматриваются итарута де-нуква — пробуждение снизу — и итарута де-дхура — пробуждение сверху. Объясняется, как хасадим и гвурот распространяются через ВаК, шесть нижних качеств Зеир Анпина, и чем облачение в них отличается от прохождения через них без задержки.\n\nОсобое внимание уделяется каплям, происходящим непосредственно из Хеседа и Гвуры внутри Даат. В предоставленном объяснении речь идёт прежде всего об истоке облачений душ. Понятия Нуквы, зивуга и «капель, излитых напрасно» разбираются как язык духовных отношений; их не следует понимать как буквальные телесные образы.\n\nПочему высокая духовная исходная точка не означает лёгкого пути исправления? Заключение раздела связывает сохранение чистоты истока с возможностью тяжёлого тиккуна, когда влияние не принимается Нуквой на соответствующем уровне.\n\nИсточник урока: «Врата Реинкарнации», Начало 26, раздел 17, по предоставленной русской построчной лекции. Продвинутый разбор учения Аризаля.\n\n#ВратаРеинкарнации #Аризаль #Каббала #Даат #РавЭлиягуБари\n\nХЭШТЕГИ\n#ВратаРеинкарнации #Аризаль #Каббала #Даат #РавЭлиягуБари",
-          "thumbnails": {
-            "default": {
-              "url": "https://i.ytimg.com/vi/EpGsjy6fIPQ/default.jpg",
-              "width": 120,
-              "height": 90
-            },
-            "medium": {
-              "url": "https://i.ytimg.com/vi/EpGsjy6fIPQ/mqdefault.jpg",
-              "width": 320,
-              "height": 180
-            },
-            "high": {
-              "url": "https://i.ytimg.com/vi/EpGsjy6fIPQ/hqdefault.jpg",
-              "width": 480,
-              "height": 360
-            },
-            "standard": {
-              "url": "https://i.ytimg.com/vi/EpGsjy6fIPQ/sddefault.jpg",
-              "width": 640,
-              "height": 480
-            },
-            "maxres": {
-              "url": "https://i.ytimg.com/vi/EpGsjy6fIPQ/maxresdefault.jpg",
-              "width": 1280,
-              "height": 720
-            },
-            "fhd": {
-              "url": "https://i.ytimg.com/vi/EpGsjy6fIPQ/fhddefault.jpg",
-              "width": 1920,
-              "height": 1080
-            }
-          },
-          "channelTitle": "Rabbi Eliyahu Bari",
-          "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 49,
-          "resourceId": {
-            "kind": "youtube#video",
-            "videoId": "EpGsjy6fIPQ"
-          },
-          "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
-          "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
-        },
-        "contentDetails": {
-          "videoId": "EpGsjy6fIPQ",
-          "videoPublishedAt": "2026-10-14T00:59:48Z"
-        },
-        "status": {
-          "privacyStatus": "public"
-        }
       }
     ],
     "pageInfo": {
-      "totalResults": 389,
+      "totalResults": 390,
       "resultsPerPage": 50
     }
   }

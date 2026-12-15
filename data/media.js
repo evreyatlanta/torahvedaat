@@ -1,6 +1,23 @@
 {
   "items": [
     {
+      "id": "l2LPiC2eNiw",
+      "type": "video",
+      "source": "youtube",
+      "title": "Почему Йосеф испытал братьев? | Ваигаш · Ор аХаим | Рав Элиягу Бари",
+      "url": "https://www.youtube.com/watch?v=l2LPiC2eNiw",
+      "description": [
+        "Что убедило Йосефа, что братья изменились? Отрывок из урока по главе Ваигаш с комментарием Ор аХаим.\n\nПолный урок: https://www.youtube.com/watch?v=XNJ5Is0p8PY\n\n#Ваигаш #Тора #Shorts"
+      ],
+      "tags": [
+        "torah",
+        "rbari"
+      ],
+      "thumbnailUrl": "https://i.ytimg.com/vi/l2LPiC2eNiw/hqdefault.jpg",
+      "date": "2026-12-15T01:53:36Z",
+      "sort": 1000000
+    },
+    {
       "id": "xBW3rfRafEI",
       "type": "video",
       "source": "youtube",
@@ -33489,7 +33506,7 @@
     },
     {
       "tag": "rbari",
-      "count": 389
+      "count": 390
     },
     {
       "tag": "rkrelin",
@@ -33505,7 +33522,7 @@
     },
     {
       "tag": "torah",
-      "count": 1564
+      "count": 1565
     },
     {
       "tag": "toravedaat",

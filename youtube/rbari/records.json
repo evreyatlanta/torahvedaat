@@ -1,6 +1,60 @@
 [
   {
     "kind": "youtube#playlistItem",
+    "etag": "WO1C1DGM1XKZV43cePYg5lZjjlY",
+    "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLmwyTFBpQzJlTml3",
+    "snippet": {
+      "publishedAt": "2026-12-15T01:53:36Z",
+      "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+      "title": "Почему Йосеф испытал братьев? | Ваигаш · Ор аХаим | Рав Элиягу Бари",
+      "description": "Что убедило Йосефа, что братья изменились? Отрывок из урока по главе Ваигаш с комментарием Ор аХаим.\n\nПолный урок: https://www.youtube.com/watch?v=XNJ5Is0p8PY\n\n#Ваигаш #Тора #Shorts",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/l2LPiC2eNiw/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/l2LPiC2eNiw/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/l2LPiC2eNiw/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/l2LPiC2eNiw/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/l2LPiC2eNiw/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Rabbi Eliyahu Bari",
+      "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
+      "position": 0,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "l2LPiC2eNiw"
+      },
+      "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+      "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
+    },
+    "contentDetails": {
+      "videoId": "l2LPiC2eNiw",
+      "videoPublishedAt": "2026-12-15T01:53:36Z"
+    },
+    "status": {
+      "privacyStatus": "public"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
     "etag": "AKX8w0nL4s5W8Who-kuSJau5mwQ",
     "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLnBSd0JpYUhRcVYw",
     "snippet": {
