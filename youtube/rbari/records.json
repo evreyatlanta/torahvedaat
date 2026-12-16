@@ -1,6 +1,60 @@
 [
   {
     "kind": "youtube#playlistItem",
+    "etag": "RNFxeeKWZXjnay1S4q5hcxVtutg",
+    "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLmJ3UEg3M3lSb3pV",
+    "snippet": {
+      "publishedAt": "2026-12-16T21:14:12Z",
+      "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+      "title": "Ваигаш: ответ Яакова",
+      "description": "Фараон спросил Яакова о возрасте. Почему Яаков рассказал и о том, какими были годы его жизни?\nБерешит 47:8–9 · пересказ своими словами\nОдин из ответов в полном уроке, с 11:58\nhttps://www.youtube.com/watch?v=2slBn6gBo_4&t=718s",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/bwPH73yRozU/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/bwPH73yRozU/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/bwPH73yRozU/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/bwPH73yRozU/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/bwPH73yRozU/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Rabbi Eliyahu Bari",
+      "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
+      "position": 0,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "bwPH73yRozU"
+      },
+      "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+      "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
+    },
+    "contentDetails": {
+      "videoId": "bwPH73yRozU",
+      "videoPublishedAt": "2026-12-16T21:14:12Z"
+    },
+    "status": {
+      "privacyStatus": "public"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
     "etag": "L8mDl6kFE-aYA5tAQz4OSyZ2lY4",
     "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLnFYVFVobmpPWkdj",
     "snippet": {

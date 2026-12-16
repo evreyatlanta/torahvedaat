@@ -242,12 +242,15 @@
           },
           {
             "id": "PLCvEm7XJ2JVw",
-            "title": "[RU] Ваигаш | разные комментаторы о недельной главе | Рав Элиягу Бари",
+            "title": "[RU] Ваигаш",
             "tags": [
               "torah",
               "rbari"
             ],
             "items": [
+              "bwPH73yRozU",
+              "l2LPiC2eNiw",
+              "qXTUhnjOZGc",
               "2slBn6gBo_4",
               "w944Cst3SmY",
               "XNJ5Is0p8PY"

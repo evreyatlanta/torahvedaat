@@ -1,6 +1,23 @@
 {
   "items": [
     {
+      "id": "bwPH73yRozU",
+      "type": "video",
+      "source": "youtube",
+      "title": "Ваигаш: ответ Яакова",
+      "url": "https://www.youtube.com/watch?v=bwPH73yRozU",
+      "description": [
+        "Фараон спросил Яакова о возрасте. Почему Яаков рассказал и о том, какими были годы его жизни?\nБерешит 47:8–9 · пересказ своими словами\nОдин из ответов в полном уроке, с 11:58\nhttps://www.youtube.com/watch?v=2slBn6gBo_4&t=718s"
+      ],
+      "tags": [
+        "torah",
+        "rbari"
+      ],
+      "thumbnailUrl": "https://i.ytimg.com/vi/bwPH73yRozU/hqdefault.jpg",
+      "date": "2026-12-16T21:14:12Z",
+      "sort": 1000000
+    },
+    {
       "id": "l2LPiC2eNiw",
       "type": "video",
       "source": "youtube",
@@ -32981,7 +32998,7 @@
     },
     {
       "id": "PLCvEm7XJ2JVw",
-      "count": 3
+      "count": 6
     },
     {
       "id": "PLWQRSAjNAAqU",
@@ -33301,7 +33318,7 @@
     },
     {
       "id": "rbari-ru",
-      "count": 297
+      "count": 300
     },
     {
       "id": "PLW_SQs60LLog",
@@ -33405,7 +33422,7 @@
     },
     {
       "id": "rbari",
-      "count": 385
+      "count": 388
     },
     {
       "id": "PLW28qGxPmmboQc5JYgXPQrz0qFsLrYa59",
@@ -33523,7 +33540,7 @@
     },
     {
       "tag": "rbari",
-      "count": 391
+      "count": 392
     },
     {
       "tag": "rkrelin",
@@ -33539,7 +33556,7 @@
     },
     {
       "tag": "torah",
-      "count": 1566
+      "count": 1567
     },
     {
       "tag": "toravedaat",

@@ -4998,7 +4998,7 @@
     "pages": [
       {
         "kind": "youtube#playlistItemListResponse",
-        "etag": "18JUMwCxxkN1sDwm8NSEPkMT6eQ",
+        "etag": "LS2ir-61h2xWrTqTKvnc9qEJPaA",
         "items": [
           {
             "kind": "youtube#playlistItem",
@@ -5151,10 +5151,172 @@
             "status": {
               "privacyStatus": "public"
             }
+          },
+          {
+            "kind": "youtube#playlistItem",
+            "etag": "cXLuJK1xim486pE8Ko3AQC2Yagk",
+            "id": "UExDdkVtN1hKMkpWdy41MjE1MkI0OTQ2QzJGNzNG",
+            "snippet": {
+              "publishedAt": "2026-12-16T21:33:51Z",
+              "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+              "title": "Почему Йосеф испытал братьев? | Ваигаш · Ор аХаим | Рав Элиягу Бари",
+              "description": "Что убедило Йосефа, что братья изменились? Отрывок из урока по главе Ваигаш с комментарием Ор аХаим.\n\nПолный урок: https://www.youtube.com/watch?v=XNJ5Is0p8PY\n\n#Ваигаш #Тора #Shorts",
+              "thumbnails": {
+                "default": {
+                  "url": "https://i.ytimg.com/vi/l2LPiC2eNiw/default.jpg",
+                  "width": 120,
+                  "height": 90
+                },
+                "medium": {
+                  "url": "https://i.ytimg.com/vi/l2LPiC2eNiw/mqdefault.jpg",
+                  "width": 320,
+                  "height": 180
+                },
+                "high": {
+                  "url": "https://i.ytimg.com/vi/l2LPiC2eNiw/hqdefault.jpg",
+                  "width": 480,
+                  "height": 360
+                },
+                "standard": {
+                  "url": "https://i.ytimg.com/vi/l2LPiC2eNiw/sddefault.jpg",
+                  "width": 640,
+                  "height": 480
+                },
+                "maxres": {
+                  "url": "https://i.ytimg.com/vi/l2LPiC2eNiw/maxresdefault.jpg",
+                  "width": 1280,
+                  "height": 720
+                }
+              },
+              "channelTitle": "Rabbi Eliyahu Bari",
+              "playlistId": "PLCvEm7XJ2JVw",
+              "position": 3,
+              "resourceId": {
+                "kind": "youtube#video",
+                "videoId": "l2LPiC2eNiw"
+              },
+              "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+              "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
+            },
+            "contentDetails": {
+              "videoId": "l2LPiC2eNiw",
+              "videoPublishedAt": "2026-12-15T01:53:36Z"
+            },
+            "status": {
+              "privacyStatus": "public"
+            }
+          },
+          {
+            "kind": "youtube#playlistItem",
+            "etag": "1GSOFu4e5FP3QqA4nJL69jNxGuQ",
+            "id": "UExDdkVtN1hKMkpWdy4wOTA3OTZBNzVEMTUzOTMy",
+            "snippet": {
+              "publishedAt": "2026-12-16T21:34:04Z",
+              "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+              "title": "Почему Яаков не сказал фараону «всё хорошо»?",
+              "description": "Берешит 47:8–9 · ср. Рамбан, Хизкуни. Сравнение с врачом — рав Элиягу Бари",
+              "thumbnails": {
+                "default": {
+                  "url": "https://i.ytimg.com/vi/qXTUhnjOZGc/default.jpg",
+                  "width": 120,
+                  "height": 90
+                },
+                "medium": {
+                  "url": "https://i.ytimg.com/vi/qXTUhnjOZGc/mqdefault.jpg",
+                  "width": 320,
+                  "height": 180
+                },
+                "high": {
+                  "url": "https://i.ytimg.com/vi/qXTUhnjOZGc/hqdefault.jpg",
+                  "width": 480,
+                  "height": 360
+                },
+                "standard": {
+                  "url": "https://i.ytimg.com/vi/qXTUhnjOZGc/sddefault.jpg",
+                  "width": 640,
+                  "height": 480
+                },
+                "maxres": {
+                  "url": "https://i.ytimg.com/vi/qXTUhnjOZGc/maxresdefault.jpg",
+                  "width": 1280,
+                  "height": 720
+                }
+              },
+              "channelTitle": "Rabbi Eliyahu Bari",
+              "playlistId": "PLCvEm7XJ2JVw",
+              "position": 4,
+              "resourceId": {
+                "kind": "youtube#video",
+                "videoId": "qXTUhnjOZGc"
+              },
+              "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+              "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
+            },
+            "contentDetails": {
+              "videoId": "qXTUhnjOZGc",
+              "videoPublishedAt": "2026-12-15T22:51:16Z"
+            },
+            "status": {
+              "privacyStatus": "public"
+            }
+          },
+          {
+            "kind": "youtube#playlistItem",
+            "etag": "5ZmUFwDGeMrzZ0hbYCr_GmgIm1I",
+            "id": "UExDdkVtN1hKMkpWdy4xMkVGQjNCMUM1N0RFNEUx",
+            "snippet": {
+              "publishedAt": "2026-12-16T21:34:13Z",
+              "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+              "title": "Ваигаш: ответ Яакова",
+              "description": "Фараон спросил Яакова о возрасте. Почему Яаков рассказал и о том, какими были годы его жизни?\nБерешит 47:8–9 · пересказ своими словами\nОдин из ответов в полном уроке, с 11:58\nhttps://www.youtube.com/watch?v=2slBn6gBo_4&t=718s",
+              "thumbnails": {
+                "default": {
+                  "url": "https://i.ytimg.com/vi/bwPH73yRozU/default.jpg",
+                  "width": 120,
+                  "height": 90
+                },
+                "medium": {
+                  "url": "https://i.ytimg.com/vi/bwPH73yRozU/mqdefault.jpg",
+                  "width": 320,
+                  "height": 180
+                },
+                "high": {
+                  "url": "https://i.ytimg.com/vi/bwPH73yRozU/hqdefault.jpg",
+                  "width": 480,
+                  "height": 360
+                },
+                "standard": {
+                  "url": "https://i.ytimg.com/vi/bwPH73yRozU/sddefault.jpg",
+                  "width": 640,
+                  "height": 480
+                },
+                "maxres": {
+                  "url": "https://i.ytimg.com/vi/bwPH73yRozU/maxresdefault.jpg",
+                  "width": 1280,
+                  "height": 720
+                }
+              },
+              "channelTitle": "Rabbi Eliyahu Bari",
+              "playlistId": "PLCvEm7XJ2JVw",
+              "position": 5,
+              "resourceId": {
+                "kind": "youtube#video",
+                "videoId": "bwPH73yRozU"
+              },
+              "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+              "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
+            },
+            "contentDetails": {
+              "videoId": "bwPH73yRozU",
+              "videoPublishedAt": "2026-12-16T21:14:12Z"
+            },
+            "status": {
+              "privacyStatus": "public"
+            }
           }
         ],
         "pageInfo": {
-          "totalResults": 3,
+          "totalResults": 6,
           "resultsPerPage": 50
         }
       }
