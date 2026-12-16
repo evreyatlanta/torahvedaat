@@ -1,12 +1,66 @@
 [
   {
     "kind": "youtube#playlistItemListResponse",
-    "etag": "iA0FoYCWDymH8P_iFwrDYZj1OmA",
-    "nextPageToken": "EAAaHlBUOkNESWlFRVV6UVVKRk5FVTNRamRHTkRoRVJUTQ",
+    "etag": "LElKqpiuPlmFGEU4TtNG8zy6Dm0",
+    "nextPageToken": "EAAaHlBUOkNESWlFRFV6UlRkRk1VRTJPREpCTnpZMk1qQQ",
     "items": [
       {
         "kind": "youtube#playlistItem",
-        "etag": "WO1C1DGM1XKZV43cePYg5lZjjlY",
+        "etag": "L8mDl6kFE-aYA5tAQz4OSyZ2lY4",
+        "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLnFYVFVobmpPWkdj",
+        "snippet": {
+          "publishedAt": "2026-12-15T22:51:16Z",
+          "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+          "title": "Почему Яаков не сказал фараону «всё хорошо»?",
+          "description": "Берешит 47:8–9 · ср. Рамбан, Хизкуни. Сравнение с врачом — рав Элиягу Бари",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/qXTUhnjOZGc/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/qXTUhnjOZGc/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/qXTUhnjOZGc/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/qXTUhnjOZGc/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/qXTUhnjOZGc/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Rabbi Eliyahu Bari",
+          "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
+          "position": 0,
+          "resourceId": {
+            "kind": "youtube#video",
+            "videoId": "qXTUhnjOZGc"
+          },
+          "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+          "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
+        },
+        "contentDetails": {
+          "videoId": "qXTUhnjOZGc",
+          "videoPublishedAt": "2026-12-15T22:51:16Z"
+        },
+        "status": {
+          "privacyStatus": "public"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "DgiHITrSzMUJDwrs0fK8iiKMGhA",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLmwyTFBpQzJlTml3",
         "snippet": {
           "publishedAt": "2026-12-15T01:53:36Z",
@@ -42,7 +96,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 0,
+          "position": 1,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "l2LPiC2eNiw"
@@ -60,7 +114,7 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "mr26kAYIq7i5_HzPzgP6CLBCxYc",
+        "etag": "aj9r6-InngcfodgNBky7mq-YCJs",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLnBSd0JpYUhRcVYw",
         "snippet": {
           "publishedAt": "2026-12-11T02:33:33Z",
@@ -96,7 +150,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 1,
+          "position": 2,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "pRwBiaHQqV0"
@@ -114,7 +168,7 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "YpAn5MiiXE-3dLuUlFCD0DyMNUY",
+        "etag": "2Ajs1AAVjupw9kjFROHCdTNFOEY",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLnhCVzNyZlJhZkVJ",
         "snippet": {
           "publishedAt": "2026-12-11T02:29:24Z",
@@ -150,7 +204,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 2,
+          "position": 3,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "xBW3rfRafEI"
@@ -168,7 +222,7 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "munmdeZ1_pL560RRtVi9EIrlRNA",
+        "etag": "o2AHhL46GJyqngvXb7psvRBxECo",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLmdpZV9Eb0M3SVYw",
         "snippet": {
           "publishedAt": "2026-12-10T12:15:21Z",
@@ -204,7 +258,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 3,
+          "position": 4,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "gie_DoC7IV0"
@@ -222,7 +276,7 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "0Zv4jgdiU_-mDNqCvgbUlBfiFig",
+        "etag": "Ljrr_da_Y0luYibd6PgUNRTPtO0",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLjByem40U1MtSTMw",
         "snippet": {
           "publishedAt": "2026-12-10T12:00:00Z",
@@ -258,7 +312,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 4,
+          "position": 5,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "0rzn4SS-I30"
@@ -276,7 +330,7 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "VH5q-n61aMaE1J9h9mEkAwfYrhc",
+        "etag": "EHVMn9y07rK2gTIUqmDJSMGotC4",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLldGa2tJQzB6UDlj",
         "snippet": {
           "publishedAt": "2026-12-08T18:04:23Z",
@@ -312,7 +366,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 5,
+          "position": 6,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "WFkkIC0zP9c"
@@ -330,7 +384,7 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "YCLJYy_BmVSCAsD-7ABdi1wz5gI",
+        "etag": "_x5CwNvx_fESc7t5wItM8S5QbMs",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLjg2WW5lZXB2bFdR",
         "snippet": {
           "publishedAt": "2026-12-08T12:00:22Z",
@@ -366,7 +420,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 6,
+          "position": 7,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "86YneepvlWQ"
@@ -384,7 +438,7 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "jpbSbZlqxAFy7D6FH_tlo168oqg",
+        "etag": "fRNHk_shuA1RjIFw2JmiZD7KZfc",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLkp4cTByaDlCMjdn",
         "snippet": {
           "publishedAt": "2026-12-04T03:04:13Z",
@@ -420,7 +474,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 7,
+          "position": 8,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "Jxq0rh9B27g"
@@ -438,7 +492,7 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "KjT8njVGHduLj0LHm33U5ZbB9is",
+        "etag": "nm5Mihlz1WLY00mRJkpZ8s8z1VQ",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLjlRWUFqcXZheDZn",
         "snippet": {
           "publishedAt": "2026-12-04T02:59:00Z",
@@ -474,7 +528,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 8,
+          "position": 9,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "9QYAjqvax6g"
@@ -492,7 +546,7 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "dmf1JdBKnZwSBTw_gxWlPSrUZrQ",
+        "etag": "SYrMS7ukVo57RRgrZlevhDeP6l0",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLnpiclgwNnJjVW9r",
         "snippet": {
           "publishedAt": "2026-12-04T02:46:17Z",
@@ -528,7 +582,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 9,
+          "position": 10,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "zbrX06rcUok"
@@ -546,7 +600,7 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "6mKI9VMU6sW7MjmCoZ2pIZN1BWw",
+        "etag": "chHMX8PTjorUQOUcnzELiCMvbBw",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLk9iZXhrLWpGR3E0",
         "snippet": {
           "publishedAt": "2026-12-04T02:41:10Z",
@@ -582,7 +636,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 10,
+          "position": 11,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "Obexk-jFGq4"
@@ -600,7 +654,7 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "3nIQoLSk8Xkie3a7HLoAJSIFNu4",
+        "etag": "tc7ErpMfTxi2vBjYeso0wFs92O4",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLjl3M1NubjlqTVVV",
         "snippet": {
           "publishedAt": "2026-12-02T01:25:38Z",
@@ -636,7 +690,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 11,
+          "position": 12,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "9w3Snn9jMUU"
@@ -654,7 +708,7 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "_q0JzqVr9g-ab0Ok4IRlCxqCw3k",
+        "etag": "cg6F5FmXQEJT6eyuHxuWVCPBVAA",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLkJFdjdHR01pd3FN",
         "snippet": {
           "publishedAt": "2026-11-27T02:24:57Z",
@@ -695,7 +749,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 12,
+          "position": 13,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "BEv7GGMiwqM"
@@ -713,7 +767,7 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "SaufN44cUwGSZQ5kPLqzpkiANtI",
+        "etag": "u5synq15FVPTgPe4KjR-1eeO5gs",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLmYxbkhjbi1OaVNN",
         "snippet": {
           "publishedAt": "2026-11-27T02:18:42Z",
@@ -749,7 +803,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 13,
+          "position": 14,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "f1nHcn-NiSM"
@@ -767,7 +821,7 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "WzXs2YX-pLae-PTGop_GUEHG9DQ",
+        "etag": "PlUHmiRvyRxb_mia252dXTiUjho",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLjltdjA4TEVJMllv",
         "snippet": {
           "publishedAt": "2026-11-27T02:12:01Z",
@@ -803,7 +857,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 14,
+          "position": 15,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "9mv08LEI2Yo"
@@ -821,7 +875,7 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "Sz9o1bv7uCy6nFFE9q-7L7Ydy40",
+        "etag": "8tT2lzQF5LGaivw04hNBl3EdAn0",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLmZWcXZqSjR2dk93",
         "snippet": {
           "publishedAt": "2026-11-27T02:09:56Z",
@@ -862,7 +916,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 15,
+          "position": 16,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "fVqvjJ4vvOw"
@@ -880,7 +934,7 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "2w0gpLjJZoCBq89Yw_yn0EaNjEs",
+        "etag": "7Ou-A89fQAIVI0qF3bpG5TcRjxI",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLjViVlVKQk9XdVVF",
         "snippet": {
           "publishedAt": "2026-11-27T02:02:27Z",
@@ -916,7 +970,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 16,
+          "position": 17,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "5bVUJBOWuUE"
@@ -934,7 +988,7 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "bn_S2z1hx_ODcQtTJT4QlKNFBCA",
+        "etag": "GYrI3vpMRohRhDUlcGBehL7_NdE",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLmo5SS00WnlCS0p3",
         "snippet": {
           "publishedAt": "2026-11-26T01:40:17Z",
@@ -970,7 +1024,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 17,
+          "position": 18,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "j9I-4ZyBKJw"
@@ -988,7 +1042,7 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "4t9GZvQC2v_t7u6OawhJStDhIec",
+        "etag": "Th-Dtv_eaik9oZdoG5Mt9j9lGoI",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLnk5Qk1VSmt3aTEw",
         "snippet": {
           "publishedAt": "2026-11-25T01:26:31Z",
@@ -1024,7 +1078,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 18,
+          "position": 19,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "y9BMUJkwi10"
@@ -1042,7 +1096,7 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "-pYjB735BuzlVQ6mVH9mzEWZPtA",
+        "etag": "_kYx9tbJXVgDwFpwBspHdLBp8h8",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLmM3bGR2WVBhT0tr",
         "snippet": {
           "publishedAt": "2026-11-23T01:30:22Z",
@@ -1078,7 +1132,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 19,
+          "position": 20,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "c7ldvYPaOKk"
@@ -1096,7 +1150,7 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "ELlv5i3Rhye27lK-3etjKOAon4M",
+        "etag": "HvByJFTTPp4yIcEigRP4KPAyoPo",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLkpqblhtZTd4TTFV",
         "snippet": {
           "publishedAt": "2026-11-23T01:15:22Z",
@@ -1132,7 +1186,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 20,
+          "position": 21,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "JjnXme7xM1U"
@@ -1150,7 +1204,7 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "6tUVLZJq5YJsoWagLYtoW64HFIA",
+        "etag": "mOcWRh0URcf3eItbfGMJPpXct6g",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLkppSHRnV2JiWE5r",
         "snippet": {
           "publishedAt": "2026-11-20T03:08:49Z",
@@ -1186,7 +1240,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 21,
+          "position": 22,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "JiHtgWbbXNk"
@@ -1204,7 +1258,7 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "i7hEnkASqjWO4CpasHI7dkIRD3k",
+        "etag": "2SH0UC4rIZZZ1ZWvuLMEofwY_5w",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLlhhbFVoLXBWdm9z",
         "snippet": {
           "publishedAt": "2026-11-20T02:40:42Z",
@@ -1240,7 +1294,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 22,
+          "position": 23,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "XalUh-pVvos"
@@ -1258,7 +1312,7 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "Oh3UJjvjuq-DeQ7s5wL-gbYxtZY",
+        "etag": "Pksc_9VSr1Bd85DEHx0aT19pAB0",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLjliWFlBa2RkcVpn",
         "snippet": {
           "publishedAt": "2026-11-20T02:38:12Z",
@@ -1294,7 +1348,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 23,
+          "position": 24,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "9bXYAkddqZg"
@@ -1312,7 +1366,7 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "LDRZItLusVKbmouAEB1Z8gbMYx4",
+        "etag": "nKSvGWwKTcN3CXAnv-odIiYHLiU",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLjB4SnI4SzRZNElv",
         "snippet": {
           "publishedAt": "2026-11-20T02:36:11Z",
@@ -1348,7 +1402,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 24,
+          "position": 25,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "0xJr8K4Y4Io"
@@ -1366,7 +1420,7 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "R9PpmfC5nKZgvRDAFVPaQmXgAkY",
+        "etag": "UsKdbaSp0IConYdnXzF7ZEfqZd0",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLm1NZ05zanFnendF",
         "snippet": {
           "publishedAt": "2026-11-20T02:33:56Z",
@@ -1402,7 +1456,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 25,
+          "position": 26,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "mMgNsjqgzwE"
@@ -1420,7 +1474,7 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "MyK7MrDBODfjk5d_ip4dwFKQf40",
+        "etag": "nC6qcSNtNWvj1bxqWTno1aZC8zI",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLmk4TnNoRmd2YkM4",
         "snippet": {
           "publishedAt": "2026-11-18T01:46:57Z",
@@ -1456,7 +1510,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 26,
+          "position": 27,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "i8NshFgvbC8"
@@ -1474,7 +1528,7 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "9lm7GMAthwPhSVvqgrDFvNbp_V0",
+        "etag": "L1WGCKYr6OLm2gVebAjBS-qF3J8",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLmpSMVlzZExweUV3",
         "snippet": {
           "publishedAt": "2026-11-12T01:01:18Z",
@@ -1510,7 +1564,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 27,
+          "position": 28,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "jR1YsdLpyEw"
@@ -1528,7 +1582,7 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "c_l4Y4FcIDQUYzoxnkwSFVjLHOQ",
+        "etag": "LKX2enZz5l6LTVyX0oIRY7nxQLs",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLlNKM3BuVGVwaXow",
         "snippet": {
           "publishedAt": "2026-11-12T00:57:26Z",
@@ -1564,7 +1618,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 28,
+          "position": 29,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "SJ3pnTepiz0"
@@ -1582,7 +1636,7 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "tW0cstgMRUq61mJpUPQlLB0cPmg",
+        "etag": "-H5ormrWvXNW0iBr46A-p68itBs",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLk80NnFQcEEyZW9F",
         "snippet": {
           "publishedAt": "2026-11-12T00:55:34Z",
@@ -1618,7 +1672,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 29,
+          "position": 30,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "O46qPpA2eoE"
@@ -1636,7 +1690,7 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "SW_ByefsrTyuwj7Z-Ff2WLCln9c",
+        "etag": "OAzuELMpJT5P8t2yZV06j86tMVI",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLi1NeVVRMFMwX2dz",
         "snippet": {
           "publishedAt": "2026-11-12T00:54:20Z",
@@ -1672,7 +1726,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 30,
+          "position": 31,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "-MyUQ0S0_gs"
@@ -1690,7 +1744,7 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "l0XT98m9xWagv6xksZKuWiEgbZw",
+        "etag": "kWTcTVYsZLnEdsekOfDUczyTWSw",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLmZfNGNsTjFDT3Jz",
         "snippet": {
           "publishedAt": "2026-11-12T00:50:40Z",
@@ -1726,7 +1780,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 31,
+          "position": 32,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "f_4clN1COrs"
@@ -1744,7 +1798,7 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "4h_GpSKkDMFL6bL9eAANHdXFSyE",
+        "etag": "i72D3Dcx-NQLBmVsXjqxLyvcxGI",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLi1aVHZzTHVOanpr",
         "snippet": {
           "publishedAt": "2026-11-11T01:40:35Z",
@@ -1780,7 +1834,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 32,
+          "position": 33,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "-ZTvsLuNjzk"
@@ -1798,7 +1852,7 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "hI8ryW5CPhZfBV23kr88B9B9Emc",
+        "etag": "r0TinIDfHfwqr_lXKutNQp4UXkE",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLng1bDhYRFp0R2Zr",
         "snippet": {
           "publishedAt": "2026-11-06T02:33:10Z",
@@ -1834,7 +1888,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 33,
+          "position": 34,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "x5l8XDZtGfk"
@@ -1852,7 +1906,7 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "WmVUD1QgVLkQhcanW7rej6a0gck",
+        "etag": "TfFeM8eE1j6GTQvh6PVMXC2GkZs",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLk9Ba2VDT1dWc2F3",
         "snippet": {
           "publishedAt": "2026-11-06T02:31:02Z",
@@ -1888,7 +1942,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 34,
+          "position": 35,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "OAkeCOWVsaw"
@@ -1906,7 +1960,7 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "TrcDbqIDjRbjGnjJieJCRfEh5DU",
+        "etag": "6e8IL2WGHkutwNElz1jcrfb1Siw",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLnFpTEFwRWR5dDZ3",
         "snippet": {
           "publishedAt": "2026-11-06T02:28:59Z",
@@ -1942,7 +1996,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 35,
+          "position": 36,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "qiLApEdyt6w"
@@ -1960,7 +2014,7 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "zpz_T7F2_mFRGbPVzXLW80zI30A",
+        "etag": "kr4cXhOFnBTKVOk8Mp5GlUk3iOI",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLlQ0OXhKa1pDNEhF",
         "snippet": {
           "publishedAt": "2026-11-06T02:25:45Z",
@@ -1996,7 +2050,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 36,
+          "position": 37,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "T49xJkZC4HE"
@@ -2014,7 +2068,7 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "L50pJfv1qMMszLKMjkqs9LXF23I",
+        "etag": "5iOfhgqtoVFJbijvOeM70SmWjT4",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLlA1SFpYWFFteXE0",
         "snippet": {
           "publishedAt": "2026-11-06T02:23:38Z",
@@ -2050,7 +2104,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 37,
+          "position": 38,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "P5HZXXQmyq4"
@@ -2068,7 +2122,7 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "6hTH0Zhw4vmgLTuVEvKltgjL22A",
+        "etag": "FJe_vXgqiLS73TQCVKmSMOewin0",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLlpkTEZDZ2xUa1B3",
         "snippet": {
           "publishedAt": "2026-11-05T01:14:13Z",
@@ -2104,7 +2158,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 38,
+          "position": 39,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "ZdLFCglTkPw"
@@ -2122,7 +2176,7 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "GZU4vyDXkZAmzQuprRWSwTr07R8",
+        "etag": "dCipfiqyx_4ji3qqWe5l8WVtxLA",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLmQ1UFNsV1h6ZWpZ",
         "snippet": {
           "publishedAt": "2026-11-04T01:28:38Z",
@@ -2158,7 +2212,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 39,
+          "position": 40,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "d5PSlWXzejY"
@@ -2176,7 +2230,7 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "zYJuwICuxKTjZeSTZdcI_ybGj2o",
+        "etag": "L5nhpWWkT-70YNp7wk6yI9aTyHA",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLk9vc2x2UWJZaG9V",
         "snippet": {
           "publishedAt": "2026-10-22T11:20:25Z",
@@ -2212,7 +2266,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 40,
+          "position": 41,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "OoslvQbYhoU"
@@ -2230,7 +2284,7 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "kriRj5UvstwUGlXuebIsjkwn3Wc",
+        "etag": "GosqIEUIPG4pErmPNtEmphuG0Go",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLk9VMWFockl2aEY4",
         "snippet": {
           "publishedAt": "2026-10-22T11:15:17Z",
@@ -2266,7 +2320,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 41,
+          "position": 42,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "OU1ahrIvhF8"
@@ -2284,7 +2338,7 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "eCbv2AFL6Wyhhpl-KqXu_bOpqbE",
+        "etag": "41vB5-1OcFlOlWjTnLp6W_LBZgA",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLnYzU3pjbTJGVnJB",
         "snippet": {
           "publishedAt": "2026-10-22T11:10:16Z",
@@ -2320,7 +2374,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 42,
+          "position": 43,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "v3Szcm2FVrA"
@@ -2338,7 +2392,7 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "kJ3CH1GiKe-PVizYvvWEUEB0Cac",
+        "etag": "OGhJ01cEKf71JuY1IkKfNxQL0I8",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLjdYMXVPQTE2QXVz",
         "snippet": {
           "publishedAt": "2026-10-22T11:05:26Z",
@@ -2374,7 +2428,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 43,
+          "position": 44,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "7X1uOA16Aus"
@@ -2392,7 +2446,7 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "ww29Auq6FOjnDwGHlW872j5xjUc",
+        "etag": "TYHbgCIgA6o_nsQ5LiVL1BrJm-c",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLkUyYURDNGhNbjRJ",
         "snippet": {
           "publishedAt": "2026-10-22T11:00:02Z",
@@ -2428,7 +2482,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 44,
+          "position": 45,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "E2aDC4hMn4I"
@@ -2446,7 +2500,7 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "V_dKYLzX3dnuzrOijmgM9sM7YsM",
+        "etag": "tGUy5OfkLmeAUvV_lq9-tTsLqS0",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLkRxS3g2YzRabTc0",
         "snippet": {
           "publishedAt": "2026-10-16T02:02:55Z",
@@ -2482,7 +2536,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 45,
+          "position": 46,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "DqKx6c4Zm74"
@@ -2500,7 +2554,7 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "RwbEEIQQmdPC0aDaqQEeILYlSB0",
+        "etag": "a8QyjouYMSrnadDNLHppyQDrY3I",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLmUzZl9XQlZwWGdF",
         "snippet": {
           "publishedAt": "2026-10-16T02:00:59Z",
@@ -2536,7 +2590,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 46,
+          "position": 47,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "e3f_WBVpXgE"
@@ -2554,7 +2608,7 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "hIUstcBoSwm-if3enht7qLBFv_o",
+        "etag": "c62NrafRxGp7F-qLzcqqx9OoIWs",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLndZWG56c2FLLUVN",
         "snippet": {
           "publishedAt": "2026-10-16T01:58:37Z",
@@ -2590,7 +2644,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 47,
+          "position": 48,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "wYXnzsaK-EM"
@@ -2608,7 +2662,7 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "4u2CEgAVgo27Djt4kWwUZNuJJvU",
+        "etag": "hbjeldA_xe-BUgCGftnxr0AJ5MY",
         "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLl9iUXpJdktEc2ZZ",
         "snippet": {
           "publishedAt": "2026-10-16T01:55:11Z",
@@ -2644,7 +2698,7 @@
           },
           "channelTitle": "Rabbi Eliyahu Bari",
           "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 48,
+          "position": 49,
           "resourceId": {
             "kind": "youtube#video",
             "videoId": "_bQzIvKDsfY"
@@ -2659,64 +2713,10 @@
         "status": {
           "privacyStatus": "public"
         }
-      },
-      {
-        "kind": "youtube#playlistItem",
-        "etag": "RigfHJZCONXz9ELjEsGaNf1ZYX4",
-        "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLnFGMURIQWNiczUw",
-        "snippet": {
-          "publishedAt": "2026-10-16T01:51:53Z",
-          "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
-          "title": "Зоар 1/5 | Жизнь в Эдене: что изменилось после греха Адама? | Рав Элиягу Бари",
-          "description": "Какой могла быть человеческая жизнь, если бы Адам сохранил связь с Ган Эденом? Почему Зоар говорит о неугасающем свете луны и сравнивает возможности человека с ангелами?\n\nРав Элиягу Бари начинает серию из пяти уроков по главе Ноах книги Зоар. Читаем начало параграфа 35 по фразам и разбираем связь между источником жизни, её непрерывностью, светом и мудростью. Зоар описывает возможность, которая открывалась бы перед потомством Адама при сохранении его первоначального состояния.\n\nВ этом уроке:\n• Ган Эден и духовный источник человеческой жизни\n• Свет луны и пояснение Сулама о Малхут\n• Поколения, которые могли бы существовать непрерывно\n• Свет, сияние и мудрость в сравнении человека с ангелами\n\nСерия «От Адама до Ноаха: новое начало человечества». Урок 1 из 5. Язык: русский.\n\nИсточник: Зоар, Ноах, глава 6. §35, от начала до слов о свете, сиянии и мудрости; печатная страница 286.\n\nЧитаем арамейский текст по фразам с переводом. Пояснения Сулама Бааль Сулама и объяснение преподавателя рассматриваются отдельно.\n\n#Зоар #Ноах #РавЭлиягуБари\n\nTorah lessons • Уроки Торы\nEnglish\nWhatsApp: https://whatsapp.com/channel/0029VbEVwa66xCSLX9N7Ra0b\nTelegram: https://t.me/RabbiEliyahuBari\nРусский\nWhatsApp: https://whatsapp.com/channel/0029VbEgEYDDuMRf7ERqmu2b\nTelegram: https://t.me/RabbiEliyahuBariRU",
-          "thumbnails": {
-            "default": {
-              "url": "https://i.ytimg.com/vi/qF1DHAcbs50/default.jpg",
-              "width": 120,
-              "height": 90
-            },
-            "medium": {
-              "url": "https://i.ytimg.com/vi/qF1DHAcbs50/mqdefault.jpg",
-              "width": 320,
-              "height": 180
-            },
-            "high": {
-              "url": "https://i.ytimg.com/vi/qF1DHAcbs50/hqdefault.jpg",
-              "width": 480,
-              "height": 360
-            },
-            "standard": {
-              "url": "https://i.ytimg.com/vi/qF1DHAcbs50/sddefault.jpg",
-              "width": 640,
-              "height": 480
-            },
-            "maxres": {
-              "url": "https://i.ytimg.com/vi/qF1DHAcbs50/maxresdefault.jpg",
-              "width": 1280,
-              "height": 720
-            }
-          },
-          "channelTitle": "Rabbi Eliyahu Bari",
-          "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
-          "position": 49,
-          "resourceId": {
-            "kind": "youtube#video",
-            "videoId": "qF1DHAcbs50"
-          },
-          "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
-          "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
-        },
-        "contentDetails": {
-          "videoId": "qF1DHAcbs50",
-          "videoPublishedAt": "2026-10-16T01:51:53Z"
-        },
-        "status": {
-          "privacyStatus": "public"
-        }
       }
     ],
     "pageInfo": {
-      "totalResults": 390,
+      "totalResults": 391,
       "resultsPerPage": 50
     }
   }

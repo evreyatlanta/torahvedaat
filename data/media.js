@@ -18,6 +18,23 @@
       "sort": 1000000
     },
     {
+      "id": "qXTUhnjOZGc",
+      "type": "video",
+      "source": "youtube",
+      "title": "Почему Яаков не сказал фараону «всё хорошо»?",
+      "url": "https://www.youtube.com/watch?v=qXTUhnjOZGc",
+      "description": [
+        "Берешит 47:8–9 · ср. Рамбан, Хизкуни. Сравнение с врачом — рав Элиягу Бари"
+      ],
+      "tags": [
+        "torah",
+        "rbari"
+      ],
+      "thumbnailUrl": "https://i.ytimg.com/vi/qXTUhnjOZGc/hqdefault.jpg",
+      "date": "2026-12-15T22:51:16Z",
+      "sort": 1000000
+    },
+    {
       "id": "xBW3rfRafEI",
       "type": "video",
       "source": "youtube",
@@ -33506,7 +33523,7 @@
     },
     {
       "tag": "rbari",
-      "count": 390
+      "count": 391
     },
     {
       "tag": "rkrelin",
@@ -33522,7 +33539,7 @@
     },
     {
       "tag": "torah",
-      "count": 1565
+      "count": 1566
     },
     {
       "tag": "toravedaat",

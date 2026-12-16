@@ -1,6 +1,60 @@
 [
   {
     "kind": "youtube#playlistItem",
+    "etag": "L8mDl6kFE-aYA5tAQz4OSyZ2lY4",
+    "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLnFYVFVobmpPWkdj",
+    "snippet": {
+      "publishedAt": "2026-12-15T22:51:16Z",
+      "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+      "title": "Почему Яаков не сказал фараону «всё хорошо»?",
+      "description": "Берешит 47:8–9 · ср. Рамбан, Хизкуни. Сравнение с врачом — рав Элиягу Бари",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/qXTUhnjOZGc/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/qXTUhnjOZGc/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/qXTUhnjOZGc/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/qXTUhnjOZGc/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/qXTUhnjOZGc/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Rabbi Eliyahu Bari",
+      "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
+      "position": 0,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "qXTUhnjOZGc"
+      },
+      "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+      "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
+    },
+    "contentDetails": {
+      "videoId": "qXTUhnjOZGc",
+      "videoPublishedAt": "2026-12-15T22:51:16Z"
+    },
+    "status": {
+      "privacyStatus": "public"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
     "etag": "WO1C1DGM1XKZV43cePYg5lZjjlY",
     "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLmwyTFBpQzJlTml3",
     "snippet": {
