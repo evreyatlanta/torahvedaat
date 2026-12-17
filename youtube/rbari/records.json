@@ -1,6 +1,168 @@
 [
   {
     "kind": "youtube#playlistItem",
+    "etag": "66Ah9RUsdX50Q0zSuOVlHhOpToY",
+    "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLkFMbUw4MEJaZlNZ",
+    "snippet": {
+      "publishedAt": "2026-12-17T04:58:34Z",
+      "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+      "title": "A missed appointment is a fact | Rabbi Eliyahu Bari",
+      "description": "Rabbi Eliyahu Bari offers a practical application in his Zohar Miketz lesson: distinguish a mistake from a sweeping judgment about a person, and find a responsible next step. This is the Rabbi’s application, not a quotation from the Zohar.\n\nWatch the full original lesson\nhttps://www.youtube.com/watch?v=gie_DoC7IV0",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/ALmL80BZfSY/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/ALmL80BZfSY/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/ALmL80BZfSY/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/ALmL80BZfSY/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/ALmL80BZfSY/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Rabbi Eliyahu Bari",
+      "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
+      "position": 0,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "ALmL80BZfSY"
+      },
+      "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+      "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
+    },
+    "contentDetails": {
+      "videoId": "ALmL80BZfSY",
+      "videoPublishedAt": "2026-12-17T04:58:34Z"
+    },
+    "status": {
+      "privacyStatus": "public"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
+    "etag": "MQAvmjrl-ZmQ92-vLkG2-SnWMz4",
+    "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLnRDSERxOXM4VUl3",
+    "snippet": {
+      "publishedAt": "2026-12-17T04:11:33Z",
+      "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+      "title": "Life is bigger than one unanswered question | Rabbi Eliyahu Bari",
+      "description": "A camera excerpt from Rabbi Eliyahu Bari’s Zohar Miketz lesson. The distinct parts of the tree and Torah learners at its trunk are discussed from the Zohar, the explanation of the trunk holding the whole is attributed to Baal HaSulam, and the example about waiting and work is the Rabbi’s application.\n\nWatch the full original lesson\nhttps://www.youtube.com/watch?v=0rzn4SS-I30",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/tCHDq9s8UIw/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/tCHDq9s8UIw/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/tCHDq9s8UIw/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/tCHDq9s8UIw/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/tCHDq9s8UIw/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Rabbi Eliyahu Bari",
+      "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
+      "position": 1,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "tCHDq9s8UIw"
+      },
+      "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+      "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
+    },
+    "contentDetails": {
+      "videoId": "tCHDq9s8UIw",
+      "videoPublishedAt": "2026-12-17T04:11:33Z"
+    },
+    "status": {
+      "privacyStatus": "public"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
+    "etag": "rRyJ5IWnRE00vplhzd-UINexuRY",
+    "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLk1lQUtQbzhUX01n",
+    "snippet": {
+      "publishedAt": "2026-12-17T03:53:50Z",
+      "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+      "title": "The Hanukkah flame needs a physical home | Rabbi Eliyahu Bari",
+      "description": "Rabbi Eliyahu Bari discusses the Zohar image of the dark base supporting the white flame, then offers his own practical application to ordinary life. The fireworks comparison and application to our homes are the Rabbi’s explanation.\n\nWatch the full original lesson\nhttps://www.youtube.com/watch?v=WFkkIC0zP9c",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/MeAKPo8T_Mg/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/MeAKPo8T_Mg/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/MeAKPo8T_Mg/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/MeAKPo8T_Mg/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/MeAKPo8T_Mg/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Rabbi Eliyahu Bari",
+      "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
+      "position": 2,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "MeAKPo8T_Mg"
+      },
+      "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+      "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
+    },
+    "contentDetails": {
+      "videoId": "MeAKPo8T_Mg",
+      "videoPublishedAt": "2026-12-17T03:53:50Z"
+    },
+    "status": {
+      "privacyStatus": "public"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
     "etag": "RNFxeeKWZXjnay1S4q5hcxVtutg",
     "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLmJ3UEg3M3lSb3pV",
     "snippet": {

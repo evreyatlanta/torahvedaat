@@ -1,6 +1,89 @@
 {
   "items": [
     {
+      "id": "VeNEPz1mZdI",
+      "type": "video",
+      "source": "youtube",
+      "title": "Книга Двенадцати. Урок 97. Книга Пророка Зехарии: \"ТРИ ПАСТУХА ЗА ОДИН МЕСЯЦ\".",
+      "url": "https://www.youtube.com/watch?v=VeNEPz1mZdI",
+      "description": [],
+      "tags": [
+        "torah",
+        "rzelman",
+        "toravedaat"
+      ],
+      "thumbnailUrl": "https://i.ytimg.com/vi/VeNEPz1mZdI/hqdefault.jpg",
+      "date": "2026-12-17T04:16:49Z",
+      "sort": 1000000
+    },
+    {
+      "id": "Jv5vUKQr_KI",
+      "type": "video",
+      "source": "youtube",
+      "title": "Комментарии для Субботнего Стола - глава \"ВАЙИГАШ\"",
+      "url": "https://www.youtube.com/watch?v=Jv5vUKQr_KI",
+      "description": [],
+      "tags": [
+        "torah",
+        "rzelman",
+        "toravedaat"
+      ],
+      "thumbnailUrl": "https://i.ytimg.com/vi/Jv5vUKQr_KI/hqdefault.jpg",
+      "date": "2026-12-17T04:10:49Z",
+      "sort": 1000000
+    },
+    {
+      "id": "ALmL80BZfSY",
+      "type": "video",
+      "source": "youtube",
+      "title": "A missed appointment is a fact | Rabbi Eliyahu Bari",
+      "url": "https://www.youtube.com/watch?v=ALmL80BZfSY",
+      "description": [
+        "Rabbi Eliyahu Bari offers a practical application in his Zohar Miketz lesson: distinguish a mistake from a sweeping judgment about a person, and find a responsible next step. This is the Rabbi’s application, not a quotation from the Zohar.\n\nWatch the full original lesson\nhttps://www.youtube.com/watch?v=gie_DoC7IV0"
+      ],
+      "tags": [
+        "torah",
+        "rbari"
+      ],
+      "thumbnailUrl": "https://i.ytimg.com/vi/ALmL80BZfSY/hqdefault.jpg",
+      "date": "2026-12-17T04:58:34Z",
+      "sort": 1000000
+    },
+    {
+      "id": "tCHDq9s8UIw",
+      "type": "video",
+      "source": "youtube",
+      "title": "Life is bigger than one unanswered question | Rabbi Eliyahu Bari",
+      "url": "https://www.youtube.com/watch?v=tCHDq9s8UIw",
+      "description": [
+        "A camera excerpt from Rabbi Eliyahu Bari’s Zohar Miketz lesson. The distinct parts of the tree and Torah learners at its trunk are discussed from the Zohar, the explanation of the trunk holding the whole is attributed to Baal HaSulam, and the example about waiting and work is the Rabbi’s application.\n\nWatch the full original lesson\nhttps://www.youtube.com/watch?v=0rzn4SS-I30"
+      ],
+      "tags": [
+        "torah",
+        "rbari"
+      ],
+      "thumbnailUrl": "https://i.ytimg.com/vi/tCHDq9s8UIw/hqdefault.jpg",
+      "date": "2026-12-17T04:11:33Z",
+      "sort": 1000000
+    },
+    {
+      "id": "MeAKPo8T_Mg",
+      "type": "video",
+      "source": "youtube",
+      "title": "The Hanukkah flame needs a physical home | Rabbi Eliyahu Bari",
+      "url": "https://www.youtube.com/watch?v=MeAKPo8T_Mg",
+      "description": [
+        "Rabbi Eliyahu Bari discusses the Zohar image of the dark base supporting the white flame, then offers his own practical application to ordinary life. The fireworks comparison and application to our homes are the Rabbi’s explanation.\n\nWatch the full original lesson\nhttps://www.youtube.com/watch?v=WFkkIC0zP9c"
+      ],
+      "tags": [
+        "torah",
+        "rbari"
+      ],
+      "thumbnailUrl": "https://i.ytimg.com/vi/MeAKPo8T_Mg/hqdefault.jpg",
+      "date": "2026-12-17T03:53:50Z",
+      "sort": 1000000
+    },
+    {
       "id": "bwPH73yRozU",
       "type": "video",
       "source": "youtube",
@@ -33458,11 +33541,11 @@
     },
     {
       "id": "PLW28qGxPmmbq4BmGgo058rN-vEuRqmYgR",
-      "count": 96
+      "count": 97
     },
     {
       "id": "neviim",
-      "count": 645
+      "count": 646
     },
     {
       "id": "PLW28qGxPmmbrr-UywCdrG_zLCPWnUYk_1",
@@ -33490,7 +33573,7 @@
     },
     {
       "id": "PLW28qGxPmmbrZElca1SzLDg-AwqPCNxVh",
-      "count": 44
+      "count": 45
     },
     {
       "id": "PLW28qGxPmmbrkawdHttZ2Q4lWNRJnY9zZ",
@@ -33502,7 +33585,7 @@
     },
     {
       "id": "parsha",
-      "count": 91
+      "count": 92
     },
     {
       "id": "PLW28qGxPmmbrr8UGiTTllSVvpOjcwZq-3",
@@ -33518,7 +33601,7 @@
     },
     {
       "id": "rzelman",
-      "count": 1171
+      "count": 1173
     },
     {
       "id": "PLW28qGxPmmbqZ-8rbQJ_u4dgaXKe6Se0E",
@@ -33540,7 +33623,7 @@
     },
     {
       "tag": "rbari",
-      "count": 392
+      "count": 395
     },
     {
       "tag": "rkrelin",
@@ -33548,7 +33631,7 @@
     },
     {
       "tag": "rzelman",
-      "count": 1171
+      "count": 1173
     },
     {
       "tag": "show",
@@ -33556,11 +33639,11 @@
     },
     {
       "tag": "torah",
-      "count": 1567
+      "count": 1572
     },
     {
       "tag": "toravedaat",
-      "count": 1635
+      "count": 1637
     }
   ]
 }
