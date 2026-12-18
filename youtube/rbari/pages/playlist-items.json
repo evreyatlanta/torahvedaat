@@ -4998,7 +4998,7 @@
     "pages": [
       {
         "kind": "youtube#playlistItemListResponse",
-        "etag": "T1KgtP6Z6K4HBKZMuBK4wk1rBqI",
+        "etag": "2yWqkfEXanHWIB1xHnusZ7TG_Ds",
         "items": [
           {
             "kind": "youtube#playlistItem",
@@ -5313,10 +5313,128 @@
             "status": {
               "privacyStatus": "public"
             }
+          },
+          {
+            "kind": "youtube#playlistItem",
+            "etag": "ZSqN9A0qBXdwPpoo9tfySvNRuRo",
+            "id": "UExDdkVtN1hKMkpWdy41MzJCQjBCNDIyRkJDN0VD",
+            "snippet": {
+              "publishedAt": "2026-12-18T02:19:02Z",
+              "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+              "title": "Зоар, Ваигаш: когда братья снова смогли заговорить | Рав Элиягу Бари",
+              "description": "Почему Йосеф плачет, а братья в ответ начинают с ним говорить? В драше на главу Ваигаш Рав Элиягу Бари обращается к моменту встречи, который Тора описывает после объятий Йосефа и Биньямина. Зоар связывает слёзы Йосефа с разрушением двух Храмов и рассеянием колен. Комментарий Бааля аСулам помогает понять, что открылось Йосефу и чего остальные братья не увидели.\n\nПосле Авдалы сын помогает отцу убрать тарелки. Они говорят только о дороге домой. Можно ли услышать в этом простом разговоре начало примирения? Рассказ о семье и вопросы для обсуждения за Шаббатним столом сопровождают разбор источника.\n\nИсточники: Берешит 45:3, 14–15; Зоар, Ваигаш, глава 9, §§95–96 с отсылкой к §88; комментарий аСулам к этим абзацам.",
+              "thumbnails": {
+                "default": {
+                  "url": "https://i.ytimg.com/vi/6zqkaMM5q6o/default.jpg",
+                  "width": 120,
+                  "height": 90
+                },
+                "medium": {
+                  "url": "https://i.ytimg.com/vi/6zqkaMM5q6o/mqdefault.jpg",
+                  "width": 320,
+                  "height": 180
+                },
+                "high": {
+                  "url": "https://i.ytimg.com/vi/6zqkaMM5q6o/hqdefault.jpg",
+                  "width": 480,
+                  "height": 360
+                },
+                "standard": {
+                  "url": "https://i.ytimg.com/vi/6zqkaMM5q6o/sddefault.jpg",
+                  "width": 640,
+                  "height": 480
+                },
+                "maxres": {
+                  "url": "https://i.ytimg.com/vi/6zqkaMM5q6o/maxresdefault.jpg",
+                  "width": 1280,
+                  "height": 720
+                },
+                "fhd": {
+                  "url": "https://i.ytimg.com/vi/6zqkaMM5q6o/fhddefault.jpg",
+                  "width": 1920,
+                  "height": 1080
+                }
+              },
+              "channelTitle": "Rabbi Eliyahu Bari",
+              "playlistId": "PLCvEm7XJ2JVw",
+              "position": 6,
+              "resourceId": {
+                "kind": "youtube#video",
+                "videoId": "6zqkaMM5q6o"
+              },
+              "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+              "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
+            },
+            "contentDetails": {
+              "videoId": "6zqkaMM5q6o",
+              "videoPublishedAt": "2026-12-18T02:20:32Z"
+            },
+            "status": {
+              "privacyStatus": "public"
+            }
+          },
+          {
+            "kind": "youtube#playlistItem",
+            "etag": "P2E_WTdpQfbVOcuF9ynfjwty0X4",
+            "id": "UExDdkVtN1hKMkpWdy5DQUNERDQ2NkIzRUQxNTY1",
+            "snippet": {
+              "publishedAt": "2026-12-18T03:46:14Z",
+              "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+              "title": "Зоар Ваигаш: красота и место для благословения | Рав Элиягу Бари",
+              "description": "Что делает субботний стол местом, за которым человеку рады? В полной сводной драше по Зоару Ваигаш, глава 4, §§32–33, Рав Элиягу Бари рассматривает связь красоты, радости и благословения.\n\nРабби Абба начинает со стиха Теилим 48:3 о Ционе — радости всей земли и городе великого Царя. Отсюда отрывок ведёт к Йосефу-праведнику, Мишкану Шило, Иерусалиму и приготовленному месту, обращённому к источнику благословения. Пояснения «Сулам» помогают различить духовные соответствия и земные образы.\n\nВ уроке оригиналы цитат сопровождаются полным переводом. Слова Зоара, пояснения «Сулам» и наши жизненные примеры разделены. Подготовка стола и внимание к гостю служат практическим применением; красивой обстановке не приписывается автоматическая духовная сила.\n\nГлавный вопрос для нас: как использовать то, что нам доверено, чтобы полученное добро стало поддержкой для другого человека?\n\nИсточник: Зоар Ваигаш, глава 4, §§32–33, предоставленные печатные страницы 292–293. Самостоятельная сводная драша; пять отдельных построчных уроков сохранены в той же серии.",
+              "thumbnails": {
+                "default": {
+                  "url": "https://i.ytimg.com/vi/m3z3X9QQxHc/default.jpg",
+                  "width": 120,
+                  "height": 90
+                },
+                "medium": {
+                  "url": "https://i.ytimg.com/vi/m3z3X9QQxHc/mqdefault.jpg",
+                  "width": 320,
+                  "height": 180
+                },
+                "high": {
+                  "url": "https://i.ytimg.com/vi/m3z3X9QQxHc/hqdefault.jpg",
+                  "width": 480,
+                  "height": 360
+                },
+                "standard": {
+                  "url": "https://i.ytimg.com/vi/m3z3X9QQxHc/sddefault.jpg",
+                  "width": 640,
+                  "height": 480
+                },
+                "maxres": {
+                  "url": "https://i.ytimg.com/vi/m3z3X9QQxHc/maxresdefault.jpg",
+                  "width": 1280,
+                  "height": 720
+                },
+                "fhd": {
+                  "url": "https://i.ytimg.com/vi/m3z3X9QQxHc/fhddefault.jpg",
+                  "width": 1920,
+                  "height": 1080
+                }
+              },
+              "channelTitle": "Rabbi Eliyahu Bari",
+              "playlistId": "PLCvEm7XJ2JVw",
+              "position": 7,
+              "resourceId": {
+                "kind": "youtube#video",
+                "videoId": "m3z3X9QQxHc"
+              },
+              "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+              "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
+            },
+            "contentDetails": {
+              "videoId": "m3z3X9QQxHc",
+              "videoPublishedAt": "2026-12-18T03:47:15Z"
+            },
+            "status": {
+              "privacyStatus": "public"
+            }
           }
         ],
         "pageInfo": {
-          "totalResults": 6,
+          "totalResults": 8,
           "resultsPerPage": 50
         }
       }
@@ -18493,7 +18611,7 @@
     "pages": [
       {
         "kind": "youtube#playlistItemListResponse",
-        "etag": "e6lIurH4x0s9VK-ggYmmxFjIKnA",
+        "etag": "uZt07-Z-OhTq9g1_7-IThN9x5v4",
         "nextPageToken": "EAAaHlBUOkNESWlFREpDTmtWR1FURkNNVVk0T1RkRlFVTQ",
         "items": [
           {
@@ -21228,13 +21346,13 @@
           }
         ],
         "pageInfo": {
-          "totalResults": 122,
+          "totalResults": 124,
           "resultsPerPage": 50
         }
       },
       {
         "kind": "youtube#playlistItemListResponse",
-        "etag": "0aJ0wUiz_2JllvYime8tmhV76AM",
+        "etag": "FnF4rVbEXs_42b-d6c3Lbx1mw3c",
         "nextPageToken": "EAAaHlBUOkNHUWlFRGM0TURZd05VSkROamxETmtNeU5UQQ",
         "prevPageToken": "EAEaHlBUOkNESWlFREpDTmtWR1FURkNNVVk0T1RkRlFVTQ",
         "items": [
@@ -23916,13 +24034,13 @@
           }
         ],
         "pageInfo": {
-          "totalResults": 122,
+          "totalResults": 124,
           "resultsPerPage": 50
         }
       },
       {
         "kind": "youtube#playlistItemListResponse",
-        "etag": "oSAKRxExVicxbU7EB6S3h_LOv4o",
+        "etag": "XHwKfXVXq0mWz3DoiZ0Ip3KureU",
         "prevPageToken": "EAEaHlBUOkNHUWlFRGM0TURZd05VSkROamxETmtNeU5UQQ",
         "items": [
           {
@@ -25117,10 +25235,128 @@
             "status": {
               "privacyStatus": "public"
             }
+          },
+          {
+            "kind": "youtube#playlistItem",
+            "etag": "YGWN0RaYKm8rjkoY6PIi-C8H8YE",
+            "id": "UExFcFhSVGNrdzZndy41MzJFNEYxODEyNzA0QUUx",
+            "snippet": {
+              "publishedAt": "2026-12-18T02:19:41Z",
+              "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+              "title": "Зоар, Ваигаш: когда братья снова смогли заговорить | Рав Элиягу Бари",
+              "description": "Почему Йосеф плачет, а братья в ответ начинают с ним говорить? В драше на главу Ваигаш Рав Элиягу Бари обращается к моменту встречи, который Тора описывает после объятий Йосефа и Биньямина. Зоар связывает слёзы Йосефа с разрушением двух Храмов и рассеянием колен. Комментарий Бааля аСулам помогает понять, что открылось Йосефу и чего остальные братья не увидели.\n\nПосле Авдалы сын помогает отцу убрать тарелки. Они говорят только о дороге домой. Можно ли услышать в этом простом разговоре начало примирения? Рассказ о семье и вопросы для обсуждения за Шаббатним столом сопровождают разбор источника.\n\nИсточники: Берешит 45:3, 14–15; Зоар, Ваигаш, глава 9, §§95–96 с отсылкой к §88; комментарий аСулам к этим абзацам.",
+              "thumbnails": {
+                "default": {
+                  "url": "https://i.ytimg.com/vi/6zqkaMM5q6o/default.jpg",
+                  "width": 120,
+                  "height": 90
+                },
+                "medium": {
+                  "url": "https://i.ytimg.com/vi/6zqkaMM5q6o/mqdefault.jpg",
+                  "width": 320,
+                  "height": 180
+                },
+                "high": {
+                  "url": "https://i.ytimg.com/vi/6zqkaMM5q6o/hqdefault.jpg",
+                  "width": 480,
+                  "height": 360
+                },
+                "standard": {
+                  "url": "https://i.ytimg.com/vi/6zqkaMM5q6o/sddefault.jpg",
+                  "width": 640,
+                  "height": 480
+                },
+                "maxres": {
+                  "url": "https://i.ytimg.com/vi/6zqkaMM5q6o/maxresdefault.jpg",
+                  "width": 1280,
+                  "height": 720
+                },
+                "fhd": {
+                  "url": "https://i.ytimg.com/vi/6zqkaMM5q6o/fhddefault.jpg",
+                  "width": 1920,
+                  "height": 1080
+                }
+              },
+              "channelTitle": "Rabbi Eliyahu Bari",
+              "playlistId": "PLEpXRTckw6gw",
+              "position": 122,
+              "resourceId": {
+                "kind": "youtube#video",
+                "videoId": "6zqkaMM5q6o"
+              },
+              "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+              "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
+            },
+            "contentDetails": {
+              "videoId": "6zqkaMM5q6o",
+              "videoPublishedAt": "2026-12-18T02:20:32Z"
+            },
+            "status": {
+              "privacyStatus": "public"
+            }
+          },
+          {
+            "kind": "youtube#playlistItem",
+            "etag": "_BU5-AWUooc2EJ5iHNk_ANSLfeg",
+            "id": "UExFcFhSVGNrdzZndy5ENjg3MEUyQ0IzODMzQThB",
+            "snippet": {
+              "publishedAt": "2026-12-18T03:46:14Z",
+              "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+              "title": "Зоар Ваигаш: красота и место для благословения | Рав Элиягу Бари",
+              "description": "Что делает субботний стол местом, за которым человеку рады? В полной сводной драше по Зоару Ваигаш, глава 4, §§32–33, Рав Элиягу Бари рассматривает связь красоты, радости и благословения.\n\nРабби Абба начинает со стиха Теилим 48:3 о Ционе — радости всей земли и городе великого Царя. Отсюда отрывок ведёт к Йосефу-праведнику, Мишкану Шило, Иерусалиму и приготовленному месту, обращённому к источнику благословения. Пояснения «Сулам» помогают различить духовные соответствия и земные образы.\n\nВ уроке оригиналы цитат сопровождаются полным переводом. Слова Зоара, пояснения «Сулам» и наши жизненные примеры разделены. Подготовка стола и внимание к гостю служат практическим применением; красивой обстановке не приписывается автоматическая духовная сила.\n\nГлавный вопрос для нас: как использовать то, что нам доверено, чтобы полученное добро стало поддержкой для другого человека?\n\nИсточник: Зоар Ваигаш, глава 4, §§32–33, предоставленные печатные страницы 292–293. Самостоятельная сводная драша; пять отдельных построчных уроков сохранены в той же серии.",
+              "thumbnails": {
+                "default": {
+                  "url": "https://i.ytimg.com/vi/m3z3X9QQxHc/default.jpg",
+                  "width": 120,
+                  "height": 90
+                },
+                "medium": {
+                  "url": "https://i.ytimg.com/vi/m3z3X9QQxHc/mqdefault.jpg",
+                  "width": 320,
+                  "height": 180
+                },
+                "high": {
+                  "url": "https://i.ytimg.com/vi/m3z3X9QQxHc/hqdefault.jpg",
+                  "width": 480,
+                  "height": 360
+                },
+                "standard": {
+                  "url": "https://i.ytimg.com/vi/m3z3X9QQxHc/sddefault.jpg",
+                  "width": 640,
+                  "height": 480
+                },
+                "maxres": {
+                  "url": "https://i.ytimg.com/vi/m3z3X9QQxHc/maxresdefault.jpg",
+                  "width": 1280,
+                  "height": 720
+                },
+                "fhd": {
+                  "url": "https://i.ytimg.com/vi/m3z3X9QQxHc/fhddefault.jpg",
+                  "width": 1920,
+                  "height": 1080
+                }
+              },
+              "channelTitle": "Rabbi Eliyahu Bari",
+              "playlistId": "PLEpXRTckw6gw",
+              "position": 123,
+              "resourceId": {
+                "kind": "youtube#video",
+                "videoId": "m3z3X9QQxHc"
+              },
+              "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+              "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
+            },
+            "contentDetails": {
+              "videoId": "m3z3X9QQxHc",
+              "videoPublishedAt": "2026-12-18T03:47:15Z"
+            },
+            "status": {
+              "privacyStatus": "public"
+            }
           }
         ],
         "pageInfo": {
-          "totalResults": 122,
+          "totalResults": 124,
           "resultsPerPage": 50
         }
       }
@@ -25632,7 +25868,7 @@
     "pages": [
       {
         "kind": "youtube#playlistItemListResponse",
-        "etag": "ot5Z4IEzZPDoz_xA1YPrEfhnjho",
+        "etag": "DmU8_cB9VntXcZecJvfDqXn-5Ao",
         "nextPageToken": "EAAaHlBUOkNESWlFRGhETlVaQlJUWkNNVFkwT0RFelF6Zw",
         "items": [
           {
@@ -28367,13 +28603,13 @@
           }
         ],
         "pageInfo": {
-          "totalResults": 68,
+          "totalResults": 70,
           "resultsPerPage": 50
         }
       },
       {
         "kind": "youtube#playlistItemListResponse",
-        "etag": "H1LZJU0M38X6a6u3gtB5ATHLKBI",
+        "etag": "rUcnFE4h7JyDT_QWw8z8roCLvfE",
         "prevPageToken": "EAEaHlBUOkNESWlFRGhETlVaQlJUWkNNVFkwT0RFelF6Zw",
         "items": [
           {
@@ -29352,10 +29588,128 @@
             "status": {
               "privacyStatus": "public"
             }
+          },
+          {
+            "kind": "youtube#playlistItem",
+            "etag": "Zp1AvaQayqZwRbVle_ukXNfdPtA",
+            "id": "UExES2UzaFRDM0lsdWRpYWZ2emVYNWUzMzJ2YzY5eUcwVC42MjYzMTMyQjA0QURCN0JF",
+            "snippet": {
+              "publishedAt": "2026-12-18T02:19:41Z",
+              "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+              "title": "Зоар, Ваигаш: когда братья снова смогли заговорить | Рав Элиягу Бари",
+              "description": "Почему Йосеф плачет, а братья в ответ начинают с ним говорить? В драше на главу Ваигаш Рав Элиягу Бари обращается к моменту встречи, который Тора описывает после объятий Йосефа и Биньямина. Зоар связывает слёзы Йосефа с разрушением двух Храмов и рассеянием колен. Комментарий Бааля аСулам помогает понять, что открылось Йосефу и чего остальные братья не увидели.\n\nПосле Авдалы сын помогает отцу убрать тарелки. Они говорят только о дороге домой. Можно ли услышать в этом простом разговоре начало примирения? Рассказ о семье и вопросы для обсуждения за Шаббатним столом сопровождают разбор источника.\n\nИсточники: Берешит 45:3, 14–15; Зоар, Ваигаш, глава 9, §§95–96 с отсылкой к §88; комментарий аСулам к этим абзацам.",
+              "thumbnails": {
+                "default": {
+                  "url": "https://i.ytimg.com/vi/6zqkaMM5q6o/default.jpg",
+                  "width": 120,
+                  "height": 90
+                },
+                "medium": {
+                  "url": "https://i.ytimg.com/vi/6zqkaMM5q6o/mqdefault.jpg",
+                  "width": 320,
+                  "height": 180
+                },
+                "high": {
+                  "url": "https://i.ytimg.com/vi/6zqkaMM5q6o/hqdefault.jpg",
+                  "width": 480,
+                  "height": 360
+                },
+                "standard": {
+                  "url": "https://i.ytimg.com/vi/6zqkaMM5q6o/sddefault.jpg",
+                  "width": 640,
+                  "height": 480
+                },
+                "maxres": {
+                  "url": "https://i.ytimg.com/vi/6zqkaMM5q6o/maxresdefault.jpg",
+                  "width": 1280,
+                  "height": 720
+                },
+                "fhd": {
+                  "url": "https://i.ytimg.com/vi/6zqkaMM5q6o/fhddefault.jpg",
+                  "width": 1920,
+                  "height": 1080
+                }
+              },
+              "channelTitle": "Rabbi Eliyahu Bari",
+              "playlistId": "PLDKe3hTC3IludiafvzeX5e332vc69yG0T",
+              "position": 68,
+              "resourceId": {
+                "kind": "youtube#video",
+                "videoId": "6zqkaMM5q6o"
+              },
+              "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+              "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
+            },
+            "contentDetails": {
+              "videoId": "6zqkaMM5q6o",
+              "videoPublishedAt": "2026-12-18T02:20:32Z"
+            },
+            "status": {
+              "privacyStatus": "public"
+            }
+          },
+          {
+            "kind": "youtube#playlistItem",
+            "etag": "eKB8RFt-ur_KPEOlrmEbDGfQaF8",
+            "id": "UExES2UzaFRDM0lsdWRpYWZ2emVYNWUzMzJ2YzY5eUcwVC40MDNEMzA0QTBFRThFMzBE",
+            "snippet": {
+              "publishedAt": "2026-12-18T03:46:14Z",
+              "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+              "title": "Зоар Ваигаш: красота и место для благословения | Рав Элиягу Бари",
+              "description": "Что делает субботний стол местом, за которым человеку рады? В полной сводной драше по Зоару Ваигаш, глава 4, §§32–33, Рав Элиягу Бари рассматривает связь красоты, радости и благословения.\n\nРабби Абба начинает со стиха Теилим 48:3 о Ционе — радости всей земли и городе великого Царя. Отсюда отрывок ведёт к Йосефу-праведнику, Мишкану Шило, Иерусалиму и приготовленному месту, обращённому к источнику благословения. Пояснения «Сулам» помогают различить духовные соответствия и земные образы.\n\nВ уроке оригиналы цитат сопровождаются полным переводом. Слова Зоара, пояснения «Сулам» и наши жизненные примеры разделены. Подготовка стола и внимание к гостю служат практическим применением; красивой обстановке не приписывается автоматическая духовная сила.\n\nГлавный вопрос для нас: как использовать то, что нам доверено, чтобы полученное добро стало поддержкой для другого человека?\n\nИсточник: Зоар Ваигаш, глава 4, §§32–33, предоставленные печатные страницы 292–293. Самостоятельная сводная драша; пять отдельных построчных уроков сохранены в той же серии.",
+              "thumbnails": {
+                "default": {
+                  "url": "https://i.ytimg.com/vi/m3z3X9QQxHc/default.jpg",
+                  "width": 120,
+                  "height": 90
+                },
+                "medium": {
+                  "url": "https://i.ytimg.com/vi/m3z3X9QQxHc/mqdefault.jpg",
+                  "width": 320,
+                  "height": 180
+                },
+                "high": {
+                  "url": "https://i.ytimg.com/vi/m3z3X9QQxHc/hqdefault.jpg",
+                  "width": 480,
+                  "height": 360
+                },
+                "standard": {
+                  "url": "https://i.ytimg.com/vi/m3z3X9QQxHc/sddefault.jpg",
+                  "width": 640,
+                  "height": 480
+                },
+                "maxres": {
+                  "url": "https://i.ytimg.com/vi/m3z3X9QQxHc/maxresdefault.jpg",
+                  "width": 1280,
+                  "height": 720
+                },
+                "fhd": {
+                  "url": "https://i.ytimg.com/vi/m3z3X9QQxHc/fhddefault.jpg",
+                  "width": 1920,
+                  "height": 1080
+                }
+              },
+              "channelTitle": "Rabbi Eliyahu Bari",
+              "playlistId": "PLDKe3hTC3IludiafvzeX5e332vc69yG0T",
+              "position": 69,
+              "resourceId": {
+                "kind": "youtube#video",
+                "videoId": "m3z3X9QQxHc"
+              },
+              "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+              "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
+            },
+            "contentDetails": {
+              "videoId": "m3z3X9QQxHc",
+              "videoPublishedAt": "2026-12-18T03:47:15Z"
+            },
+            "status": {
+              "privacyStatus": "public"
+            }
           }
         ],
         "pageInfo": {
-          "totalResults": 68,
+          "totalResults": 70,
           "resultsPerPage": 50
         }
       }

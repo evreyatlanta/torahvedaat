@@ -1,6 +1,340 @@
 [
   {
     "kind": "youtube#playlistItem",
+    "etag": "o5DEK1XcCK3ZUa5aIDBj6qLbSIE",
+    "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLmJIeGF0cFRwbFhB",
+    "snippet": {
+      "publishedAt": "2026-12-18T04:38:54Z",
+      "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+      "title": "Как Йосеф передавал свет другим? | Ваигаш · Рав Элиягу Бари",
+      "description": "Что мог сделать Йосеф для других, когда с ним самим обошлись несправедливо? Рав Элиягу Бари размышляет о том, как Йосеф воспринимал поддержку Всевышнего и что значит освящать Его Имя в любых обстоятельствах.\n\nПолный урок → https://www.youtube.com/watch?v=m3z3X9QQxHc",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/bHxatpTplXA/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/bHxatpTplXA/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/bHxatpTplXA/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/bHxatpTplXA/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/bHxatpTplXA/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Rabbi Eliyahu Bari",
+      "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
+      "position": 0,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "bHxatpTplXA"
+      },
+      "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+      "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
+    },
+    "contentDetails": {
+      "videoId": "bHxatpTplXA",
+      "videoPublishedAt": "2026-12-18T04:38:54Z"
+    },
+    "status": {
+      "privacyStatus": "public"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
+    "etag": "XbKuW2dlTVDmPFdx-Cbu2dfnP2A",
+    "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLjRCbkViaVBFMk5v",
+    "snippet": {
+      "publishedAt": "2026-12-18T04:02:50Z",
+      "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+      "title": "Для чего мы красиво накрываем стол? | Ваигаш · Рав Элиягу Бари",
+      "description": "Гость вошёл. Может быть, он устал или волнуется. Рав Элиягу Бари на примере субботнего стола объясняет, как красота помогает встрече и почему так важно заметить, что нужно человеку.\n\nПолный урок → https://www.youtube.com/watch?v=m3z3X9QQxHc",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/4BnEbiPE2No/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/4BnEbiPE2No/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/4BnEbiPE2No/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/4BnEbiPE2No/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/4BnEbiPE2No/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Rabbi Eliyahu Bari",
+      "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
+      "position": 1,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "4BnEbiPE2No"
+      },
+      "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+      "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
+    },
+    "contentDetails": {
+      "videoId": "4BnEbiPE2No",
+      "videoPublishedAt": "2026-12-18T04:02:50Z"
+    },
+    "status": {
+      "privacyStatus": "public"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
+    "etag": "EATPouMQhEOf-tnClaFjzFu_cwI",
+    "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLm0zejNYOVFReEhj",
+    "snippet": {
+      "publishedAt": "2026-12-18T03:47:15Z",
+      "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+      "title": "Зоар Ваигаш: красота и место для благословения | Рав Элиягу Бари",
+      "description": "Что делает субботний стол местом, за которым человеку рады? В полной сводной драше по Зоару Ваигаш, глава 4, §§32–33, Рав Элиягу Бари рассматривает связь красоты, радости и благословения.\n\nРабби Абба начинает со стиха Теилим 48:3 о Ционе — радости всей земли и городе великого Царя. Отсюда отрывок ведёт к Йосефу-праведнику, Мишкану Шило, Иерусалиму и приготовленному месту, обращённому к источнику благословения. Пояснения «Сулам» помогают различить духовные соответствия и земные образы.\n\nВ уроке оригиналы цитат сопровождаются полным переводом. Слова Зоара, пояснения «Сулам» и наши жизненные примеры разделены. Подготовка стола и внимание к гостю служат практическим применением; красивой обстановке не приписывается автоматическая духовная сила.\n\nГлавный вопрос для нас: как использовать то, что нам доверено, чтобы полученное добро стало поддержкой для другого человека?\n\nИсточник: Зоар Ваигаш, глава 4, §§32–33, предоставленные печатные страницы 292–293. Самостоятельная сводная драша; пять отдельных построчных уроков сохранены в той же серии.",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/m3z3X9QQxHc/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/m3z3X9QQxHc/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/m3z3X9QQxHc/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/m3z3X9QQxHc/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/m3z3X9QQxHc/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        },
+        "fhd": {
+          "url": "https://i.ytimg.com/vi/m3z3X9QQxHc/fhddefault.jpg",
+          "width": 1920,
+          "height": 1080
+        }
+      },
+      "channelTitle": "Rabbi Eliyahu Bari",
+      "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
+      "position": 2,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "m3z3X9QQxHc"
+      },
+      "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+      "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
+    },
+    "contentDetails": {
+      "videoId": "m3z3X9QQxHc",
+      "videoPublishedAt": "2026-12-18T03:47:15Z"
+    },
+    "status": {
+      "privacyStatus": "public"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
+    "etag": "KrLLJvBmIAnS2IxW50beFNVljk0",
+    "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLmloMUhITjVJeWdz",
+    "snippet": {
+      "publishedAt": "2026-12-18T03:21:50Z",
+      "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+      "title": "Почему трудный разговор можно отложить | Ваигаш · Рав Элиягу Бари",
+      "description": "Мы знаем только свою половину истории. Рав Элиягу Бари о том, почему близкому человеку порой нужно время, чтобы заговорить.\n\nПолный урок → https://www.youtube.com/watch?v=6zqkaMM5q6o",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/ih1HHN5Iygs/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/ih1HHN5Iygs/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/ih1HHN5Iygs/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/ih1HHN5Iygs/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/ih1HHN5Iygs/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Rabbi Eliyahu Bari",
+      "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
+      "position": 3,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "ih1HHN5Iygs"
+      },
+      "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+      "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
+    },
+    "contentDetails": {
+      "videoId": "ih1HHN5Iygs",
+      "videoPublishedAt": "2026-12-18T03:21:50Z"
+    },
+    "status": {
+      "privacyStatus": "public"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
+    "etag": "HPMe5StSRIk_8Vr-qrghE27SDl0",
+    "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLmkxNTZpbld4WHRN",
+    "snippet": {
+      "publishedAt": "2026-12-18T03:20:58Z",
+      "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+      "title": "Йосеф и братья. Когда они снова заговорили | Ваигаш · Рав Элиягу Бари",
+      "description": "Сначала братья не могли ответить Йосефу. О чём они заговорили потом, мы не знаем. Рав Элиягу Бари объясняет, почему важен сам факт разговора.\n\nПолный урок → https://www.youtube.com/watch?v=6zqkaMM5q6o",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/i156inWxXtM/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/i156inWxXtM/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/i156inWxXtM/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/i156inWxXtM/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/i156inWxXtM/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Rabbi Eliyahu Bari",
+      "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
+      "position": 4,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "i156inWxXtM"
+      },
+      "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+      "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
+    },
+    "contentDetails": {
+      "videoId": "i156inWxXtM",
+      "videoPublishedAt": "2026-12-18T03:20:58Z"
+    },
+    "status": {
+      "privacyStatus": "public"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
+    "etag": "iVgW5KCPrefHJCEip1-Z8eWw7KM",
+    "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLjZ6cWthTU01cTZv",
+    "snippet": {
+      "publishedAt": "2026-12-18T02:20:32Z",
+      "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+      "title": "Зоар, Ваигаш: когда братья снова смогли заговорить | Рав Элиягу Бари",
+      "description": "Почему Йосеф плачет, а братья в ответ начинают с ним говорить? В драше на главу Ваигаш Рав Элиягу Бари обращается к моменту встречи, который Тора описывает после объятий Йосефа и Биньямина. Зоар связывает слёзы Йосефа с разрушением двух Храмов и рассеянием колен. Комментарий Бааля аСулам помогает понять, что открылось Йосефу и чего остальные братья не увидели.\n\nПосле Авдалы сын помогает отцу убрать тарелки. Они говорят только о дороге домой. Можно ли услышать в этом простом разговоре начало примирения? Рассказ о семье и вопросы для обсуждения за Шаббатним столом сопровождают разбор источника.\n\nИсточники: Берешит 45:3, 14–15; Зоар, Ваигаш, глава 9, §§95–96 с отсылкой к §88; комментарий аСулам к этим абзацам.",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/6zqkaMM5q6o/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/6zqkaMM5q6o/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/6zqkaMM5q6o/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/6zqkaMM5q6o/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/6zqkaMM5q6o/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        },
+        "fhd": {
+          "url": "https://i.ytimg.com/vi/6zqkaMM5q6o/fhddefault.jpg",
+          "width": 1920,
+          "height": 1080
+        }
+      },
+      "channelTitle": "Rabbi Eliyahu Bari",
+      "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
+      "position": 5,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "6zqkaMM5q6o"
+      },
+      "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+      "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
+    },
+    "contentDetails": {
+      "videoId": "6zqkaMM5q6o",
+      "videoPublishedAt": "2026-12-18T02:20:32Z"
+    },
+    "status": {
+      "privacyStatus": "public"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
     "etag": "66Ah9RUsdX50Q0zSuOVlHhOpToY",
     "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLkFMbUw4MEJaZlNZ",
     "snippet": {
