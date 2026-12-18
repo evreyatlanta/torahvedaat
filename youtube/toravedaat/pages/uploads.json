@@ -1,12 +1,12 @@
 [
   {
     "kind": "youtube#playlistItemListResponse",
-    "etag": "J6dodTf9kyzxEocJ89bZVwPRbUg",
+    "etag": "naTN-GIEkUIn5LIw7aQ1_nMKTEs",
     "nextPageToken": "EAAaHlBUOkNESWlFRFV6TkVSRU9FSTNPRFl6T0RWRk5UWQ",
     "items": [
       {
         "kind": "youtube#playlistItem",
-        "etag": "C6Uhc0TDEmPEjWMhmzOU3NlfN2k",
+        "etag": "J-zcpoyxpIdbU0Kb_6Z0PbCqniU",
         "id": "VVVqLTJFN2hqS01iODBvVGhDV2pKM0R3LlZlTkVQejFtWmRJ",
         "snippet": {
           "publishedAt": "2026-12-17T04:16:49Z",
@@ -38,6 +38,11 @@
               "url": "https://i.ytimg.com/vi/VeNEPz1mZdI/maxresdefault.jpg",
               "width": 1280,
               "height": 720
+            },
+            "fhd": {
+              "url": "https://i.ytimg.com/vi/VeNEPz1mZdI/fhddefault.jpg",
+              "width": 1920,
+              "height": 1080
             }
           },
           "channelTitle": "Тора ве-Даат",
@@ -60,7 +65,7 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "itdPtQVrgJGfAd5wo2QgDFkXoY0",
+        "etag": "LQQQQExlkza9BFLCJ57zFy0PJtg",
         "id": "VVVqLTJFN2hqS01iODBvVGhDV2pKM0R3Lkp2NXZVS1FyX0tJ",
         "snippet": {
           "publishedAt": "2026-12-17T04:10:49Z",
@@ -92,6 +97,11 @@
               "url": "https://i.ytimg.com/vi/Jv5vUKQr_KI/maxresdefault.jpg",
               "width": 1280,
               "height": 720
+            },
+            "fhd": {
+              "url": "https://i.ytimg.com/vi/Jv5vUKQr_KI/fhddefault.jpg",
+              "width": 1920,
+              "height": 1080
             }
           },
           "channelTitle": "Тора ве-Даат",
