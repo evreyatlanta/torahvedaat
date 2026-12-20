@@ -9150,7 +9150,7 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "ip1qqp11U-twz5cWHjpQ8S14KWw",
+        "etag": "cR9UxWqfL3dcJty4xjtV3bulWHk",
         "id": "UExXMjhxR3hQbW1icVJyMDRGc3p6SW9YT0R5NHdNa0ZjUS4wOTA3OTZBNzVEMTUzOTMy",
         "snippet": {
           "publishedAt": "2023-12-04T03:52:08Z",
@@ -9209,7 +9209,7 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "pTKbkoI5EPHnxaRDQY_qMS60884",
+        "etag": "hG6K9mBhcklvSW4WdkW7RFg4Hj8",
         "id": "UExXMjhxR3hQbW1icVJyMDRGc3p6SW9YT0R5NHdNa0ZjUS4xMkVGQjNCMUM1N0RFNEUx",
         "snippet": {
           "publishedAt": "2023-12-20T00:38:35Z",
@@ -9241,6 +9241,11 @@
               "url": "https://i.ytimg.com/vi/zZuP1ckgbe0/maxresdefault.jpg",
               "width": 1280,
               "height": 720
+            },
+            "fhd": {
+              "url": "https://i.ytimg.com/vi/zZuP1ckgbe0/fhddefault.jpg",
+              "width": 1920,
+              "height": 1080
             }
           },
           "channelTitle": "Тора ве-Даат",
@@ -33945,7 +33950,7 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "d2f3qqFWY9jq-1QI0m9anMTbTps",
+        "etag": "gLfacOO8nWuabb8itgihY8GgrPc",
         "id": "UExXMjhxR3hQbW1ickdpVmlyeDlRNE9FWGl6WHU3V1JYTi41Mzk2QTAxMTkzNDk4MDhF",
         "snippet": {
           "publishedAt": "2019-09-12T01:33:42Z",
@@ -40352,7 +40357,7 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "45LwVHlUuq7qxpKh2MdQpRbgl54",
+        "etag": "iFAfYAvXrXv08bO-xEM2Be3WeWs",
         "id": "UExXMjhxR3hQbW1icHBCZm1qTmowSE5oemlJU2NTcjNtNi4yODlGNEE0NkRGMEEzMEQy",
         "snippet": {
           "publishedAt": "2017-10-09T05:21:08Z",
@@ -44444,7 +44449,7 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "gxx2t1xxdJ8sS4C3ecu5Xoujuwc",
+        "etag": "grxPB0hKGGHtkj-4Dyqjz9EVAyc",
         "id": "UExXMjhxR3hQbW1ib2s2c0pHRGNpTFJTZkx4XzBLMDF5Ty5DQ0MyQ0Y4Mzg0M0VGOEYw",
         "snippet": {
           "publishedAt": "2016-12-26T05:36:50Z",
@@ -45566,7 +45571,7 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "cNcRXTse-2n4GSm1_rlsMFzIZyQ",
+        "etag": "6hsN0uUCb5W7YLbHhunZIzDHfeM",
         "id": "UExXMjhxR3hQbW1icDk1WlJGTEY3VFFaZTF6ZUN4OXVIUy41MjE1MkI0OTQ2QzJGNzNG",
         "snippet": {
           "publishedAt": "2016-12-26T05:36:50Z",
@@ -58127,7 +58132,7 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "eIWlsEhWNvc_CWY_XwF2T9EnZnI",
+        "etag": "vWsOS-9CSoRQe4vDDwt2T1Xg2Xc",
         "id": "UExXMjhxR3hQbW1icjF1RUVQcXRicUQta1YtUWhKOS1pRy4zRjM0MkVCRTg0MkYyQTM0",
         "snippet": {
           "publishedAt": "2016-12-12T17:32:49Z",
@@ -58824,7 +58829,7 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "T7VM4pD8BVe83LVmB369OMI8OrA",
+        "etag": "6NtGCppOnEHLlcrgp-domEIrSSA",
         "id": "UExXMjhxR3hQbW1icjF1RUVQcXRicUQta1YtUWhKOS1pRy5GNjNDRDREMDQxOThCMDQ2",
         "snippet": {
           "publishedAt": "2016-12-12T17:32:49Z",
@@ -59859,7 +59864,7 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "6jhdqRZx-1nphGgtonWBFa8TOcw",
+        "etag": "SFzlC2UBDwhmWZn6ntT3VYysDFQ",
         "id": "UExXMjhxR3hQbW1icjF1RUVQcXRicUQta1YtUWhKOS1pRy4zQzFBN0RGNzNFREFCMjBE",
         "snippet": {
           "publishedAt": "2017-02-27T03:37:37Z",
@@ -65056,7 +65061,7 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "VIDaCmalMlRHItiCv2_ZzU-ifpc",
+        "etag": "u6hYCASRBdfPcmIHUW-9gAEtGCI",
         "id": "UExXMjhxR3hQbW1icjF1RUVQcXRicUQta1YtUWhKOS1pRy4wQjA4QkVEQ0RFREIzMjFC",
         "snippet": {
           "publishedAt": "2020-02-24T03:26:39Z",
@@ -66018,7 +66023,7 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "WO6OoYE0MN4yNK8P4VQNGyggT8Q",
+        "etag": "nfoGaOo3PuwPcSS7YHX6e1nzUr0",
         "id": "UExXMjhxR3hQbW1icjF1RUVQcXRicUQta1YtUWhKOS1pRy5DMkM0MjQ3OTgwQzBCMEZB",
         "snippet": {
           "publishedAt": "2020-07-23T23:27:03Z",
@@ -66067,7 +66072,7 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "OYeNlwYO8Xco2zv052cucksV3lI",
+        "etag": "6Y307U-uJk-f7yg5fHTUMeU7_18",
         "id": "UExXMjhxR3hQbW1icjF1RUVQcXRicUQta1YtUWhKOS1pRy45QzM0OUZCRDUyMTgwREVG",
         "snippet": {
           "publishedAt": "2020-08-02T01:31:12Z",
@@ -74233,7 +74238,7 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "FJzQpYOk7I-cGkgqi_5Ltg5Hr10",
+        "etag": "XtrSCqyIzYz2wdlC6ZlgzX7Btp0",
         "id": "UExXMjhxR3hQbW1ib3I2R2VPT3hYNGZFWHBTdnZ4N0lOdS45ODRDNTg0QjA4NkFBNkQy",
         "snippet": {
           "publishedAt": "2016-12-14T18:47:31Z",
@@ -77226,7 +77231,7 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "TRDtHooc_IcVgLChLapu00uvBnQ",
+        "etag": "CIWT_--gL3Bh4PF4Lo4_o8lZEjQ",
         "id": "UExXMjhxR3hQbW1icllTbkFEODgwTmNneXdCdkxxTVE3Yi41MjE1MkI0OTQ2QzJGNzNG",
         "snippet": {
           "publishedAt": "2016-12-14T15:08:41Z",
@@ -79372,7 +79377,7 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "mhnS0cu5BwVFEYVhG--0YMkuX_w",
+        "etag": "x8e7dgbM3aqISB0uNbpbH1n7vUA",
         "id": "UExXMjhxR3hQbW1icllTbkFEODgwTmNneXdCdkxxTVE3Yi40QzRDOEU0QUYwNUIxN0M1",
         "snippet": {
           "publishedAt": "2016-12-14T15:09:06Z",
@@ -80824,7 +80829,7 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "nQ0DZMd95edqMaUN19ScvkIK9mI",
+        "etag": "-pbywGyllK-SwIHY9ZTW-UEHz8M",
         "id": "UExXMjhxR3hQbW1icUNYRXBHVlBKT21kd1NmaDJaYnBrRC5ENDU4Q0M4RDExNzM1Mjcy",
         "snippet": {
           "publishedAt": "2016-12-14T15:09:57Z",
@@ -86938,7 +86943,7 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "2op0s0jTnxp5QS5dSvMI5dFepGA",
+        "etag": "0FyWZ-3TRG7jw4FHE8c8FwfN84M",
         "id": "UExXMjhxR3hQbW1icVBsWmF3Z1Z2X2hfdjQ2REprbnlNQy5DQUNERDQ2NkIzRUQxNTY1",
         "snippet": {
           "publishedAt": "2014-10-20T03:56:21Z",
@@ -89037,7 +89042,7 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "2DQ0LdAtrJ0PL9zBnpD-iepjfDI",
+        "etag": "JFXULfr7b0YsuUGA71hIgYv-W6k",
         "id": "UExXMjhxR3hQbW1ib3ZRZ0tnVF9JYURTemRyeDZDYVhYLS44Mjc5REFBRUE2MTdFRDU0",
         "snippet": {
           "publishedAt": "2014-11-21T12:41:02Z",
@@ -90920,7 +90925,7 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "FCexjlIxtDRgf22ChKeDij53C4A",
+        "etag": "hFzpskmVfMp0Rxms-NqZPj0Rkng",
         "id": "UExXMjhxR3hQbW1ib3ZRZ0tnVF9JYURTemRyeDZDYVhYLS5EQkE3RTJCQTJEQkFBQTcz",
         "snippet": {
           "publishedAt": "2016-12-12T04:28:25Z",
@@ -91617,7 +91622,7 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "S-iEBz9kEX3PiO5NKG8ppfgJVKI",
+        "etag": "-9Zfl5kXqBjv35CJAmS9Z_7H5HU",
         "id": "UExXMjhxR3hQbW1ib3ZRZ0tnVF9JYURTemRyeDZDYVhYLS40NzE2MTY1QTM3RUI3QkU3",
         "snippet": {
           "publishedAt": "2016-12-12T04:28:25Z",
@@ -94896,7 +94901,7 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "Aj5lO3VeYag1HphdAFVmYpP0JV4",
+        "etag": "AdzhLGjHsfItLm29iR_OizeAVo8",
         "id": "UExXMjhxR3hQbW1ib3ZRZ0tnVF9JYURTemRyeDZDYVhYLS4zMkY2MjA3RDJERTkxNjkz",
         "snippet": {
           "publishedAt": "2016-12-12T04:28:25Z",
@@ -96488,7 +96493,7 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "CdV7-O7lmA51St7YPjqq4ROuzXc",
+        "etag": "soGm9kclwXjt-IRPplv-s_HAJJM",
         "id": "UExXMjhxR3hQbW1icHhQUXlRaEtFcEhGZ0pNUllFeDg4di41MjE1MkI0OTQ2QzJGNzNG",
         "snippet": {
           "publishedAt": "2014-10-14T21:19:44Z",
@@ -97851,7 +97856,7 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "LcntYsWIpebaX6vv3wzach1XIP4",
+        "etag": "WfgXB6Ykby0IKAlioXpdnliclho",
         "id": "UExXMjhxR3hQbW1icm1SR2dGZF83a2E2SEplRzlycnh4WC5GNjNDRDREMDQxOThCMDQ2",
         "snippet": {
           "publishedAt": "2017-10-09T05:21:08Z",
