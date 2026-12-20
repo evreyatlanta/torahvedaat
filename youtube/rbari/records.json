@@ -1,6 +1,60 @@
 [
   {
     "kind": "youtube#playlistItem",
+    "etag": "vyDHOudyJyJvC_9tuSVWsEmPrTQ",
+    "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLlExSEQ4dUR4RVZr",
+    "snippet": {
+      "publishedAt": "2026-12-20T03:18:09Z",
+      "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+      "title": "Ваигаш: печать истины",
+      "description": "Источник темы: Сфат Эмет, Ваигаш 5644 — истина как качество Яакова и печать Всевышнего (ср. Шаббат 55а). Применение к ответу Яакова фараону (Берешит 47:9) и реплика на английском — рава Элиягу Бари.\n\nПолный урок: https://www.youtube.com/watch?v=w944Cst3SmY",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/Q1HD8uDxEVk/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/Q1HD8uDxEVk/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/Q1HD8uDxEVk/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/Q1HD8uDxEVk/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/Q1HD8uDxEVk/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Rabbi Eliyahu Bari",
+      "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
+      "position": 0,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "Q1HD8uDxEVk"
+      },
+      "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+      "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
+    },
+    "contentDetails": {
+      "videoId": "Q1HD8uDxEVk",
+      "videoPublishedAt": "2026-12-20T03:18:09Z"
+    },
+    "status": {
+      "privacyStatus": "public"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
     "etag": "o5DEK1XcCK3ZUa5aIDBj6qLbSIE",
     "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLmJIeGF0cFRwbFhB",
     "snippet": {

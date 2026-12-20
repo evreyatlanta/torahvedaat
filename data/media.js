@@ -1,6 +1,23 @@
 {
   "items": [
     {
+      "id": "Q1HD8uDxEVk",
+      "type": "video",
+      "source": "youtube",
+      "title": "Ваигаш: печать истины",
+      "url": "https://www.youtube.com/watch?v=Q1HD8uDxEVk",
+      "description": [
+        "Источник темы: Сфат Эмет, Ваигаш 5644 — истина как качество Яакова и печать Всевышнего (ср. Шаббат 55а). Применение к ответу Яакова фараону (Берешит 47:9) и реплика на английском — рава Элиягу Бари.\n\nПолный урок: https://www.youtube.com/watch?v=w944Cst3SmY"
+      ],
+      "tags": [
+        "torah",
+        "rbari"
+      ],
+      "thumbnailUrl": "https://i.ytimg.com/vi/Q1HD8uDxEVk/hqdefault.jpg",
+      "date": "2026-12-20T03:18:09Z",
+      "sort": 1000000
+    },
+    {
       "id": "4BnEbiPE2No",
       "type": "video",
       "source": "youtube",
@@ -33725,7 +33742,7 @@
     },
     {
       "tag": "rbari",
-      "count": 401
+      "count": 402
     },
     {
       "tag": "rkrelin",
@@ -33741,7 +33758,7 @@
     },
     {
       "tag": "torah",
-      "count": 1578
+      "count": 1579
     },
     {
       "tag": "toravedaat",
