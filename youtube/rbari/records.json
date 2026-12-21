@@ -1,6 +1,60 @@
 [
   {
     "kind": "youtube#playlistItem",
+    "etag": "FR-iP-lwajRQq0d76Kb3hl1sQt0",
+    "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLjlDUUhsVDN1cGZB",
+    "snippet": {
+      "publishedAt": "2026-12-20T23:54:40Z",
+      "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+      "title": "Jacob’s Bow, Adam’s Garments and the Twelve Stitches of Tefillin | Vayechi | Rav Eliyahu Bari",
+      "description": "Why does the Torah tell us that Jacob bowed at the head of his bed? Rav Eliyahu Bari follows one Kabbalistic reading from Joseph’s oath to the leather of the head tefillin and the twelve stitches around their base.\n\nThe lesson closes with a question about the people who quietly bring a family together.\n\nBased on the Shelah HaKadosh, Shenei Luchot HaBerit, Torah Shebikhtav, Vayechi, Torah Ohr §§27, 34–35 and 39. The Shelah cites Zohar I 28b and Shimmusha Rabba.\n\nPrimary text and translation\nhttps://www.torahlib.org/musar/shenei-luchot-haberit/171\n\nHebrew original\nhttps://www.sefaria.org/Shenei_Luchot_HaBerit,_Torah_Shebikhtav,_Vayechi,_Torah_Ohr\n\nEnglish adaptation by Eliyahu Munk\nhttps://www.chabad.org/kabbalah/article_cdo/aid/604845/jewish/Wrappin-in-the-House-of-Jacob.htm\n\n#Vayechi #Tefillin #TorahShorts #JewishWisdom #RavEliyahuBari",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/9CQHlT3upfA/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/9CQHlT3upfA/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/9CQHlT3upfA/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/9CQHlT3upfA/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/9CQHlT3upfA/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Rabbi Eliyahu Bari",
+      "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
+      "position": 0,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "9CQHlT3upfA"
+      },
+      "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+      "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
+    },
+    "contentDetails": {
+      "videoId": "9CQHlT3upfA",
+      "videoPublishedAt": "2026-12-20T23:54:40Z"
+    },
+    "status": {
+      "privacyStatus": "public"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
     "etag": "vyDHOudyJyJvC_9tuSVWsEmPrTQ",
     "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLlExSEQ4dUR4RVZr",
     "snippet": {
