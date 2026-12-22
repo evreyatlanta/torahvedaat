@@ -1,6 +1,60 @@
 [
   {
     "kind": "youtube#playlistItem",
+    "etag": "M1QWnrmmyZ3yz3fTJ5MGQS_6WM8",
+    "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLjlvbmdpQ01USDRn",
+    "snippet": {
+      "publishedAt": "2026-12-22T12:39:23Z",
+      "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+      "title": "Что такое искры души? | Вайехи · Ор аХаим | Рав Элиягу Бари",
+      "description": "Отрывок из урока по главе Вайехи с комментарием Ор аХаим.\n\nПолный урок: https://www.youtube.com/watch?v=uBupGJoCd0c\n\n#Вайехи #Тора #Shorts",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/9ongiCMTH4g/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/9ongiCMTH4g/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/9ongiCMTH4g/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/9ongiCMTH4g/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/9ongiCMTH4g/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Rabbi Eliyahu Bari",
+      "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
+      "position": 0,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "9ongiCMTH4g"
+      },
+      "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+      "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
+    },
+    "contentDetails": {
+      "videoId": "9ongiCMTH4g",
+      "videoPublishedAt": "2026-12-22T12:39:23Z"
+    },
+    "status": {
+      "privacyStatus": "public"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
     "etag": "FR-iP-lwajRQq0d76Kb3hl1sQt0",
     "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLjlDUUhsVDN1cGZB",
     "snippet": {

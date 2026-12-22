@@ -1,6 +1,23 @@
 {
   "items": [
     {
+      "id": "9ongiCMTH4g",
+      "type": "video",
+      "source": "youtube",
+      "title": "Что такое искры души? | Вайехи · Ор аХаим | Рав Элиягу Бари",
+      "url": "https://www.youtube.com/watch?v=9ongiCMTH4g",
+      "description": [
+        "Отрывок из урока по главе Вайехи с комментарием Ор аХаим.\n\nПолный урок: https://www.youtube.com/watch?v=uBupGJoCd0c\n\n#Вайехи #Тора #Shorts"
+      ],
+      "tags": [
+        "torah",
+        "rbari"
+      ],
+      "thumbnailUrl": "https://i.ytimg.com/vi/9ongiCMTH4g/hqdefault.jpg",
+      "date": "2026-12-22T12:39:23Z",
+      "sort": 1000000
+    },
+    {
       "id": "Q1HD8uDxEVk",
       "type": "video",
       "source": "youtube",
@@ -33759,7 +33776,7 @@
     },
     {
       "tag": "rbari",
-      "count": 403
+      "count": 404
     },
     {
       "tag": "rkrelin",
@@ -33775,7 +33792,7 @@
     },
     {
       "tag": "torah",
-      "count": 1580
+      "count": 1581
     },
     {
       "tag": "toravedaat",

@@ -4998,7 +4998,7 @@
     "pages": [
       {
         "kind": "youtube#playlistItemListResponse",
-        "etag": "_6IY_s9I1thgc6eci-Ck0fLBNyA",
+        "etag": "2a29RKuxHZXgqTBCRHX2egB992I",
         "items": [
           {
             "kind": "youtube#playlistItem",
@@ -5375,7 +5375,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "P2E_WTdpQfbVOcuF9ynfjwty0X4",
+            "etag": "SDc3D9uR_4FU4R7ElrEPD8d_kzk",
             "id": "UExDdkVtN1hKMkpWdy5DQUNERDQ2NkIzRUQxNTY1",
             "snippet": {
               "publishedAt": "2026-12-18T03:46:14Z",
@@ -5407,11 +5407,6 @@
                   "url": "https://i.ytimg.com/vi/m3z3X9QQxHc/maxresdefault.jpg",
                   "width": 1280,
                   "height": 720
-                },
-                "fhd": {
-                  "url": "https://i.ytimg.com/vi/m3z3X9QQxHc/fhddefault.jpg",
-                  "width": 1920,
-                  "height": 1080
                 }
               },
               "channelTitle": "Rabbi Eliyahu Bari",
@@ -24040,7 +24035,7 @@
       },
       {
         "kind": "youtube#playlistItemListResponse",
-        "etag": "MNvZ6x4GJ6kptJCSWEPkCrAbUu0",
+        "etag": "T_ShoIHcVLdc0HSfrgRtzXmadVQ",
         "prevPageToken": "EAEaHlBUOkNHUWlFRGM0TURZd05VSkROamxETmtNeU5UQQ",
         "items": [
           {
@@ -25297,7 +25292,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "_BU5-AWUooc2EJ5iHNk_ANSLfeg",
+            "etag": "64GTWWPfFc3OW6xhZxIruks5-Fk",
             "id": "UExFcFhSVGNrdzZndy5ENjg3MEUyQ0IzODMzQThB",
             "snippet": {
               "publishedAt": "2026-12-18T03:46:14Z",
@@ -25329,11 +25324,6 @@
                   "url": "https://i.ytimg.com/vi/m3z3X9QQxHc/maxresdefault.jpg",
                   "width": 1280,
                   "height": 720
-                },
-                "fhd": {
-                  "url": "https://i.ytimg.com/vi/m3z3X9QQxHc/fhddefault.jpg",
-                  "width": 1920,
-                  "height": 1080
                 }
               },
               "channelTitle": "Rabbi Eliyahu Bari",
@@ -28609,7 +28599,7 @@
       },
       {
         "kind": "youtube#playlistItemListResponse",
-        "etag": "D-O2s6ez6sDja_mKq3UmgNpWmtw",
+        "etag": "kSQ8shMicYiayJmxUwq4Dr8M07E",
         "prevPageToken": "EAEaHlBUOkNESWlFRGhETlVaQlJUWkNNVFkwT0RFelF6Zw",
         "items": [
           {
@@ -29650,7 +29640,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "eKB8RFt-ur_KPEOlrmEbDGfQaF8",
+            "etag": "AjD4yt5aQ6rya4SDEqUkjfpR87Q",
             "id": "UExES2UzaFRDM0lsdWRpYWZ2emVYNWUzMzJ2YzY5eUcwVC40MDNEMzA0QTBFRThFMzBE",
             "snippet": {
               "publishedAt": "2026-12-18T03:46:14Z",
@@ -29682,11 +29672,6 @@
                   "url": "https://i.ytimg.com/vi/m3z3X9QQxHc/maxresdefault.jpg",
                   "width": 1280,
                   "height": 720
-                },
-                "fhd": {
-                  "url": "https://i.ytimg.com/vi/m3z3X9QQxHc/fhddefault.jpg",
-                  "width": 1920,
-                  "height": 1080
                 }
               },
               "channelTitle": "Rabbi Eliyahu Bari",
