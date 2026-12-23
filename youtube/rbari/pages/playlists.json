@@ -1,13 +1,68 @@
 [
   {
     "kind": "youtube#playlistListResponse",
-    "etag": "mGaQeJkcZu4AI9lqoz_DNxpIyec",
+    "etag": "z8QlRoMt325iSsoykOkhosFP_2s",
     "nextPageToken": "CDIQAA",
     "pageInfo": {
-      "totalResults": 119,
+      "totalResults": 120,
       "resultsPerPage": 50
     },
     "items": [
+      {
+        "kind": "youtube#playlist",
+        "etag": "tDAHg96NhGtVS5A9mywPE5wZhQE",
+        "id": "PLa3PJUGRwYmI",
+        "snippet": {
+          "publishedAt": "2026-12-23T02:44:00.455683489Z",
+          "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+          "title": "Врата Реинкарнации - Аризаль - короткие выдержки из уроков",
+          "description": "",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/eRtxDfQUQwQ/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/eRtxDfQUQwQ/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/eRtxDfQUQwQ/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/eRtxDfQUQwQ/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/eRtxDfQUQwQ/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            },
+            "shortsAspectRatio": {
+              "url": "https://i.ytimg.com/vi/eRtxDfQUQwQ/sardefault.jpg",
+              "width": 0,
+              "height": 0
+            }
+          },
+          "channelTitle": "Rabbi Eliyahu Bari",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "Врата Реинкарнации - Аризаль - короткие выдержки из уроков",
+            "description": ""
+          }
+        },
+        "status": {
+          "privacyStatus": "public"
+        },
+        "contentDetails": {
+          "itemCount": 5
+        }
+      },
       {
         "kind": "youtube#playlist",
         "etag": "F0jBKHjW6pypVACC_FBUibsilgQ",
@@ -960,7 +1015,7 @@
       },
       {
         "kind": "youtube#playlist",
-        "etag": "NvNTA5sMmFsx9uQhyEraqkeHoQo",
+        "etag": "DCE3fhU9JsUmqYnVn5PNOx7NDec",
         "id": "PLCvEm7XJ2JVw",
         "snippet": {
           "publishedAt": "2026-10-19T00:02:11.116177Z",
@@ -1004,7 +1059,7 @@
           "privacyStatus": "public"
         },
         "contentDetails": {
-          "itemCount": 8
+          "itemCount": 14
         }
       },
       {
@@ -2409,7 +2464,7 @@
       },
       {
         "kind": "youtube#playlist",
-        "etag": "MnCEPE0EhrfSDaO7VbCVdQ68LB0",
+        "etag": "jJvD8oL3BZW6xfuDo2FUeprSOck",
         "id": "PLEpXRTckw6gw",
         "snippet": {
           "publishedAt": "2026-06-15T23:04:55.990129Z",
@@ -2454,9 +2509,21 @@
           "privacyStatus": "public"
         },
         "contentDetails": {
-          "itemCount": 124
+          "itemCount": 136
         }
-      },
+      }
+    ]
+  },
+  {
+    "kind": "youtube#playlistListResponse",
+    "etag": "YSk-PHvHUYYooJdx1-P8Lx_ZAWs",
+    "nextPageToken": "CGQQAA",
+    "prevPageToken": "CDIQAQ",
+    "pageInfo": {
+      "totalResults": 120,
+      "resultsPerPage": 50
+    },
+    "items": [
       {
         "kind": "youtube#playlist",
         "etag": "hamP3W03A0yhkE7oaBetI_39SSw",
@@ -2506,22 +2573,10 @@
         "contentDetails": {
           "itemCount": 9
         }
-      }
-    ]
-  },
-  {
-    "kind": "youtube#playlistListResponse",
-    "etag": "8kaSiauTxqzXL9KASpypmQ9IE-E",
-    "nextPageToken": "CGQQAA",
-    "prevPageToken": "CDIQAQ",
-    "pageInfo": {
-      "totalResults": 119,
-      "resultsPerPage": 50
-    },
-    "items": [
+      },
       {
         "kind": "youtube#playlist",
-        "etag": "r1jBxFt7oSEO8h8YRlsFxIUQ9ug",
+        "etag": "u-gZ_T0fcTjn25FNIOAEIajZIp8",
         "id": "PLDKe3hTC3IludiafvzeX5e332vc69yG0T",
         "snippet": {
           "publishedAt": "2026-06-12T01:33:43.857992Z",
@@ -2566,7 +2621,7 @@
           "privacyStatus": "public"
         },
         "contentDetails": {
-          "itemCount": 70
+          "itemCount": 75
         }
       },
       {
@@ -4968,7 +5023,18 @@
         "contentDetails": {
           "itemCount": 5
         }
-      },
+      }
+    ]
+  },
+  {
+    "kind": "youtube#playlistListResponse",
+    "etag": "rNETzyr9RgWun3dU29quKt9EdwA",
+    "prevPageToken": "CGQQAQ",
+    "pageInfo": {
+      "totalResults": 120,
+      "resultsPerPage": 50
+    },
+    "items": [
       {
         "kind": "youtube#playlist",
         "etag": "9UNRaZu8rCRKc1ZLrPXlrwY-Wz4",
@@ -5018,18 +5084,7 @@
         "contentDetails": {
           "itemCount": 3
         }
-      }
-    ]
-  },
-  {
-    "kind": "youtube#playlistListResponse",
-    "etag": "Pop_wflNbGCBdQinKZ-0tKCXMcY",
-    "prevPageToken": "CGQQAQ",
-    "pageInfo": {
-      "totalResults": 119,
-      "resultsPerPage": 50
-    },
-    "items": [
+      },
       {
         "kind": "youtube#playlist",
         "etag": "ZgKgsayBCAxDfBJpatBBPVp6PTU",
@@ -5832,7 +5887,7 @@
       },
       {
         "kind": "youtube#playlist",
-        "etag": "qsu6OKaquITNJLDy-fBc_7J-KFQ",
+        "etag": "_j1Y-AS1ufJwM8qDXbyWN4Po-MU",
         "id": "PLDKe3hTC3IltYu-zKK-ZeUkz6aENGY6wH",
         "snippet": {
           "publishedAt": "2024-12-11T02:03:53.336621Z",
@@ -5867,7 +5922,7 @@
           "privacyStatus": "public"
         },
         "contentDetails": {
-          "itemCount": 53
+          "itemCount": 54
         }
       },
       {

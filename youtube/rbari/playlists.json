@@ -2,6 +2,360 @@
   {
     "playlist": {
       "kind": "youtube#playlist",
+      "etag": "tDAHg96NhGtVS5A9mywPE5wZhQE",
+      "id": "PLa3PJUGRwYmI",
+      "snippet": {
+        "publishedAt": "2026-12-23T02:44:00.455683489Z",
+        "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+        "title": "Врата Реинкарнации - Аризаль - короткие выдержки из уроков",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/eRtxDfQUQwQ/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/eRtxDfQUQwQ/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/eRtxDfQUQwQ/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/eRtxDfQUQwQ/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/eRtxDfQUQwQ/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "shortsAspectRatio": {
+            "url": "https://i.ytimg.com/vi/eRtxDfQUQwQ/sardefault.jpg",
+            "width": 0,
+            "height": 0
+          }
+        },
+        "channelTitle": "Rabbi Eliyahu Bari",
+        "defaultLanguage": "ru",
+        "localized": {
+          "title": "Врата Реинкарнации - Аризаль - короткие выдержки из уроков",
+          "description": ""
+        }
+      },
+      "status": {
+        "privacyStatus": "public"
+      },
+      "contentDetails": {
+        "itemCount": 5
+      }
+    },
+    "items": [
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "VOwAUW3HN6j4UfEJcr3YPfX4vEs",
+        "id": "UExhM1BKVUdSd1ltSS4wOTA3OTZBNzVEMTUzOTMy",
+        "snippet": {
+          "publishedAt": "2026-12-23T02:49:45Z",
+          "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+          "title": "Аризаль-Почему за малый грех наказывают строго-Врата Реинкарнации 27-5",
+          "description": "Почему мера Божественного суда может различаться? В разборе учения Аризаля Рав Элиягу Бари объясняет связь ответственности человека с корнем души, степенью её очищения и тяжестью внутренней борьбы. Речь о духовных различиях, которые невозможно оценить по одной внешней картине.\n\nПолный урок: https://www.youtube.com/watch?v=OMq5kez6awQ\n\nИсточник: «Шаар аГилгулим» («Врата Реинкарнации»), Начало 27, раздел 5; учение Аризаля в записи рава Хаима Виталя.\n\n#Аризаль #ШаарГилгулим #БожественныйСуд #РавЭлиягуБари",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/eRtxDfQUQwQ/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/eRtxDfQUQwQ/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/eRtxDfQUQwQ/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/eRtxDfQUQwQ/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/eRtxDfQUQwQ/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            },
+            "shortsAspectRatio": {
+              "url": "https://i.ytimg.com/vi/eRtxDfQUQwQ/sardefault.jpg",
+              "width": 1778,
+              "height": 3160
+            }
+          },
+          "channelTitle": "Rabbi Eliyahu Bari",
+          "playlistId": "PLa3PJUGRwYmI",
+          "position": 0,
+          "resourceId": {
+            "kind": "youtube#video",
+            "videoId": "eRtxDfQUQwQ"
+          },
+          "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+          "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
+        },
+        "contentDetails": {
+          "videoId": "eRtxDfQUQwQ",
+          "videoPublishedAt": "2026-12-23T02:42:36Z"
+        },
+        "status": {
+          "privacyStatus": "public"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "eAp4_xU1hw-2QCpLAph_7ph1W7A",
+        "id": "UExhM1BKVUdSd1ltSS41NkI0NEY2RDEwNTU3Q0M2",
+        "snippet": {
+          "publishedAt": "2026-12-23T02:44:06Z",
+          "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+          "title": "Аризаль-Секрет огромной силы и падения душ Каина-Врата Реинкарнации 27-5",
+          "description": "Большая духовная сила может сопровождаться тяжёлой борьбой. Рав Элиягу Бари разбирает учение Аризаля о корне Каина: великом добре, примеси клипот и опасности падения. Почему о таком корне нельзя судить только по его внешнему проявлению?\n\nПолный урок: https://www.youtube.com/watch?v=OMq5kez6awQ\n\nИсточник: «Шаар аГилгулим» («Врата Реинкарнации»), Начало 27, раздел 5; учение Аризаля в записи рава Хаима Виталя.\n\n#Аризаль #КореньКаина #ШаарГилгулим #РавЭлиягуБари",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/ngLkAccAUVA/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/ngLkAccAUVA/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/ngLkAccAUVA/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/ngLkAccAUVA/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/ngLkAccAUVA/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            },
+            "shortsAspectRatio": {
+              "url": "https://i.ytimg.com/vi/ngLkAccAUVA/sardefault.jpg",
+              "width": 1778,
+              "height": 3160
+            }
+          },
+          "channelTitle": "Rabbi Eliyahu Bari",
+          "playlistId": "PLa3PJUGRwYmI",
+          "position": 1,
+          "resourceId": {
+            "kind": "youtube#video",
+            "videoId": "ngLkAccAUVA"
+          },
+          "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+          "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
+        },
+        "contentDetails": {
+          "videoId": "ngLkAccAUVA",
+          "videoPublishedAt": "2026-12-23T02:44:58Z"
+        },
+        "status": {
+          "privacyStatus": "public"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "BHHvNhMNst2aBGXwUEFI_q7jSXk",
+        "id": "UExhM1BKVUdSd1ltSS4yODlGNEE0NkRGMEEzMEQy",
+        "snippet": {
+          "publishedAt": "2026-12-23T02:45:47Z",
+          "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+          "title": "Аризаль-Откуда берётся разрушительная сила в душе-Врата Реинкарнации 27-5",
+          "description": "Сила суда и ограничения сама по себе не является злом. Рав Элиягу Бари объясняет, почему к неисправленным гвурот могут присоединяться клипот и что означает их «подслащение». В учении о корне Каина исправление связано с очищением силы и её включением в святость.\n\nПолный урок: https://www.youtube.com/watch?v=OMq5kez6awQ\n\nИсточник: «Шаар аГилгулим» («Врата Реинкарнации»), Начало 27, раздел 5; учение Аризаля в записи рава Хаима Виталя.\n\n#Аризаль #Гвурот #КореньКаина #РавЭлиягуБари",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/JsR_KVo6LiM/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/JsR_KVo6LiM/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/JsR_KVo6LiM/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/JsR_KVo6LiM/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/JsR_KVo6LiM/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            },
+            "shortsAspectRatio": {
+              "url": "https://i.ytimg.com/vi/JsR_KVo6LiM/sardefault.jpg",
+              "width": 1778,
+              "height": 3160
+            }
+          },
+          "channelTitle": "Rabbi Eliyahu Bari",
+          "playlistId": "PLa3PJUGRwYmI",
+          "position": 2,
+          "resourceId": {
+            "kind": "youtube#video",
+            "videoId": "JsR_KVo6LiM"
+          },
+          "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+          "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
+        },
+        "contentDetails": {
+          "videoId": "JsR_KVo6LiM",
+          "videoPublishedAt": "2026-12-23T02:48:09Z"
+        },
+        "status": {
+          "privacyStatus": "public"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "8y0pKHZA7dmHvXht2gntusRxvDY",
+        "id": "UExhM1BKVUdSd1ltSS4wMTcyMDhGQUE4NTIzM0Y5",
+        "snippet": {
+          "publishedAt": "2026-12-23T02:47:44Z",
+          "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+          "title": "Аризаль-Почему высокая душа страдает от депрессии-Врата Реинкарнации 27-5",
+          "description": "Почему высокая душа может проходить тяжёлые внутренние испытания? Рав Элиягу Бари возвращается к учению Аризаля о первом выходе души из клипот и борьбе с дурным началом. На примере царя Давида он объясняет, почему духовный путь человека нельзя оценивать поверхностно.\n\nПолный урок: https://www.youtube.com/watch?v=OMq5kez6awQ\n\nИсточник: «Шаар аГилгулим» («Врата Реинкарнации»), Начало 27, раздел 5 и итог главы; учение Аризаля в записи рава Хаима Виталя.\n\n#Аризаль #Душа #ШаарГилгулим #РавЭлиягуБари",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/6vAHfw5ezic/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/6vAHfw5ezic/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/6vAHfw5ezic/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/6vAHfw5ezic/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/6vAHfw5ezic/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            },
+            "shortsAspectRatio": {
+              "url": "https://i.ytimg.com/vi/6vAHfw5ezic/sardefault.jpg",
+              "width": 1778,
+              "height": 3160
+            }
+          },
+          "channelTitle": "Rabbi Eliyahu Bari",
+          "playlistId": "PLa3PJUGRwYmI",
+          "position": 3,
+          "resourceId": {
+            "kind": "youtube#video",
+            "videoId": "6vAHfw5ezic"
+          },
+          "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+          "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
+        },
+        "contentDetails": {
+          "videoId": "6vAHfw5ezic",
+          "videoPublishedAt": "2026-12-23T02:48:48Z"
+        },
+        "status": {
+          "privacyStatus": "public"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "ppGC4whBuk2Jn7a84lpF6pdMn5c",
+        "id": "UExhM1BKVUdSd1ltSS41MjE1MkI0OTQ2QzJGNzNG",
+        "snippet": {
+          "publishedAt": "2026-12-23T02:49:14Z",
+          "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+          "title": "Аризаль-Почему нельзя судить людей по поступкам-Врата Реинкарнации 27-5",
+          "description": "По внешней картине мы не знаем всей внутренней борьбы человека. Подводя итог уроку, Рав Элиягу Бари объясняет, почему нельзя поспешно рассуждать о мере Божественного суда: нам неизвестны корень души, стадия её очищения и сила сопротивления, которое ей приходится преодолевать.\n\nПолный урок: https://www.youtube.com/watch?v=OMq5kez6awQ\n\nИсточник: «Шаар аГилгулим» («Врата Реинкарнации»), Начало 27, раздел 5 и итог главы; учение Аризаля в записи рава Хаима Виталя.\n\n#Аризаль #ШаарГилгулим #НеСуди #РавЭлиягуБари",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/187gAvKdTUU/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/187gAvKdTUU/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/187gAvKdTUU/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/187gAvKdTUU/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/187gAvKdTUU/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            },
+            "shortsAspectRatio": {
+              "url": "https://i.ytimg.com/vi/187gAvKdTUU/sardefault.jpg",
+              "width": 1778,
+              "height": 3160
+            }
+          },
+          "channelTitle": "Rabbi Eliyahu Bari",
+          "playlistId": "PLa3PJUGRwYmI",
+          "position": 4,
+          "resourceId": {
+            "kind": "youtube#video",
+            "videoId": "187gAvKdTUU"
+          },
+          "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+          "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
+        },
+        "contentDetails": {
+          "videoId": "187gAvKdTUU",
+          "videoPublishedAt": "2026-12-23T02:50:01Z"
+        },
+        "status": {
+          "privacyStatus": "public"
+        }
+      }
+    ]
+  },
+  {
+    "playlist": {
+      "kind": "youtube#playlist",
       "etag": "F0jBKHjW6pypVACC_FBUibsilgQ",
       "id": "PLEgt33pssVXM",
       "snippet": {
@@ -5737,7 +6091,7 @@
   {
     "playlist": {
       "kind": "youtube#playlist",
-      "etag": "NvNTA5sMmFsx9uQhyEraqkeHoQo",
+      "etag": "DCE3fhU9JsUmqYnVn5PNOx7NDec",
       "id": "PLCvEm7XJ2JVw",
       "snippet": {
         "publishedAt": "2026-10-19T00:02:11.116177Z",
@@ -5781,7 +6135,7 @@
         "privacyStatus": "public"
       },
       "contentDetails": {
-        "itemCount": 8
+        "itemCount": 14
       }
     },
     "items": [
@@ -6207,6 +6561,360 @@
         "contentDetails": {
           "videoId": "m3z3X9QQxHc",
           "videoPublishedAt": "2026-12-18T03:47:15Z"
+        },
+        "status": {
+          "privacyStatus": "public"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "vrKFHwi5l5B_OrCTM2j7NSrVZt8",
+        "id": "UExDdkVtN1hKMkpWdy45NDk1REZENzhEMzU5MDQz",
+        "snippet": {
+          "publishedAt": "2026-12-23T02:13:49Z",
+          "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+          "title": "Зоар-Ваигаш-Как слушать истории бабушки с терпением-Рав Элиягу Бари",
+          "description": "История, которую бабушка рассказывает снова, может открыть нам её детство, семью и то, что мы ещё не успели спросить. Рав Элиягу Бари говорит о терпении к близким и о внимании, которое помогает услышать за знакомым рассказом живого человека.\n\nПолный урок: https://www.youtube.com/watch?v=6zqkaMM5q6o\n\nПрактический пример из урока по Зоару, Ваигаш, глава 9, §§95–96, с комментарием «Сулам». Семейная история — пояснение рава, а не цитата из Зоара.\n\n#Зоар #Ваигаш #Семья #РавЭлиягуБари",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/_b2jPrGO9A0/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/_b2jPrGO9A0/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/_b2jPrGO9A0/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/_b2jPrGO9A0/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/_b2jPrGO9A0/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            },
+            "shortsAspectRatio": {
+              "url": "https://i.ytimg.com/vi/_b2jPrGO9A0/sardefault.jpg",
+              "width": 1778,
+              "height": 3160
+            }
+          },
+          "channelTitle": "Rabbi Eliyahu Bari",
+          "playlistId": "PLCvEm7XJ2JVw",
+          "position": 8,
+          "resourceId": {
+            "kind": "youtube#video",
+            "videoId": "_b2jPrGO9A0"
+          },
+          "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+          "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
+        },
+        "contentDetails": {
+          "videoId": "_b2jPrGO9A0",
+          "videoPublishedAt": "2026-12-23T02:14:59Z"
+        },
+        "status": {
+          "privacyStatus": "public"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "YOF75eQ-Ahofx_boP-mWNN-Budw",
+        "id": "UExDdkVtN1hKMkpWdy5GNjNDRDREMDQxOThCMDQ2",
+        "snippet": {
+          "publishedAt": "2026-12-23T02:18:24Z",
+          "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+          "title": "Зоар-Ваигаш-Почему ссоры с родными идут не по плану-Рав Элиягу Бари",
+          "description": "После ссоры мы нередко заранее решаем, какие слова должны услышать. Но приглашение встретиться и погулять тоже может стать шагом навстречу. Рав Элиягу Бари на примере двух сестёр объясняет, почему примирению иногда нужны время и подходящее место.\n\nПолный урок: https://www.youtube.com/watch?v=6zqkaMM5q6o\n\nПрактический пример из урока по Зоару, Ваигаш, глава 9, §§95–96, с комментарием «Сулам». История о сёстрах — пояснение рава, а не цитата из Зоара.\n\n#Зоар #Ваигаш #Примирение #РавЭлиягуБари",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/l7Cdj7tSSFI/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/l7Cdj7tSSFI/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/l7Cdj7tSSFI/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/l7Cdj7tSSFI/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/l7Cdj7tSSFI/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            },
+            "shortsAspectRatio": {
+              "url": "https://i.ytimg.com/vi/l7Cdj7tSSFI/sardefault.jpg",
+              "width": 1778,
+              "height": 3160
+            }
+          },
+          "channelTitle": "Rabbi Eliyahu Bari",
+          "playlistId": "PLCvEm7XJ2JVw",
+          "position": 9,
+          "resourceId": {
+            "kind": "youtube#video",
+            "videoId": "l7Cdj7tSSFI"
+          },
+          "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+          "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
+        },
+        "contentDetails": {
+          "videoId": "l7Cdj7tSSFI",
+          "videoPublishedAt": "2026-12-23T02:20:33Z"
+        },
+        "status": {
+          "privacyStatus": "public"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "QgBq6JJfbcKDpv9HAyCTxPPRUdE",
+        "id": "UExDdkVtN1hKMkpWdy40NzZCMERDMjVEN0RFRThB",
+        "snippet": {
+          "publishedAt": "2026-12-23T02:20:46Z",
+          "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+          "title": "Зоар-Ваигаш-Главная ошибка при примирении с близкими-Рав Элиягу Бари",
+          "description": "Что происходит, когда мы ждём примирения только по своему сценарию? Рав Элиягу Бари предлагает дать близкому человеку возможность сказать то, что важно ему, и увидеть его шаг навстречу без заранее придуманных условий. Размышление на фоне встречи Йосефа с братьями.\n\nПолный урок: https://www.youtube.com/watch?v=6zqkaMM5q6o\n\nПрактическое объяснение из урока по Зоару, Ваигаш, глава 9, §§95–96, с комментарием «Сулам». Пример об ожидании извинений — пояснение рава.\n\n#Зоар #Ваигаш #Примирение #РавЭлиягуБари",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/Vu5zzxZvy90/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/Vu5zzxZvy90/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/Vu5zzxZvy90/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/Vu5zzxZvy90/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/Vu5zzxZvy90/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            },
+            "shortsAspectRatio": {
+              "url": "https://i.ytimg.com/vi/Vu5zzxZvy90/sardefault.jpg",
+              "width": 1778,
+              "height": 3160
+            }
+          },
+          "channelTitle": "Rabbi Eliyahu Bari",
+          "playlistId": "PLCvEm7XJ2JVw",
+          "position": 10,
+          "resourceId": {
+            "kind": "youtube#video",
+            "videoId": "Vu5zzxZvy90"
+          },
+          "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+          "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
+        },
+        "contentDetails": {
+          "videoId": "Vu5zzxZvy90",
+          "videoPublishedAt": "2026-12-23T02:24:16Z"
+        },
+        "status": {
+          "privacyStatus": "public"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "A9OHhOXpA4gJeB-P_j9adKYNLsw",
+        "id": "UExDdkVtN1hKMkpWdy5EMEEwRUY5M0RDRTU3NDJC",
+        "snippet": {
+          "publishedAt": "2026-12-23T02:22:36Z",
+          "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+          "title": "Зоар-Ваигаш-Почему не нужно решать конфликты сразу-Рав Элиягу Бари",
+          "description": "В трудном разговоре мы знаем лишь свою половину истории. Близкий человек может быть пока не готов объяснить свои чувства. Рав Элиягу Бари говорит о том, почему иногда разумнее выслушать, оставить место для следующей встречи и вернуться к вопросу позже.\n\nПолный урок: https://www.youtube.com/watch?v=6zqkaMM5q6o\n\nПрактическое объяснение из урока по Зоару, Ваигаш, глава 9, §§95–96, с комментарием «Сулам». Советы об общении — применение темы урока.\n\n#Зоар #Ваигаш #Терпение #РавЭлиягуБари",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/E6_GpA4T4e4/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/E6_GpA4T4e4/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/E6_GpA4T4e4/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/E6_GpA4T4e4/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/E6_GpA4T4e4/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            },
+            "shortsAspectRatio": {
+              "url": "https://i.ytimg.com/vi/E6_GpA4T4e4/sardefault.jpg",
+              "width": 1778,
+              "height": 3160
+            }
+          },
+          "channelTitle": "Rabbi Eliyahu Bari",
+          "playlistId": "PLCvEm7XJ2JVw",
+          "position": 11,
+          "resourceId": {
+            "kind": "youtube#video",
+            "videoId": "E6_GpA4T4e4"
+          },
+          "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+          "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
+        },
+        "contentDetails": {
+          "videoId": "E6_GpA4T4e4",
+          "videoPublishedAt": "2026-12-23T02:27:33Z"
+        },
+        "status": {
+          "privacyStatus": "public"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "adw8FOJiGXDWmW1FaBmRSgzbtzU",
+        "id": "UExDdkVtN1hKMkpWdy45ODRDNTg0QjA4NkFBNkQy",
+        "snippet": {
+          "publishedAt": "2026-12-23T02:25:13Z",
+          "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+          "title": "Зоар-Ваигаш-Как наладить отношения с взрослым сыном-Рав Элиягу Бари",
+          "description": "Отец и взрослый сын вместе убирают тарелки, но важный разговор ещё не состоялся. Может ли простое желание побыть рядом уже быть переменой? Рав Элиягу Бари объясняет, как заметить небольшой шаг к сближению и дать отношениям время.\n\nПолный урок: https://www.youtube.com/watch?v=6zqkaMM5q6o\n\nСемейный пример из урока по Зоару, Ваигаш, глава 9, §§95–96, с комментарием «Сулам». История об отце и сыне — пояснение рава, а не цитата из Зоара.\n\n#Зоар #Ваигаш #ОтцыИДети #РавЭлиягуБари",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/RFUmTdONijY/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/RFUmTdONijY/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/RFUmTdONijY/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/RFUmTdONijY/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/RFUmTdONijY/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            },
+            "shortsAspectRatio": {
+              "url": "https://i.ytimg.com/vi/RFUmTdONijY/sardefault.jpg",
+              "width": 1778,
+              "height": 3160
+            }
+          },
+          "channelTitle": "Rabbi Eliyahu Bari",
+          "playlistId": "PLCvEm7XJ2JVw",
+          "position": 12,
+          "resourceId": {
+            "kind": "youtube#video",
+            "videoId": "RFUmTdONijY"
+          },
+          "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+          "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
+        },
+        "contentDetails": {
+          "videoId": "RFUmTdONijY",
+          "videoPublishedAt": "2026-12-23T02:27:36Z"
+        },
+        "status": {
+          "privacyStatus": "public"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "JIB56iYvCqvoeMB-qI0Uu4TmwHo",
+        "id": "UExDdkVtN1hKMkpWdy4zMDg5MkQ5MEVDMEM1NTg2",
+        "snippet": {
+          "publishedAt": "2026-12-23T02:28:32Z",
+          "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+          "title": "Зоар-Ваигаш-Секрет разрешения любых конфликтов с близкими-Рав Элиягу Бари",
+          "description": "Терпение, понимание и гибкость помогают нам делать шаги к близким после обид и непонимания. Завершая урок о встрече Йосефа с братьями, Рав Элиягу Бари говорит о завышенных ожиданиях и о готовности дать отношениям время для восстановления.\n\nПолный урок: https://www.youtube.com/watch?v=6zqkaMM5q6o\n\nЗаключительное практическое размышление из урока по Зоару, Ваигаш, глава 9, §§95–96, с комментарием «Сулам». Применение к семейному общению принадлежит раву.\n\n#Зоар #Ваигаш #Отношения #РавЭлиягуБари",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/Mp7Q3sva-X0/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/Mp7Q3sva-X0/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/Mp7Q3sva-X0/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/Mp7Q3sva-X0/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/Mp7Q3sva-X0/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            },
+            "shortsAspectRatio": {
+              "url": "https://i.ytimg.com/vi/Mp7Q3sva-X0/sardefault.jpg",
+              "width": 1778,
+              "height": 3160
+            }
+          },
+          "channelTitle": "Rabbi Eliyahu Bari",
+          "playlistId": "PLCvEm7XJ2JVw",
+          "position": 13,
+          "resourceId": {
+            "kind": "youtube#video",
+            "videoId": "Mp7Q3sva-X0"
+          },
+          "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+          "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
+        },
+        "contentDetails": {
+          "videoId": "Mp7Q3sva-X0",
+          "videoPublishedAt": "2026-12-23T02:31:42Z"
         },
         "status": {
           "privacyStatus": "public"
@@ -20463,7 +21171,7 @@
   {
     "playlist": {
       "kind": "youtube#playlist",
-      "etag": "MnCEPE0EhrfSDaO7VbCVdQ68LB0",
+      "etag": "jJvD8oL3BZW6xfuDo2FUeprSOck",
       "id": "PLEpXRTckw6gw",
       "snippet": {
         "publishedAt": "2026-06-15T23:04:55.990129Z",
@@ -20508,7 +21216,7 @@
         "privacyStatus": "public"
       },
       "contentDetails": {
-        "itemCount": 124
+        "itemCount": 136
       }
     },
     "items": [
@@ -27223,6 +27931,709 @@
         "status": {
           "privacyStatus": "public"
         }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "kYzqHtHtuHdk60blty8JjWcreOI",
+        "id": "UExFcFhSVGNrdzZndy45MEI3NjgzMTVFQkZGODYx",
+        "snippet": {
+          "publishedAt": "2026-12-23T01:34:50Z",
+          "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+          "title": "Тайна Божественного суда | Врата Реинкарнации 27.5 | Рав Элиягу Бари",
+          "description": "Почему, согласно Аризалю, одинаковая мера суда неприменима к людям, чья внутренняя борьба так различна? В заключительном уроке Начала 27 Рав Элиягу Бари разбирает связь между корнем души, её очищением и усилием, которого требует борьба с дурным началом.\n\nДаже высокая нешама может проходить тяжёлое испытание при первом выходе из клипот. На примере корня Каина Аризаль объясняет, как великое добро сочетается с сильным сопротивлением и почему гвурот требуют очищения. Слова Торы «Твердыня, совершенно Его деяние» подводят к практическому выводу об осторожности в суждениях о духовном пути другого человека.\n\nВ конце урока — итог всего Начала 27: окружающий и внутренний свет, очищение корня Каина, первое воплощение души и испытания царя Давида.\n\nИсточник: «Шаар аГилгулим», Начало 27, раздел 5 и итог главы. Урок на русском языке по учению Аризаля.\n\n#ШаарГилгулим #Аризаль #Каббала #БожественныйСуд #РавЭлиягуБари",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/OMq5kez6awQ/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/OMq5kez6awQ/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/OMq5kez6awQ/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/OMq5kez6awQ/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/OMq5kez6awQ/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Rabbi Eliyahu Bari",
+          "playlistId": "PLEpXRTckw6gw",
+          "position": 124,
+          "resourceId": {
+            "kind": "youtube#video",
+            "videoId": "OMq5kez6awQ"
+          },
+          "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+          "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
+        },
+        "contentDetails": {
+          "videoId": "OMq5kez6awQ",
+          "videoPublishedAt": "2026-12-23T01:37:28Z"
+        },
+        "status": {
+          "privacyStatus": "public"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "9QOMTQzk6sEjMlroxRUqKbj-lq4",
+        "id": "UExFcFhSVGNrdzZndy4zNEMzQ0FDREY1MkE1RkQ1",
+        "snippet": {
+          "publishedAt": "2026-12-23T02:13:59Z",
+          "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+          "title": "Зоар-Ваигаш-Как слушать истории бабушки с терпением-Рав Элиягу Бари",
+          "description": "История, которую бабушка рассказывает снова, может открыть нам её детство, семью и то, что мы ещё не успели спросить. Рав Элиягу Бари говорит о терпении к близким и о внимании, которое помогает услышать за знакомым рассказом живого человека.\n\nПолный урок: https://www.youtube.com/watch?v=6zqkaMM5q6o\n\nПрактический пример из урока по Зоару, Ваигаш, глава 9, §§95–96, с комментарием «Сулам». Семейная история — пояснение рава, а не цитата из Зоара.\n\n#Зоар #Ваигаш #Семья #РавЭлиягуБари",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/_b2jPrGO9A0/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/_b2jPrGO9A0/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/_b2jPrGO9A0/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/_b2jPrGO9A0/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/_b2jPrGO9A0/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            },
+            "shortsAspectRatio": {
+              "url": "https://i.ytimg.com/vi/_b2jPrGO9A0/sardefault.jpg",
+              "width": 1778,
+              "height": 3160
+            }
+          },
+          "channelTitle": "Rabbi Eliyahu Bari",
+          "playlistId": "PLEpXRTckw6gw",
+          "position": 125,
+          "resourceId": {
+            "kind": "youtube#video",
+            "videoId": "_b2jPrGO9A0"
+          },
+          "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+          "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
+        },
+        "contentDetails": {
+          "videoId": "_b2jPrGO9A0",
+          "videoPublishedAt": "2026-12-23T02:14:59Z"
+        },
+        "status": {
+          "privacyStatus": "public"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "puxguw-Bh3aNmeFbUV5-ZOtKpAk",
+        "id": "UExFcFhSVGNrdzZndy5BQzRBQzNEOTgzNTU2QkZB",
+        "snippet": {
+          "publishedAt": "2026-12-23T02:18:24Z",
+          "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+          "title": "Зоар-Ваигаш-Почему ссоры с родными идут не по плану-Рав Элиягу Бари",
+          "description": "После ссоры мы нередко заранее решаем, какие слова должны услышать. Но приглашение встретиться и погулять тоже может стать шагом навстречу. Рав Элиягу Бари на примере двух сестёр объясняет, почему примирению иногда нужны время и подходящее место.\n\nПолный урок: https://www.youtube.com/watch?v=6zqkaMM5q6o\n\nПрактический пример из урока по Зоару, Ваигаш, глава 9, §§95–96, с комментарием «Сулам». История о сёстрах — пояснение рава, а не цитата из Зоара.\n\n#Зоар #Ваигаш #Примирение #РавЭлиягуБари",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/l7Cdj7tSSFI/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/l7Cdj7tSSFI/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/l7Cdj7tSSFI/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/l7Cdj7tSSFI/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/l7Cdj7tSSFI/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            },
+            "shortsAspectRatio": {
+              "url": "https://i.ytimg.com/vi/l7Cdj7tSSFI/sardefault.jpg",
+              "width": 1778,
+              "height": 3160
+            }
+          },
+          "channelTitle": "Rabbi Eliyahu Bari",
+          "playlistId": "PLEpXRTckw6gw",
+          "position": 126,
+          "resourceId": {
+            "kind": "youtube#video",
+            "videoId": "l7Cdj7tSSFI"
+          },
+          "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+          "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
+        },
+        "contentDetails": {
+          "videoId": "l7Cdj7tSSFI",
+          "videoPublishedAt": "2026-12-23T02:20:33Z"
+        },
+        "status": {
+          "privacyStatus": "public"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "CQNGMsxLvuTKsuXSDYsEp_CDZZ0",
+        "id": "UExFcFhSVGNrdzZndy5EN0U0NTk3NzIwMjUxN0M3",
+        "snippet": {
+          "publishedAt": "2026-12-23T02:20:46Z",
+          "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+          "title": "Зоар-Ваигаш-Главная ошибка при примирении с близкими-Рав Элиягу Бари",
+          "description": "Что происходит, когда мы ждём примирения только по своему сценарию? Рав Элиягу Бари предлагает дать близкому человеку возможность сказать то, что важно ему, и увидеть его шаг навстречу без заранее придуманных условий. Размышление на фоне встречи Йосефа с братьями.\n\nПолный урок: https://www.youtube.com/watch?v=6zqkaMM5q6o\n\nПрактическое объяснение из урока по Зоару, Ваигаш, глава 9, §§95–96, с комментарием «Сулам». Пример об ожидании извинений — пояснение рава.\n\n#Зоар #Ваигаш #Примирение #РавЭлиягуБари",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/Vu5zzxZvy90/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/Vu5zzxZvy90/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/Vu5zzxZvy90/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/Vu5zzxZvy90/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/Vu5zzxZvy90/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            },
+            "shortsAspectRatio": {
+              "url": "https://i.ytimg.com/vi/Vu5zzxZvy90/sardefault.jpg",
+              "width": 1778,
+              "height": 3160
+            }
+          },
+          "channelTitle": "Rabbi Eliyahu Bari",
+          "playlistId": "PLEpXRTckw6gw",
+          "position": 127,
+          "resourceId": {
+            "kind": "youtube#video",
+            "videoId": "Vu5zzxZvy90"
+          },
+          "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+          "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
+        },
+        "contentDetails": {
+          "videoId": "Vu5zzxZvy90",
+          "videoPublishedAt": "2026-12-23T02:24:16Z"
+        },
+        "status": {
+          "privacyStatus": "public"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "1SvjPWUpeYkXNWjmlzYiBn2l_hI",
+        "id": "UExFcFhSVGNrdzZndy44M0Q5MzQ0QTcwQzFDMjc5",
+        "snippet": {
+          "publishedAt": "2026-12-23T02:22:36Z",
+          "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+          "title": "Зоар-Ваигаш-Почему не нужно решать конфликты сразу-Рав Элиягу Бари",
+          "description": "В трудном разговоре мы знаем лишь свою половину истории. Близкий человек может быть пока не готов объяснить свои чувства. Рав Элиягу Бари говорит о том, почему иногда разумнее выслушать, оставить место для следующей встречи и вернуться к вопросу позже.\n\nПолный урок: https://www.youtube.com/watch?v=6zqkaMM5q6o\n\nПрактическое объяснение из урока по Зоару, Ваигаш, глава 9, §§95–96, с комментарием «Сулам». Советы об общении — применение темы урока.\n\n#Зоар #Ваигаш #Терпение #РавЭлиягуБари",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/E6_GpA4T4e4/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/E6_GpA4T4e4/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/E6_GpA4T4e4/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/E6_GpA4T4e4/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/E6_GpA4T4e4/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            },
+            "shortsAspectRatio": {
+              "url": "https://i.ytimg.com/vi/E6_GpA4T4e4/sardefault.jpg",
+              "width": 1778,
+              "height": 3160
+            }
+          },
+          "channelTitle": "Rabbi Eliyahu Bari",
+          "playlistId": "PLEpXRTckw6gw",
+          "position": 128,
+          "resourceId": {
+            "kind": "youtube#video",
+            "videoId": "E6_GpA4T4e4"
+          },
+          "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+          "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
+        },
+        "contentDetails": {
+          "videoId": "E6_GpA4T4e4",
+          "videoPublishedAt": "2026-12-23T02:27:33Z"
+        },
+        "status": {
+          "privacyStatus": "public"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "C5EbCBrzuGPHRu00xq55AyculB4",
+        "id": "UExFcFhSVGNrdzZndy4wMEMyQTBBOTUwNTM0OUFG",
+        "snippet": {
+          "publishedAt": "2026-12-23T02:25:13Z",
+          "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+          "title": "Зоар-Ваигаш-Как наладить отношения с взрослым сыном-Рав Элиягу Бари",
+          "description": "Отец и взрослый сын вместе убирают тарелки, но важный разговор ещё не состоялся. Может ли простое желание побыть рядом уже быть переменой? Рав Элиягу Бари объясняет, как заметить небольшой шаг к сближению и дать отношениям время.\n\nПолный урок: https://www.youtube.com/watch?v=6zqkaMM5q6o\n\nСемейный пример из урока по Зоару, Ваигаш, глава 9, §§95–96, с комментарием «Сулам». История об отце и сыне — пояснение рава, а не цитата из Зоара.\n\n#Зоар #Ваигаш #ОтцыИДети #РавЭлиягуБари",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/RFUmTdONijY/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/RFUmTdONijY/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/RFUmTdONijY/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/RFUmTdONijY/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/RFUmTdONijY/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            },
+            "shortsAspectRatio": {
+              "url": "https://i.ytimg.com/vi/RFUmTdONijY/sardefault.jpg",
+              "width": 1778,
+              "height": 3160
+            }
+          },
+          "channelTitle": "Rabbi Eliyahu Bari",
+          "playlistId": "PLEpXRTckw6gw",
+          "position": 129,
+          "resourceId": {
+            "kind": "youtube#video",
+            "videoId": "RFUmTdONijY"
+          },
+          "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+          "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
+        },
+        "contentDetails": {
+          "videoId": "RFUmTdONijY",
+          "videoPublishedAt": "2026-12-23T02:27:36Z"
+        },
+        "status": {
+          "privacyStatus": "public"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "fMUoABsYZN9jX8SZb3D-45u4sCw",
+        "id": "UExFcFhSVGNrdzZndy5FQjcyRDZBMEMyNTY3OTdE",
+        "snippet": {
+          "publishedAt": "2026-12-23T02:28:32Z",
+          "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+          "title": "Зоар-Ваигаш-Секрет разрешения любых конфликтов с близкими-Рав Элиягу Бари",
+          "description": "Терпение, понимание и гибкость помогают нам делать шаги к близким после обид и непонимания. Завершая урок о встрече Йосефа с братьями, Рав Элиягу Бари говорит о завышенных ожиданиях и о готовности дать отношениям время для восстановления.\n\nПолный урок: https://www.youtube.com/watch?v=6zqkaMM5q6o\n\nЗаключительное практическое размышление из урока по Зоару, Ваигаш, глава 9, §§95–96, с комментарием «Сулам». Применение к семейному общению принадлежит раву.\n\n#Зоар #Ваигаш #Отношения #РавЭлиягуБари",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/Mp7Q3sva-X0/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/Mp7Q3sva-X0/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/Mp7Q3sva-X0/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/Mp7Q3sva-X0/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/Mp7Q3sva-X0/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            },
+            "shortsAspectRatio": {
+              "url": "https://i.ytimg.com/vi/Mp7Q3sva-X0/sardefault.jpg",
+              "width": 1778,
+              "height": 3160
+            }
+          },
+          "channelTitle": "Rabbi Eliyahu Bari",
+          "playlistId": "PLEpXRTckw6gw",
+          "position": 130,
+          "resourceId": {
+            "kind": "youtube#video",
+            "videoId": "Mp7Q3sva-X0"
+          },
+          "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+          "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
+        },
+        "contentDetails": {
+          "videoId": "Mp7Q3sva-X0",
+          "videoPublishedAt": "2026-12-23T02:31:42Z"
+        },
+        "status": {
+          "privacyStatus": "public"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "Ig-GDXdsBE2HmbzfLeYMsLRC-Ow",
+        "id": "UExFcFhSVGNrdzZndy44REI4QUZDRDI5MDc4Q0NF",
+        "snippet": {
+          "publishedAt": "2026-12-23T02:40:31Z",
+          "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+          "title": "Аризаль-Почему за малый грех наказывают строго-Врата Реинкарнации 27-5",
+          "description": "Почему мера Божественного суда может различаться? В разборе учения Аризаля Рав Элиягу Бари объясняет связь ответственности человека с корнем души, степенью её очищения и тяжестью внутренней борьбы. Речь о духовных различиях, которые невозможно оценить по одной внешней картине.\n\nПолный урок: https://www.youtube.com/watch?v=OMq5kez6awQ\n\nИсточник: «Шаар аГилгулим» («Врата Реинкарнации»), Начало 27, раздел 5; учение Аризаля в записи рава Хаима Виталя.\n\n#Аризаль #ШаарГилгулим #БожественныйСуд #РавЭлиягуБари",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/eRtxDfQUQwQ/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/eRtxDfQUQwQ/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/eRtxDfQUQwQ/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/eRtxDfQUQwQ/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/eRtxDfQUQwQ/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            },
+            "shortsAspectRatio": {
+              "url": "https://i.ytimg.com/vi/eRtxDfQUQwQ/sardefault.jpg",
+              "width": 1778,
+              "height": 3160
+            }
+          },
+          "channelTitle": "Rabbi Eliyahu Bari",
+          "playlistId": "PLEpXRTckw6gw",
+          "position": 131,
+          "resourceId": {
+            "kind": "youtube#video",
+            "videoId": "eRtxDfQUQwQ"
+          },
+          "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+          "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
+        },
+        "contentDetails": {
+          "videoId": "eRtxDfQUQwQ",
+          "videoPublishedAt": "2026-12-23T02:42:36Z"
+        },
+        "status": {
+          "privacyStatus": "public"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "gUrRvNzl_Nt7zsY2cOlHwB9eDw8",
+        "id": "UExFcFhSVGNrdzZndy40ODU2MTBGM0M5MkIwQzU0",
+        "snippet": {
+          "publishedAt": "2026-12-23T02:43:17Z",
+          "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+          "title": "Аризаль-Секрет огромной силы и падения душ Каина-Врата Реинкарнации 27-5",
+          "description": "Большая духовная сила может сопровождаться тяжёлой борьбой. Рав Элиягу Бари разбирает учение Аризаля о корне Каина: великом добре, примеси клипот и опасности падения. Почему о таком корне нельзя судить только по его внешнему проявлению?\n\nПолный урок: https://www.youtube.com/watch?v=OMq5kez6awQ\n\nИсточник: «Шаар аГилгулим» («Врата Реинкарнации»), Начало 27, раздел 5; учение Аризаля в записи рава Хаима Виталя.\n\n#Аризаль #КореньКаина #ШаарГилгулим #РавЭлиягуБари",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/ngLkAccAUVA/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/ngLkAccAUVA/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/ngLkAccAUVA/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/ngLkAccAUVA/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/ngLkAccAUVA/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            },
+            "shortsAspectRatio": {
+              "url": "https://i.ytimg.com/vi/ngLkAccAUVA/sardefault.jpg",
+              "width": 1778,
+              "height": 3160
+            }
+          },
+          "channelTitle": "Rabbi Eliyahu Bari",
+          "playlistId": "PLEpXRTckw6gw",
+          "position": 132,
+          "resourceId": {
+            "kind": "youtube#video",
+            "videoId": "ngLkAccAUVA"
+          },
+          "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+          "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
+        },
+        "contentDetails": {
+          "videoId": "ngLkAccAUVA",
+          "videoPublishedAt": "2026-12-23T02:44:58Z"
+        },
+        "status": {
+          "privacyStatus": "public"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "DSmv4MuhtLjtYO2ISkpZiYZELzQ",
+        "id": "UExFcFhSVGNrdzZndy42RDgxQ0M2OUIwREZCNjZF",
+        "snippet": {
+          "publishedAt": "2026-12-23T02:45:47Z",
+          "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+          "title": "Аризаль-Откуда берётся разрушительная сила в душе-Врата Реинкарнации 27-5",
+          "description": "Сила суда и ограничения сама по себе не является злом. Рав Элиягу Бари объясняет, почему к неисправленным гвурот могут присоединяться клипот и что означает их «подслащение». В учении о корне Каина исправление связано с очищением силы и её включением в святость.\n\nПолный урок: https://www.youtube.com/watch?v=OMq5kez6awQ\n\nИсточник: «Шаар аГилгулим» («Врата Реинкарнации»), Начало 27, раздел 5; учение Аризаля в записи рава Хаима Виталя.\n\n#Аризаль #Гвурот #КореньКаина #РавЭлиягуБари",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/JsR_KVo6LiM/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/JsR_KVo6LiM/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/JsR_KVo6LiM/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/JsR_KVo6LiM/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/JsR_KVo6LiM/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            },
+            "shortsAspectRatio": {
+              "url": "https://i.ytimg.com/vi/JsR_KVo6LiM/sardefault.jpg",
+              "width": 1778,
+              "height": 3160
+            }
+          },
+          "channelTitle": "Rabbi Eliyahu Bari",
+          "playlistId": "PLEpXRTckw6gw",
+          "position": 133,
+          "resourceId": {
+            "kind": "youtube#video",
+            "videoId": "JsR_KVo6LiM"
+          },
+          "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+          "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
+        },
+        "contentDetails": {
+          "videoId": "JsR_KVo6LiM",
+          "videoPublishedAt": "2026-12-23T02:48:09Z"
+        },
+        "status": {
+          "privacyStatus": "public"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "WWOlIqRGWsN_p30WPduDikmt0G4",
+        "id": "UExFcFhSVGNrdzZndy40MzEwNkU4RUE0MjhBRjg4",
+        "snippet": {
+          "publishedAt": "2026-12-23T02:47:44Z",
+          "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+          "title": "Аризаль-Почему высокая душа страдает от депрессии-Врата Реинкарнации 27-5",
+          "description": "Почему высокая душа может проходить тяжёлые внутренние испытания? Рав Элиягу Бари возвращается к учению Аризаля о первом выходе души из клипот и борьбе с дурным началом. На примере царя Давида он объясняет, почему духовный путь человека нельзя оценивать поверхностно.\n\nПолный урок: https://www.youtube.com/watch?v=OMq5kez6awQ\n\nИсточник: «Шаар аГилгулим» («Врата Реинкарнации»), Начало 27, раздел 5 и итог главы; учение Аризаля в записи рава Хаима Виталя.\n\n#Аризаль #Душа #ШаарГилгулим #РавЭлиягуБари",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/6vAHfw5ezic/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/6vAHfw5ezic/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/6vAHfw5ezic/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/6vAHfw5ezic/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/6vAHfw5ezic/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            },
+            "shortsAspectRatio": {
+              "url": "https://i.ytimg.com/vi/6vAHfw5ezic/sardefault.jpg",
+              "width": 1778,
+              "height": 3160
+            }
+          },
+          "channelTitle": "Rabbi Eliyahu Bari",
+          "playlistId": "PLEpXRTckw6gw",
+          "position": 134,
+          "resourceId": {
+            "kind": "youtube#video",
+            "videoId": "6vAHfw5ezic"
+          },
+          "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+          "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
+        },
+        "contentDetails": {
+          "videoId": "6vAHfw5ezic",
+          "videoPublishedAt": "2026-12-23T02:48:48Z"
+        },
+        "status": {
+          "privacyStatus": "public"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "XV7iyUAlZfWpe4-tjAhrUl5qmcw",
+        "id": "UExFcFhSVGNrdzZndy5DODY2Qzc5Mzc1QkZEQ0NF",
+        "snippet": {
+          "publishedAt": "2026-12-23T02:49:14Z",
+          "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+          "title": "Аризаль-Почему нельзя судить людей по поступкам-Врата Реинкарнации 27-5",
+          "description": "По внешней картине мы не знаем всей внутренней борьбы человека. Подводя итог уроку, Рав Элиягу Бари объясняет, почему нельзя поспешно рассуждать о мере Божественного суда: нам неизвестны корень души, стадия её очищения и сила сопротивления, которое ей приходится преодолевать.\n\nПолный урок: https://www.youtube.com/watch?v=OMq5kez6awQ\n\nИсточник: «Шаар аГилгулим» («Врата Реинкарнации»), Начало 27, раздел 5 и итог главы; учение Аризаля в записи рава Хаима Виталя.\n\n#Аризаль #ШаарГилгулим #НеСуди #РавЭлиягуБари",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/187gAvKdTUU/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/187gAvKdTUU/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/187gAvKdTUU/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/187gAvKdTUU/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/187gAvKdTUU/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            },
+            "shortsAspectRatio": {
+              "url": "https://i.ytimg.com/vi/187gAvKdTUU/sardefault.jpg",
+              "width": 1778,
+              "height": 3160
+            }
+          },
+          "channelTitle": "Rabbi Eliyahu Bari",
+          "playlistId": "PLEpXRTckw6gw",
+          "position": 135,
+          "resourceId": {
+            "kind": "youtube#video",
+            "videoId": "187gAvKdTUU"
+          },
+          "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+          "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
+        },
+        "contentDetails": {
+          "videoId": "187gAvKdTUU",
+          "videoPublishedAt": "2026-12-23T02:50:01Z"
+        },
+        "status": {
+          "privacyStatus": "public"
+        }
       }
     ]
   },
@@ -27769,7 +29180,7 @@
   {
     "playlist": {
       "kind": "youtube#playlist",
-      "etag": "r1jBxFt7oSEO8h8YRlsFxIUQ9ug",
+      "etag": "u-gZ_T0fcTjn25FNIOAEIajZIp8",
       "id": "PLDKe3hTC3IludiafvzeX5e332vc69yG0T",
       "snippet": {
         "publishedAt": "2026-06-12T01:33:43.857992Z",
@@ -27814,7 +29225,7 @@
         "privacyStatus": "public"
       },
       "contentDetails": {
-        "itemCount": 70
+        "itemCount": 75
       }
     },
     "items": [
@@ -31633,6 +33044,301 @@
         "contentDetails": {
           "videoId": "m3z3X9QQxHc",
           "videoPublishedAt": "2026-12-18T03:47:15Z"
+        },
+        "status": {
+          "privacyStatus": "public"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "mGDVKv7ycJvn-toq3hMCti0TKMw",
+        "id": "UExES2UzaFRDM0lsdWRpYWZ2emVYNWUzMzJ2YzY5eUcwVC42RTNCOEMxREI3Q0VDMjU2",
+        "snippet": {
+          "publishedAt": "2026-12-23T02:18:42Z",
+          "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+          "title": "Зоар-Ваигаш-Почему ссоры с родными идут не по плану-Рав Элиягу Бари",
+          "description": "После ссоры мы нередко заранее решаем, какие слова должны услышать. Но приглашение встретиться и погулять тоже может стать шагом навстречу. Рав Элиягу Бари на примере двух сестёр объясняет, почему примирению иногда нужны время и подходящее место.\n\nПолный урок: https://www.youtube.com/watch?v=6zqkaMM5q6o\n\nПрактический пример из урока по Зоару, Ваигаш, глава 9, §§95–96, с комментарием «Сулам». История о сёстрах — пояснение рава, а не цитата из Зоара.\n\n#Зоар #Ваигаш #Примирение #РавЭлиягуБари",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/l7Cdj7tSSFI/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/l7Cdj7tSSFI/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/l7Cdj7tSSFI/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/l7Cdj7tSSFI/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/l7Cdj7tSSFI/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            },
+            "shortsAspectRatio": {
+              "url": "https://i.ytimg.com/vi/l7Cdj7tSSFI/sardefault.jpg",
+              "width": 1778,
+              "height": 3160
+            }
+          },
+          "channelTitle": "Rabbi Eliyahu Bari",
+          "playlistId": "PLDKe3hTC3IludiafvzeX5e332vc69yG0T",
+          "position": 70,
+          "resourceId": {
+            "kind": "youtube#video",
+            "videoId": "l7Cdj7tSSFI"
+          },
+          "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+          "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
+        },
+        "contentDetails": {
+          "videoId": "l7Cdj7tSSFI",
+          "videoPublishedAt": "2026-12-23T02:20:33Z"
+        },
+        "status": {
+          "privacyStatus": "public"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "JNxfjMc3x9orq3sfOFqk70CAexE",
+        "id": "UExES2UzaFRDM0lsdWRpYWZ2emVYNWUzMzJ2YzY5eUcwVC43QzNCNkZENzIyMDY2MjZB",
+        "snippet": {
+          "publishedAt": "2026-12-23T02:20:46Z",
+          "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+          "title": "Зоар-Ваигаш-Главная ошибка при примирении с близкими-Рав Элиягу Бари",
+          "description": "Что происходит, когда мы ждём примирения только по своему сценарию? Рав Элиягу Бари предлагает дать близкому человеку возможность сказать то, что важно ему, и увидеть его шаг навстречу без заранее придуманных условий. Размышление на фоне встречи Йосефа с братьями.\n\nПолный урок: https://www.youtube.com/watch?v=6zqkaMM5q6o\n\nПрактическое объяснение из урока по Зоару, Ваигаш, глава 9, §§95–96, с комментарием «Сулам». Пример об ожидании извинений — пояснение рава.\n\n#Зоар #Ваигаш #Примирение #РавЭлиягуБари",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/Vu5zzxZvy90/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/Vu5zzxZvy90/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/Vu5zzxZvy90/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/Vu5zzxZvy90/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/Vu5zzxZvy90/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            },
+            "shortsAspectRatio": {
+              "url": "https://i.ytimg.com/vi/Vu5zzxZvy90/sardefault.jpg",
+              "width": 1778,
+              "height": 3160
+            }
+          },
+          "channelTitle": "Rabbi Eliyahu Bari",
+          "playlistId": "PLDKe3hTC3IludiafvzeX5e332vc69yG0T",
+          "position": 71,
+          "resourceId": {
+            "kind": "youtube#video",
+            "videoId": "Vu5zzxZvy90"
+          },
+          "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+          "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
+        },
+        "contentDetails": {
+          "videoId": "Vu5zzxZvy90",
+          "videoPublishedAt": "2026-12-23T02:24:16Z"
+        },
+        "status": {
+          "privacyStatus": "public"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "HIkwri3iUk-gJOCgIzgV4_PItmk",
+        "id": "UExES2UzaFRDM0lsdWRpYWZ2emVYNWUzMzJ2YzY5eUcwVC5EQkE3RTJCQTJEQkFBQTcz",
+        "snippet": {
+          "publishedAt": "2026-12-23T02:22:36Z",
+          "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+          "title": "Зоар-Ваигаш-Почему не нужно решать конфликты сразу-Рав Элиягу Бари",
+          "description": "В трудном разговоре мы знаем лишь свою половину истории. Близкий человек может быть пока не готов объяснить свои чувства. Рав Элиягу Бари говорит о том, почему иногда разумнее выслушать, оставить место для следующей встречи и вернуться к вопросу позже.\n\nПолный урок: https://www.youtube.com/watch?v=6zqkaMM5q6o\n\nПрактическое объяснение из урока по Зоару, Ваигаш, глава 9, §§95–96, с комментарием «Сулам». Советы об общении — применение темы урока.\n\n#Зоар #Ваигаш #Терпение #РавЭлиягуБари",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/E6_GpA4T4e4/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/E6_GpA4T4e4/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/E6_GpA4T4e4/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/E6_GpA4T4e4/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/E6_GpA4T4e4/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            },
+            "shortsAspectRatio": {
+              "url": "https://i.ytimg.com/vi/E6_GpA4T4e4/sardefault.jpg",
+              "width": 1778,
+              "height": 3160
+            }
+          },
+          "channelTitle": "Rabbi Eliyahu Bari",
+          "playlistId": "PLDKe3hTC3IludiafvzeX5e332vc69yG0T",
+          "position": 72,
+          "resourceId": {
+            "kind": "youtube#video",
+            "videoId": "E6_GpA4T4e4"
+          },
+          "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+          "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
+        },
+        "contentDetails": {
+          "videoId": "E6_GpA4T4e4",
+          "videoPublishedAt": "2026-12-23T02:27:33Z"
+        },
+        "status": {
+          "privacyStatus": "public"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "6mFNqfu96IC1r0cDx1F_2Z2GFD8",
+        "id": "UExES2UzaFRDM0lsdWRpYWZ2emVYNWUzMzJ2YzY5eUcwVC4yQzk4QTA5QjkzMTFFOEI1",
+        "snippet": {
+          "publishedAt": "2026-12-23T02:25:13Z",
+          "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+          "title": "Зоар-Ваигаш-Как наладить отношения с взрослым сыном-Рав Элиягу Бари",
+          "description": "Отец и взрослый сын вместе убирают тарелки, но важный разговор ещё не состоялся. Может ли простое желание побыть рядом уже быть переменой? Рав Элиягу Бари объясняет, как заметить небольшой шаг к сближению и дать отношениям время.\n\nПолный урок: https://www.youtube.com/watch?v=6zqkaMM5q6o\n\nСемейный пример из урока по Зоару, Ваигаш, глава 9, §§95–96, с комментарием «Сулам». История об отце и сыне — пояснение рава, а не цитата из Зоара.\n\n#Зоар #Ваигаш #ОтцыИДети #РавЭлиягуБари",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/RFUmTdONijY/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/RFUmTdONijY/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/RFUmTdONijY/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/RFUmTdONijY/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/RFUmTdONijY/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            },
+            "shortsAspectRatio": {
+              "url": "https://i.ytimg.com/vi/RFUmTdONijY/sardefault.jpg",
+              "width": 1778,
+              "height": 3160
+            }
+          },
+          "channelTitle": "Rabbi Eliyahu Bari",
+          "playlistId": "PLDKe3hTC3IludiafvzeX5e332vc69yG0T",
+          "position": 73,
+          "resourceId": {
+            "kind": "youtube#video",
+            "videoId": "RFUmTdONijY"
+          },
+          "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+          "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
+        },
+        "contentDetails": {
+          "videoId": "RFUmTdONijY",
+          "videoPublishedAt": "2026-12-23T02:27:36Z"
+        },
+        "status": {
+          "privacyStatus": "public"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "zb3EwMgCg-ukNbz88Yc3Mu4nkO8",
+        "id": "UExES2UzaFRDM0lsdWRpYWZ2emVYNWUzMzJ2YzY5eUcwVC45NDlDQUFFOThDMTAxQjUw",
+        "snippet": {
+          "publishedAt": "2026-12-23T02:28:32Z",
+          "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+          "title": "Зоар-Ваигаш-Секрет разрешения любых конфликтов с близкими-Рав Элиягу Бари",
+          "description": "Терпение, понимание и гибкость помогают нам делать шаги к близким после обид и непонимания. Завершая урок о встрече Йосефа с братьями, Рав Элиягу Бари говорит о завышенных ожиданиях и о готовности дать отношениям время для восстановления.\n\nПолный урок: https://www.youtube.com/watch?v=6zqkaMM5q6o\n\nЗаключительное практическое размышление из урока по Зоару, Ваигаш, глава 9, §§95–96, с комментарием «Сулам». Применение к семейному общению принадлежит раву.\n\n#Зоар #Ваигаш #Отношения #РавЭлиягуБари",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/Mp7Q3sva-X0/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/Mp7Q3sva-X0/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/Mp7Q3sva-X0/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/Mp7Q3sva-X0/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/Mp7Q3sva-X0/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            },
+            "shortsAspectRatio": {
+              "url": "https://i.ytimg.com/vi/Mp7Q3sva-X0/sardefault.jpg",
+              "width": 1778,
+              "height": 3160
+            }
+          },
+          "channelTitle": "Rabbi Eliyahu Bari",
+          "playlistId": "PLDKe3hTC3IludiafvzeX5e332vc69yG0T",
+          "position": 74,
+          "resourceId": {
+            "kind": "youtube#video",
+            "videoId": "Mp7Q3sva-X0"
+          },
+          "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+          "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
+        },
+        "contentDetails": {
+          "videoId": "Mp7Q3sva-X0",
+          "videoPublishedAt": "2026-12-23T02:31:42Z"
         },
         "status": {
           "privacyStatus": "public"
@@ -50543,7 +52249,7 @@
   {
     "playlist": {
       "kind": "youtube#playlist",
-      "etag": "qsu6OKaquITNJLDy-fBc_7J-KFQ",
+      "etag": "_j1Y-AS1ufJwM8qDXbyWN4Po-MU",
       "id": "PLDKe3hTC3IltYu-zKK-ZeUkz6aENGY6wH",
       "snippet": {
         "publishedAt": "2024-12-11T02:03:53.336621Z",
@@ -50578,7 +52284,7 @@
         "privacyStatus": "public"
       },
       "contentDetails": {
-        "itemCount": 53
+        "itemCount": 54
       }
     },
     "items": [
@@ -53096,6 +54802,60 @@
         "contentDetails": {
           "videoId": "9w3Snn9jMUU",
           "videoPublishedAt": "2026-12-02T01:25:38Z"
+        },
+        "status": {
+          "privacyStatus": "public"
+        }
+      },
+      {
+        "kind": "youtube#playlistItem",
+        "etag": "UKJCFp7o70cglJeQq92ClcJiPOc",
+        "id": "UExES2UzaFRDM0lsdFl1LXpLSy1aZVVrejZhRU5HWTZ3SC43NERCMDIzQzFBMERCMEE3",
+        "snippet": {
+          "publishedAt": "2026-12-23T01:35:05Z",
+          "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+          "title": "Тайна Божественного суда | Врата Реинкарнации 27.5 | Рав Элиягу Бари",
+          "description": "Почему, согласно Аризалю, одинаковая мера суда неприменима к людям, чья внутренняя борьба так различна? В заключительном уроке Начала 27 Рав Элиягу Бари разбирает связь между корнем души, её очищением и усилием, которого требует борьба с дурным началом.\n\nДаже высокая нешама может проходить тяжёлое испытание при первом выходе из клипот. На примере корня Каина Аризаль объясняет, как великое добро сочетается с сильным сопротивлением и почему гвурот требуют очищения. Слова Торы «Твердыня, совершенно Его деяние» подводят к практическому выводу об осторожности в суждениях о духовном пути другого человека.\n\nВ конце урока — итог всего Начала 27: окружающий и внутренний свет, очищение корня Каина, первое воплощение души и испытания царя Давида.\n\nИсточник: «Шаар аГилгулим», Начало 27, раздел 5 и итог главы. Урок на русском языке по учению Аризаля.\n\n#ШаарГилгулим #Аризаль #Каббала #БожественныйСуд #РавЭлиягуБари",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/OMq5kez6awQ/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/OMq5kez6awQ/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/OMq5kez6awQ/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/OMq5kez6awQ/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/OMq5kez6awQ/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Rabbi Eliyahu Bari",
+          "playlistId": "PLDKe3hTC3IltYu-zKK-ZeUkz6aENGY6wH",
+          "position": 53,
+          "resourceId": {
+            "kind": "youtube#video",
+            "videoId": "OMq5kez6awQ"
+          },
+          "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+          "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
+        },
+        "contentDetails": {
+          "videoId": "OMq5kez6awQ",
+          "videoPublishedAt": "2026-12-23T01:37:28Z"
         },
         "status": {
           "privacyStatus": "public"
