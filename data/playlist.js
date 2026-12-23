@@ -12,6 +12,22 @@
         "items": [],
         "children": [
           {
+            "id": "PLa3PJUGRwYmI",
+            "title": "[RU] Врата Реинкарнации - Аризаль - короткие выдержки из уроков",
+            "tags": [
+              "torah",
+              "rbari"
+            ],
+            "items": [
+              "JsR_KVo6LiM",
+              "6vAHfw5ezic",
+              "eRtxDfQUQwQ",
+              "187gAvKdTUU",
+              "ngLkAccAUVA"
+            ],
+            "children": []
+          },
+          {
             "id": "PLEgt33pssVXM",
             "title": "[RU] Зоар Микец: тревожный сон фараона",
             "tags": [
