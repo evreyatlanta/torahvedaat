@@ -1,6 +1,124 @@
 [
   {
     "kind": "youtube#playlistItem",
+    "etag": "rfs7k17Xq60T1Zpwc9W6ETmlJrU",
+    "id": "VVVqLTJFN2hqS01iODBvVGhDV2pKM0R3LllGN0xxSkJ4czlF",
+    "snippet": {
+      "publishedAt": "2026-12-24T03:14:52Z",
+      "channelId": "UCj-2E7hjKMb80oThCWjJ3Dw",
+      "title": "Комментарии для Субботнего Стола - глава \"ВАЙЕХИ\"",
+      "description": "",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/YF7LqJBxs9E/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/YF7LqJBxs9E/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/YF7LqJBxs9E/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/YF7LqJBxs9E/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/YF7LqJBxs9E/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        },
+        "fhd": {
+          "url": "https://i.ytimg.com/vi/YF7LqJBxs9E/fhddefault.jpg",
+          "width": 1920,
+          "height": 1080
+        }
+      },
+      "channelTitle": "Тора ве-Даат",
+      "playlistId": "UUj-2E7hjKMb80oThCWjJ3Dw",
+      "position": 0,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "YF7LqJBxs9E"
+      },
+      "videoOwnerChannelTitle": "Тора ве-Даат",
+      "videoOwnerChannelId": "UCj-2E7hjKMb80oThCWjJ3Dw"
+    },
+    "contentDetails": {
+      "videoId": "YF7LqJBxs9E",
+      "videoPublishedAt": "2026-12-24T03:14:52Z"
+    },
+    "status": {
+      "privacyStatus": "public"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
+    "etag": "kYxXh0-I3Z3iqL4w6qVFFlj5IwI",
+    "id": "VVVqLTJFN2hqS01iODBvVGhDV2pKM0R3LmI1bExtVTcxeXQ0",
+    "snippet": {
+      "publishedAt": "2026-12-24T02:49:11Z",
+      "channelId": "UCj-2E7hjKMb80oThCWjJ3Dw",
+      "title": "Книга Двенадцати. Урок 98. Книга Пророка Зехарии: \"ТРИДЦАТЬ СЕРЕБРЕНИКОВ\".",
+      "description": "",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/b5lLmU71yt4/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/b5lLmU71yt4/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/b5lLmU71yt4/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/b5lLmU71yt4/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/b5lLmU71yt4/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        },
+        "fhd": {
+          "url": "https://i.ytimg.com/vi/b5lLmU71yt4/fhddefault.jpg",
+          "width": 1920,
+          "height": 1080
+        }
+      },
+      "channelTitle": "Тора ве-Даат",
+      "playlistId": "UUj-2E7hjKMb80oThCWjJ3Dw",
+      "position": 1,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "b5lLmU71yt4"
+      },
+      "videoOwnerChannelTitle": "Тора ве-Даат",
+      "videoOwnerChannelId": "UCj-2E7hjKMb80oThCWjJ3Dw"
+    },
+    "contentDetails": {
+      "videoId": "b5lLmU71yt4",
+      "videoPublishedAt": "2026-12-24T02:49:11Z"
+    },
+    "status": {
+      "privacyStatus": "public"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
     "etag": "C6Uhc0TDEmPEjWMhmzOU3NlfN2k",
     "id": "VVVqLTJFN2hqS01iODBvVGhDV2pKM0R3LlZlTkVQejFtWmRJ",
     "snippet": {

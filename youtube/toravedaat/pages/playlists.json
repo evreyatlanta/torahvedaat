@@ -1,7 +1,7 @@
 [
   {
     "kind": "youtube#playlistListResponse",
-    "etag": "wREspdDwJ0KyleizRjM8crv9tCw",
+    "etag": "7Ton2UP0ktsfKgZcdNduaexXh9o",
     "nextPageToken": "CDIQAA",
     "pageInfo": {
       "totalResults": 56,
@@ -10,7 +10,7 @@
     "items": [
       {
         "kind": "youtube#playlist",
-        "etag": "KULhm2qeNqFtuKUg-0YM2AbqWqo",
+        "etag": "0_HOT3r00WFkUGRPY5PQyQOvv40",
         "id": "PLW28qGxPmmbrZElca1SzLDg-AwqPCNxVh",
         "snippet": {
           "publishedAt": "2025-11-26T20:58:38.682502Z",
@@ -19,32 +19,32 @@
           "description": "",
           "thumbnails": {
             "default": {
-              "url": "https://i.ytimg.com/vi/Jv5vUKQr_KI/default.jpg",
+              "url": "https://i.ytimg.com/vi/YF7LqJBxs9E/default.jpg",
               "width": 120,
               "height": 90
             },
             "medium": {
-              "url": "https://i.ytimg.com/vi/Jv5vUKQr_KI/mqdefault.jpg",
+              "url": "https://i.ytimg.com/vi/YF7LqJBxs9E/mqdefault.jpg",
               "width": 320,
               "height": 180
             },
             "high": {
-              "url": "https://i.ytimg.com/vi/Jv5vUKQr_KI/hqdefault.jpg",
+              "url": "https://i.ytimg.com/vi/YF7LqJBxs9E/hqdefault.jpg",
               "width": 480,
               "height": 360
             },
             "standard": {
-              "url": "https://i.ytimg.com/vi/Jv5vUKQr_KI/sddefault.jpg",
+              "url": "https://i.ytimg.com/vi/YF7LqJBxs9E/sddefault.jpg",
               "width": 640,
               "height": 480
             },
             "maxres": {
-              "url": "https://i.ytimg.com/vi/Jv5vUKQr_KI/maxresdefault.jpg",
+              "url": "https://i.ytimg.com/vi/YF7LqJBxs9E/maxresdefault.jpg",
               "width": 1280,
               "height": 720
             },
             "fhd": {
-              "url": "https://i.ytimg.com/vi/Jv5vUKQr_KI/fhddefault.jpg",
+              "url": "https://i.ytimg.com/vi/YF7LqJBxs9E/fhddefault.jpg",
               "width": 1920,
               "height": 1080
             }
@@ -59,7 +59,7 @@
           "privacyStatus": "public"
         },
         "contentDetails": {
-          "itemCount": 45
+          "itemCount": 46
         }
       },
       {
@@ -113,7 +113,7 @@
       },
       {
         "kind": "youtube#playlist",
-        "etag": "knDOMsmXbrwfNU5Z0PKGVcIbXdc",
+        "etag": "hm3HyTD1uuMDtuFIbttUlhQAETM",
         "id": "PLW28qGxPmmbq4BmGgo058rN-vEuRqmYgR",
         "snippet": {
           "publishedAt": "2024-08-12T17:44:33.577274Z",
@@ -122,32 +122,32 @@
           "description": "",
           "thumbnails": {
             "default": {
-              "url": "https://i.ytimg.com/vi/VeNEPz1mZdI/default.jpg",
+              "url": "https://i.ytimg.com/vi/b5lLmU71yt4/default.jpg",
               "width": 120,
               "height": 90
             },
             "medium": {
-              "url": "https://i.ytimg.com/vi/VeNEPz1mZdI/mqdefault.jpg",
+              "url": "https://i.ytimg.com/vi/b5lLmU71yt4/mqdefault.jpg",
               "width": 320,
               "height": 180
             },
             "high": {
-              "url": "https://i.ytimg.com/vi/VeNEPz1mZdI/hqdefault.jpg",
+              "url": "https://i.ytimg.com/vi/b5lLmU71yt4/hqdefault.jpg",
               "width": 480,
               "height": 360
             },
             "standard": {
-              "url": "https://i.ytimg.com/vi/VeNEPz1mZdI/sddefault.jpg",
+              "url": "https://i.ytimg.com/vi/b5lLmU71yt4/sddefault.jpg",
               "width": 640,
               "height": 480
             },
             "maxres": {
-              "url": "https://i.ytimg.com/vi/VeNEPz1mZdI/maxresdefault.jpg",
+              "url": "https://i.ytimg.com/vi/b5lLmU71yt4/maxresdefault.jpg",
               "width": 1280,
               "height": 720
             },
             "fhd": {
-              "url": "https://i.ytimg.com/vi/VeNEPz1mZdI/fhddefault.jpg",
+              "url": "https://i.ytimg.com/vi/b5lLmU71yt4/fhddefault.jpg",
               "width": 1920,
               "height": 1080
             }
@@ -162,7 +162,7 @@
           "privacyStatus": "public"
         },
         "contentDetails": {
-          "itemCount": 97
+          "itemCount": 98
         }
       },
       {
