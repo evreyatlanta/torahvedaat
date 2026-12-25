@@ -1,6 +1,773 @@
 [
   {
     "kind": "youtube#playlistItem",
+    "etag": "n3dDwio6Z2QGYCqU1P6NbiTJkyQ",
+    "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLlJVaXl1WWV4SDNn",
+    "snippet": {
+      "publishedAt": "2026-12-25T13:30:37Z",
+      "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+      "title": "Зора-Ваехи-Уникальный еврейский календарь без ошибок",
+      "description": "В еврейском календаре есть месяцы по 29 и по 30 дней, а в году бывает 12 или 13 месяцев. Рав Элиягу Бари восхищается этой сложной системой и тем, как она действует тысячелетиями. Раши на Дварим 33:18 объясняет, что установление лет и месяцев было частью учения Иссахара в шатрах Торы.\n\nПолный урок «Зоар, Ваехи: Почему Звулун первым получает благословение»:\nhttps://www.youtube.com/watch?v=qw9qUvdUIKw\n\nИсточники: Раши на Дварим 33:18; Диврей а-Ямим I 12:33. Слова о совершенстве календаря — оценка рава, а не цитата из Зоара.\n\n#Ваехи #ЕврейскийКалендарь #Иссахар #РавЭлиягуБари",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/RUiyuYexH3g/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/RUiyuYexH3g/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/RUiyuYexH3g/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/RUiyuYexH3g/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/RUiyuYexH3g/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        },
+        "shortsAspectRatio": {
+          "url": "https://i.ytimg.com/vi/RUiyuYexH3g/sardefault.jpg",
+          "width": 1778,
+          "height": 3160
+        }
+      },
+      "channelTitle": "Rabbi Eliyahu Bari",
+      "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
+      "position": 0,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "RUiyuYexH3g"
+      },
+      "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+      "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
+    },
+    "contentDetails": {
+      "videoId": "RUiyuYexH3g",
+      "videoPublishedAt": "2026-12-25T13:30:37Z"
+    },
+    "status": {
+      "privacyStatus": "public"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
+    "etag": "77qc1RbScb4AZJibFd0EYmERrKU",
+    "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLmN1cHdtMFJzMzRJ",
+    "snippet": {
+      "publishedAt": "2026-12-25T13:15:28Z",
+      "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+      "title": "Зора-Ваехи-Тайный союз братьев: бизнес и духовность",
+      "description": "Звулун жил у моря, выходил на кораблях торговать и кормил брата. Иссахар сидел и учил Тору. Раши на Дварим 33:18 объясняет, почему Моше поставил Звулуна первым: Тора Иссахара была благодаря Звулуну. Рав Элиягу Бари рассказывает о договоре двух братьев.\n\nПолный урок «Зоар, Ваехи: Почему Звулун первым получает благословение»:\nhttps://www.youtube.com/watch?v=qw9qUvdUIKw\n\nИсточники: Раши на Дварим 33:18; Берешит Раба 99:9. Из урока по Зоару, Ваехи §674.\n\n#Ваехи #Звулун #Иссахар #Раши #РавЭлиягуБари",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/cupwm0Rs34I/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/cupwm0Rs34I/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/cupwm0Rs34I/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/cupwm0Rs34I/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/cupwm0Rs34I/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        },
+        "shortsAspectRatio": {
+          "url": "https://i.ytimg.com/vi/cupwm0Rs34I/sardefault.jpg",
+          "width": 1778,
+          "height": 3160
+        }
+      },
+      "channelTitle": "Rabbi Eliyahu Bari",
+      "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
+      "position": 1,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "cupwm0Rs34I"
+      },
+      "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+      "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
+    },
+    "contentDetails": {
+      "videoId": "cupwm0Rs34I",
+      "videoPublishedAt": "2026-12-25T13:15:28Z"
+    },
+    "status": {
+      "privacyStatus": "public"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
+    "etag": "0O177mllL6pFa7-jLbO8DEPc1dA",
+    "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLlBOT1F6N0hueXpF",
+    "snippet": {
+      "publishedAt": "2026-12-25T13:00:28Z",
+      "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+      "title": "Зора-Ваехи-Почему единство не означает одинаковость?",
+      "description": "Семья, община и народ — одно целое. Но единство не требует, чтобы у всех были одинаковые одежда, машина и квартира. Рав Элиягу Бари с улыбкой вспоминает «Иронию судьбы» и возвращается к Яакову: хороший отец видит всю семью вместе и каждого ребёнка таким, какой он есть.\n\nПолный урок «Зоар, Ваехи: Все двенадцать, и каждому своё благословение»:\nhttps://www.youtube.com/watch?v=4-QXzw1yGuA\n\nОснова: Берешит 49:28; Зоар, Ваехи §800. Пример о семье и общине — пояснение рава, а не цитата из Зоара.\n\n#Ваехи #Семья #Единство #РавЭлиягуБари",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/PNOQz7HnyzE/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/PNOQz7HnyzE/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/PNOQz7HnyzE/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/PNOQz7HnyzE/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/PNOQz7HnyzE/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        },
+        "shortsAspectRatio": {
+          "url": "https://i.ytimg.com/vi/PNOQz7HnyzE/sardefault.jpg",
+          "width": 1778,
+          "height": 3160
+        }
+      },
+      "channelTitle": "Rabbi Eliyahu Bari",
+      "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
+      "position": 2,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "PNOQz7HnyzE"
+      },
+      "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+      "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
+    },
+    "contentDetails": {
+      "videoId": "PNOQz7HnyzE",
+      "videoPublishedAt": "2026-12-25T13:00:28Z"
+    },
+    "status": {
+      "privacyStatus": "public"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
+    "etag": "wYxnI8utaQngRdqDubc0sOfOiWQ",
+    "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLjdTOEUydE41TmtV",
+    "snippet": {
+      "publishedAt": "2026-12-25T13:00:10Z",
+      "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+      "title": "Зора-Ваехи-Почему бизнесмен важнее мудреца Торы",
+      "description": "Иссахар учит Тору, а Тора всегда идёт первой. Почему же и Яаков, и Моше называют раньше торговца Звулуна? Рав Элиягу Бари открывает вопрос Зоара: порядок колен соответствует высшему порядку, и у места Звулуна должна быть серьёзная причина. Речь о том, кто назван первым, а не о том, что торговля выше Торы. Ответ — в полном уроке.\n\nПолный урок «Зоар, Ваехи: Почему Звулун первым получает благословение»:\nhttps://www.youtube.com/watch?v=qw9qUvdUIKw\n\nИсточники: Дварим 33:18; Зоар, Ваехи §674; Сулам на Зоар, Ваехи §674.\n\n#Зоар #Ваехи #Звулун #Иссахар #РавЭлиягуБари",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/7S8E2tN5NkU/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/7S8E2tN5NkU/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/7S8E2tN5NkU/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/7S8E2tN5NkU/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/7S8E2tN5NkU/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        },
+        "shortsAspectRatio": {
+          "url": "https://i.ytimg.com/vi/7S8E2tN5NkU/sardefault.jpg",
+          "width": 1778,
+          "height": 3160
+        }
+      },
+      "channelTitle": "Rabbi Eliyahu Bari",
+      "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
+      "position": 3,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "7S8E2tN5NkU"
+      },
+      "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+      "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
+    },
+    "contentDetails": {
+      "videoId": "7S8E2tN5NkU",
+      "videoPublishedAt": "2026-12-25T13:00:10Z"
+    },
+    "status": {
+      "privacyStatus": "public"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
+    "etag": "4YztrPJnqDJznVwIWbcH98L7PVQ",
+    "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLk82MUd1bzVHLXc4",
+    "snippet": {
+      "publishedAt": "2026-12-25T12:45:09Z",
+      "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+      "title": "Зора-Ваехи-Что Всевышний сказал одновременно?",
+      "description": "Человек не может произнести два слова одновременно. А «захор» и «шамор» — «помни» и «храни» Шабат — были сказаны одним речением. Так говорит Гемара (Шевуот 20б). Рав Элиягу Бари сравнивает нашу речь, где слова идут одно за другим, с речью Всевышнего.\n\nПолный урок «Зоар, Ваехи: Все двенадцать, и каждому своё благословение»:\nhttps://www.youtube.com/watch?v=4-QXzw1yGuA\n\nИсточники: Шевуот 20б; Шмот 20:8; Дварим 5:12. Из урока по Зоару, Ваехи §800.\n\n#Шабат #Ваехи #Гемара #РавЭлиягуБари",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/O61Guo5G-w8/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/O61Guo5G-w8/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/O61Guo5G-w8/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/O61Guo5G-w8/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/O61Guo5G-w8/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        },
+        "shortsAspectRatio": {
+          "url": "https://i.ytimg.com/vi/O61Guo5G-w8/sardefault.jpg",
+          "width": 1778,
+          "height": 3160
+        }
+      },
+      "channelTitle": "Rabbi Eliyahu Bari",
+      "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
+      "position": 4,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "O61Guo5G-w8"
+      },
+      "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+      "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
+    },
+    "contentDetails": {
+      "videoId": "O61Guo5G-w8",
+      "videoPublishedAt": "2026-12-25T12:45:09Z"
+    },
+    "status": {
+      "privacyStatus": "public"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
+    "etag": "-t5kt_104_yeV5mkFSyQCLqd04Y",
+    "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLjRPU2o5UlJxWjhj",
+    "snippet": {
+      "publishedAt": "2026-12-25T12:30:20Z",
+      "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+      "title": "Зоар-Ваехи-Как приходит любое благословение в мир?",
+      "description": "Почему благословению нужны две стороны? Зоар читает слова о Ционе и Иерусалиме так: все благословения приходят, когда мужское и женское соединяются. Рав Элиягу Бари сравнивает их со светом и сосудом: если свет нечему уловить, как плёнке в фотоаппарате, его словно и нет.\n\nПолный урок «Зоар, Ваехи: Все двенадцать, и каждому своё благословение»:\nhttps://www.youtube.com/watch?v=4-QXzw1yGuA\n\nИсточники: Теилим 128:5; Зоар, Ваехи §800. Сравнение с фотоплёнкой — пример рава, а не слова Зоара.\n\n#Зоар #Ваехи #Каббала #РавЭлиягуБари",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/4OSj9RRqZ8c/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/4OSj9RRqZ8c/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/4OSj9RRqZ8c/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/4OSj9RRqZ8c/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/4OSj9RRqZ8c/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        },
+        "shortsAspectRatio": {
+          "url": "https://i.ytimg.com/vi/4OSj9RRqZ8c/sardefault.jpg",
+          "width": 1778,
+          "height": 3160
+        }
+      },
+      "channelTitle": "Rabbi Eliyahu Bari",
+      "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
+      "position": 5,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "4OSj9RRqZ8c"
+      },
+      "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+      "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
+    },
+    "contentDetails": {
+      "videoId": "4OSj9RRqZ8c",
+      "videoPublishedAt": "2026-12-25T12:30:20Z"
+    },
+    "status": {
+      "privacyStatus": "public"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
+    "etag": "0zLFpCmZoXVU6vK863UoY-Z-2kE",
+    "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLkRVWDBuZWkxNW9n",
+    "snippet": {
+      "publishedAt": "2026-12-25T12:15:27Z",
+      "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+      "title": "Зоар-Ваехи-В чем разница между голосом и речью?",
+      "description": "Голос — это звук. Речь придаёт звуку форму и превращает его в слова, которые можно услышать и понять. Рав Элиягу Бари просто объясняет образ Бааль аСулама: речи нет без голоса, они связаны друг с другом.\n\nПолный урок «Зоар, Ваехи: Все двенадцать, и каждому своё благословение»:\nhttps://www.youtube.com/watch?v=4-QXzw1yGuA\n\nИсточники: Зоар, Ваехи §798; Сулам на Зоар, Ваехи §798. Сравнение со звуком и словами — пояснение рава.\n\n#Зоар #Ваехи #Каббала #РавЭлиягуБари",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/DUX0nei15og/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/DUX0nei15og/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/DUX0nei15og/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/DUX0nei15og/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/DUX0nei15og/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        },
+        "shortsAspectRatio": {
+          "url": "https://i.ytimg.com/vi/DUX0nei15og/sardefault.jpg",
+          "width": 1778,
+          "height": 3160
+        }
+      },
+      "channelTitle": "Rabbi Eliyahu Bari",
+      "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
+      "position": 6,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "DUX0nei15og"
+      },
+      "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+      "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
+    },
+    "contentDetails": {
+      "videoId": "DUX0nei15og",
+      "videoPublishedAt": "2026-12-25T12:15:27Z"
+    },
+    "status": {
+      "privacyStatus": "public"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
+    "etag": "KmJs2Z4-UhZz8dqGqsm0AytIlgs",
+    "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLlNKUjhHdTdXU2RJ",
+    "snippet": {
+      "publishedAt": "2026-12-25T12:00:22Z",
+      "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+      "title": "Как Иаков благословил всех 12 сыновей?",
+      "description": "Яаков дал Йеуде силу льва, Биньямину — хватку волка, а Нафтали — быстроту оленя. Значит ли это, что каждый получил только своё? Раши на Берешит 49:28 отвечает на слова «благословил их»: Яаков включил всех сыновей во все благословения. У каждого есть своё, и каждое досталось и остальным.\n\nПолный урок «Зоар, Ваехи: Все двенадцать, и каждому своё благословение»:\nhttps://www.youtube.com/watch?v=4-QXzw1yGuA\n\nИсточники: Берешит 49:28; Раши на Берешит 49:28. Из урока по Зоару, Ваехи §798.\n\n#Ваехи #Яаков #Раши #РавЭлиягуБари",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/SJR8Gu7WSdI/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/SJR8Gu7WSdI/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/SJR8Gu7WSdI/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/SJR8Gu7WSdI/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/SJR8Gu7WSdI/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        },
+        "shortsAspectRatio": {
+          "url": "https://i.ytimg.com/vi/SJR8Gu7WSdI/sardefault.jpg",
+          "width": 1778,
+          "height": 3160
+        }
+      },
+      "channelTitle": "Rabbi Eliyahu Bari",
+      "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
+      "position": 7,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "SJR8Gu7WSdI"
+      },
+      "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+      "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
+    },
+    "contentDetails": {
+      "videoId": "SJR8Gu7WSdI",
+      "videoPublishedAt": "2026-12-25T12:00:22Z"
+    },
+    "status": {
+      "privacyStatus": "public"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
+    "etag": "uAqobHFmYc41H7sZY4y3b--Ekuw",
+    "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLl80eUJqWHBHY253",
+    "snippet": {
+      "publishedAt": "2026-12-25T12:00:12Z",
+      "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+      "title": "Зора-Ваехи-Как по-настоящему помириться после ссоры",
+      "description": "Когда мы хотим восстановить отношения, нам нужны и истина, и милость. Истина — честно признать, что произошло. Милость — по-настоящему хотеть помириться. Рав Элиягу Бари напоминает: даже если тебя сильно обидели, другая сторона, может быть, ждёт примирения так же, как и ты.\n\nПолный урок «Зоар Вайехи: возвращение, истина и милость»:\nhttps://www.youtube.com/watch?v=hlsJtxk7cSo\n\nИсточники: Миха 7:20; Зоар, Ваехи §38. Применение к ссорам и примирению — пояснение рава, а не цитата из Зоара.\n\n#Ваехи #Примирение #Семья #РавЭлиягуБари",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/_4yBjXpGcnw/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/_4yBjXpGcnw/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/_4yBjXpGcnw/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/_4yBjXpGcnw/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/_4yBjXpGcnw/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        },
+        "shortsAspectRatio": {
+          "url": "https://i.ytimg.com/vi/_4yBjXpGcnw/sardefault.jpg",
+          "width": 1778,
+          "height": 3160
+        }
+      },
+      "channelTitle": "Rabbi Eliyahu Bari",
+      "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
+      "position": 8,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "_4yBjXpGcnw"
+      },
+      "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+      "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
+    },
+    "contentDetails": {
+      "videoId": "_4yBjXpGcnw",
+      "videoPublishedAt": "2026-12-25T12:00:12Z"
+    },
+    "status": {
+      "privacyStatus": "public"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
+    "etag": "0aEB-_70PnhHlTbUHEIoCmbZiiA",
+    "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLmpJa2xwZ3Rvd2Nn",
+    "snippet": {
+      "publishedAt": "2026-12-25T11:45:31Z",
+      "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+      "title": "Зора-Ваехи-Что такое истинная доброта без расчёта?",
+      "description": "Яаков просит Йосефа похоронить его в Земле Израиля и называет это «милостью и истиной». Раши на Берешит 47:29 объясняет: милость, которую оказывают умершему, — истинная, потому что тот, кто её делает, ничего не ждёт взамен. Рав Элиягу Бари связывает просьбу Яакова с его собственным качеством — истиной.\n\nПолный урок «Зоар Вайехи: возвращение, истина и милость»:\nhttps://www.youtube.com/watch?v=hlsJtxk7cSo\n\nИсточники: Берешит 47:29; Раши на Берешит 47:29. Яаков как колесница истины — Сулам на Зоар, Ваехи §38.\n\n#Ваехи #Раши #Доброта #РавЭлиягуБари",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/jIklpgtowcg/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/jIklpgtowcg/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/jIklpgtowcg/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/jIklpgtowcg/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/jIklpgtowcg/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        },
+        "shortsAspectRatio": {
+          "url": "https://i.ytimg.com/vi/jIklpgtowcg/sardefault.jpg",
+          "width": 1778,
+          "height": 3160
+        }
+      },
+      "channelTitle": "Rabbi Eliyahu Bari",
+      "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
+      "position": 9,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "jIklpgtowcg"
+      },
+      "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+      "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
+    },
+    "contentDetails": {
+      "videoId": "jIklpgtowcg",
+      "videoPublishedAt": "2026-12-25T11:45:31Z"
+    },
+    "status": {
+      "privacyStatus": "public"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
+    "etag": "hg3VEXaWTwatrUC7w-BYQx6Ng8U",
+    "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLk5YaDZMMmd3bjIw",
+    "snippet": {
+      "publishedAt": "2026-12-25T11:30:14Z",
+      "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+      "title": "Зора-Ваехи-Тайный смысл имён сыновей Иосефа",
+      "description": "Зачем Тора называет сыновей Йосефа по именам? Эфраим связан со словом «плодиться»: еврейский народ не исчез в изгнании, а рос, растил детей и продолжал учить Тору. Менаше связан со словом «забвение»: Бааль аСулам объясняет, что грехи Израиля забываются благодаря изгнанию. Рав Элиягу Бари показывает, как два имени становятся одной молитвой о возвращении.\n\nПолный урок «Зоар Вайехи: возвращение, истина и милость»:\nhttps://www.youtube.com/watch?v=hlsJtxk7cSo\n\nИсточники: Берешит 48:1; Зоар, Ваехи §36; Сулам на Зоар, Ваехи §36.\n\n#Зоар #Ваехи #Эфраим #Менаше #РавЭлиягуБари",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/NXh6L2gwn20/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/NXh6L2gwn20/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/NXh6L2gwn20/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/NXh6L2gwn20/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/NXh6L2gwn20/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        },
+        "shortsAspectRatio": {
+          "url": "https://i.ytimg.com/vi/NXh6L2gwn20/sardefault.jpg",
+          "width": 1778,
+          "height": 3160
+        }
+      },
+      "channelTitle": "Rabbi Eliyahu Bari",
+      "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
+      "position": 10,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "NXh6L2gwn20"
+      },
+      "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+      "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
+    },
+    "contentDetails": {
+      "videoId": "NXh6L2gwn20",
+      "videoPublishedAt": "2026-12-25T11:30:14Z"
+    },
+    "status": {
+      "privacyStatus": "public"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
+    "etag": "CvYnOnKR3xseQP_e4PKQI25BNqM",
+    "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLjMxMnJEVnVTaTRZ",
+    "snippet": {
+      "publishedAt": "2026-12-25T11:15:36Z",
+      "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+      "title": "Зора-Ваехи-Всевышний ждёт встречи так же, как и мы",
+      "description": "Обычно мы думаем об изгнании со своей стороны: мы ждём, молимся, надеемся на освобождение. Зоар показывает и другую сторону. Тот, кто ждёт конца изгнания, слышит, что его Отец на небесах тоже ждёт и спешит его встретить.\n\nПолный урок «Зоар Вайехи: возвращение, истина и милость»:\nhttps://www.youtube.com/watch?v=hlsJtxk7cSo\n\nИсточник: Зоар, Ваехи §36, с комментарием Бааль аСулама. Сравнение двух сторон ожидания — пояснение рава Элиягу Бари.\n\n#Зоар #Ваехи #Надежда #РавЭлиягуБари",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/312rDVuSi4Y/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/312rDVuSi4Y/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/312rDVuSi4Y/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/312rDVuSi4Y/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/312rDVuSi4Y/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        },
+        "shortsAspectRatio": {
+          "url": "https://i.ytimg.com/vi/312rDVuSi4Y/sardefault.jpg",
+          "width": 1778,
+          "height": 3160
+        }
+      },
+      "channelTitle": "Rabbi Eliyahu Bari",
+      "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
+      "position": 11,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "312rDVuSi4Y"
+      },
+      "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+      "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
+    },
+    "contentDetails": {
+      "videoId": "312rDVuSi4Y",
+      "videoPublishedAt": "2026-12-25T11:15:36Z"
+    },
+    "status": {
+      "privacyStatus": "public"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
+    "etag": "1_i4GsmHHB2PzZkNu5yAUKoRP0U",
+    "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLnprdXVFTk5QbS1Z",
+    "snippet": {
+      "publishedAt": "2026-12-25T11:00:25Z",
+      "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+      "title": "Зора-Ваехи-Почему в мире появились болезни?",
+      "description": "Гемара (Бава Мециа 87а) говорит удивительную вещь: до Яакова болезни не было, люди жили, а в конце просто уходили из мира. Яаков попросил милосердия, и болезнь пришла в мир. Рав Элиягу Бари замечает, что это значило для самого Яакова: появилось время. Йосеф успел прийти и привести внуков, а Яаков успел их благословить.\n\nПолный урок «Зоар Вайехи: возвращение, истина и милость»:\nhttps://www.youtube.com/watch?v=hlsJtxk7cSo\n\nИсточники: Бава Мециа 87а; Берешит 48:1. Мысль о времени, которое дала болезнь, — пояснение рава. Это разговор о стихе Торы, а не медицинское объяснение болезней.\n\n#Ваехи #Яаков #Гемара #РавЭлиягуБари",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/zkuuENNPm-Y/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/zkuuENNPm-Y/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/zkuuENNPm-Y/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/zkuuENNPm-Y/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/zkuuENNPm-Y/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        },
+        "shortsAspectRatio": {
+          "url": "https://i.ytimg.com/vi/zkuuENNPm-Y/sardefault.jpg",
+          "width": 1778,
+          "height": 3160
+        }
+      },
+      "channelTitle": "Rabbi Eliyahu Bari",
+      "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
+      "position": 12,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "zkuuENNPm-Y"
+      },
+      "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+      "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
+    },
+    "contentDetails": {
+      "videoId": "zkuuENNPm-Y",
+      "videoPublishedAt": "2026-12-25T11:00:25Z"
+    },
+    "status": {
+      "privacyStatus": "public"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
     "etag": "wYgoJTVEtLKRWjosMqmYoKRMbqg",
     "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLnF3OXFVdmRVSUt3",
     "snippet": {

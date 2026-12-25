@@ -1,7 +1,7 @@
 [
   {
     "kind": "youtube#playlistListResponse",
-    "etag": "9ewFZQHQQLiiFekFMhs2HkjLky8",
+    "etag": "F083zIQD6sUdlaRllJRiZorCO3k",
     "nextPageToken": "CDIQAA",
     "pageInfo": {
       "totalResults": 122,
@@ -10,7 +10,7 @@
     "items": [
       {
         "kind": "youtube#playlist",
-        "etag": "YD5pFu-1xa0On_TZ23qQVTTLE-Y",
+        "etag": "Ib3bNTE19jOBgl32V-rpnkYIVOw",
         "id": "PLHsnbPMumKio",
         "snippet": {
           "publishedAt": "2026-12-25T02:24:04.538554511Z",
@@ -19,19 +19,34 @@
           "description": "Уроки Рава Элиягу Бари по Зоару на недельную главу Ваехи.\n\nВозвращение и прощение, истина Яакова и милость Авраама, присутствие Шхины, благословения двенадцати колен и особое место каждого из них. Почему Звулун назван перед Иссахаром и как поддержка изучения Торы соединяет их служение?\n\nПлейлист объединяет три темы главы и связанные с ними построчные уроки. Изучаем текст Зоара с объяснениями Бааль aСулама, раскрывая связь между возвращением, единством и благословением.",
           "thumbnails": {
             "default": {
-              "url": "https://i.ytimg.com/img/no_thumbnail.jpg",
+              "url": "https://i.ytimg.com/vi/zkuuENNPm-Y/default.jpg",
               "width": 120,
               "height": 90
             },
             "medium": {
-              "url": "https://i.ytimg.com/img/no_thumbnail.jpg",
+              "url": "https://i.ytimg.com/vi/zkuuENNPm-Y/mqdefault.jpg",
               "width": 320,
               "height": 180
             },
             "high": {
-              "url": "https://i.ytimg.com/img/no_thumbnail.jpg",
+              "url": "https://i.ytimg.com/vi/zkuuENNPm-Y/hqdefault.jpg",
               "width": 480,
               "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/zkuuENNPm-Y/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/zkuuENNPm-Y/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            },
+            "shortsAspectRatio": {
+              "url": "https://i.ytimg.com/vi/zkuuENNPm-Y/sardefault.jpg",
+              "width": 0,
+              "height": 0
             }
           },
           "channelTitle": "Rabbi Eliyahu Bari",
