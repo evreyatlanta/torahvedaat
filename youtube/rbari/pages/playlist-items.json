@@ -4,7 +4,7 @@
     "pages": [
       {
         "kind": "youtube#playlistItemListResponse",
-        "etag": "1qMTuEiHckMosaVI8jnV8hkyt64",
+        "etag": "4uKo-ma1wY3COg0Qb7299BhZpWQ",
         "items": [
           {
             "kind": "youtube#playlistItem",
@@ -716,7 +716,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "Tm6RejJq9xo6FvHHnoY67DYZSdM",
+            "etag": "UP6s79SO9PsEm3vlF1s_gaNolo0",
             "id": "UExIc25iUE11bUtpby45ODRDNTg0QjA4NkFBNkQy",
             "snippet": {
               "publishedAt": "2026-12-25T02:46:19Z",
@@ -775,102 +775,238 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "OwRuoWIsnjReaOsJsH54u2vwFAA",
+            "etag": "drk3iamzbcSk5O3uAPwYRQ3KLTE",
             "id": "UExIc25iUE11bUtpby4zMDg5MkQ5MEVDMEM1NTg2",
             "snippet": {
               "publishedAt": "2026-12-25T02:47:00Z",
               "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
-              "title": "Private video",
-              "description": "This video is private.",
-              "thumbnails": {},
+              "title": "Зора-Ваехи-Что значит по-настоящему делиться",
+              "description": "Представьте: Звулун заработал хлеб, принёс его и уже готов откусить. И в этот момент отдаёт его брату. Зоар говорит, что Звулун вынул хлеб из собственного рта и дал Иссахару. По объяснению Бааль аСулама, именно за это он назван первым в благословениях.\n\nПолный урок «Зоар, Ваехи: Почему Звулун первым получает благословение»:\nhttps://www.youtube.com/watch?v=qw9qUvdUIKw\n\nИсточники: Зоар, Ваехи §675; Сулам на Зоар, Ваехи §675. Живое описание сцены — рассказ рава Элиягу Бари.\n\n#Зоар #Ваехи #Звулун #Доброта #РавЭлиягуБари",
+              "thumbnails": {
+                "default": {
+                  "url": "https://i.ytimg.com/vi/n3abduMTfUE/default.jpg",
+                  "width": 120,
+                  "height": 90
+                },
+                "medium": {
+                  "url": "https://i.ytimg.com/vi/n3abduMTfUE/mqdefault.jpg",
+                  "width": 320,
+                  "height": 180
+                },
+                "high": {
+                  "url": "https://i.ytimg.com/vi/n3abduMTfUE/hqdefault.jpg",
+                  "width": 480,
+                  "height": 360
+                },
+                "standard": {
+                  "url": "https://i.ytimg.com/vi/n3abduMTfUE/sddefault.jpg",
+                  "width": 640,
+                  "height": 480
+                },
+                "maxres": {
+                  "url": "https://i.ytimg.com/vi/n3abduMTfUE/maxresdefault.jpg",
+                  "width": 1280,
+                  "height": 720
+                },
+                "shortsAspectRatio": {
+                  "url": "https://i.ytimg.com/vi/n3abduMTfUE/sardefault.jpg",
+                  "width": 1778,
+                  "height": 3160
+                }
+              },
               "channelTitle": "Rabbi Eliyahu Bari",
               "playlistId": "PLHsnbPMumKio",
               "position": 13,
               "resourceId": {
                 "kind": "youtube#video",
                 "videoId": "n3abduMTfUE"
-              }
+              },
+              "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+              "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
             },
             "contentDetails": {
-              "videoId": "n3abduMTfUE"
+              "videoId": "n3abduMTfUE",
+              "videoPublishedAt": "2026-12-25T13:45:34Z"
             },
             "status": {
-              "privacyStatus": "private"
+              "privacyStatus": "public"
             }
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "Us-PM7M7cSUjqQkt_s0Cxp-b1Cw",
+            "etag": "vzqm9xseO5IPetLFC6Ch9xrNgK0",
             "id": "UExIc25iUE11bUtpby41Mzk2QTAxMTkzNDk4MDhF",
             "snippet": {
               "publishedAt": "2026-12-25T02:48:27Z",
               "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
-              "title": "Private video",
-              "description": "This video is private.",
-              "thumbnails": {},
+              "title": "Зора-Ваехи-Главное правило истинной благотворительности",
+              "description": "Поделиться можно остатками, когда самому уже не нужно. А можно отдать то, что приготовил для себя. Рав Элиягу Бари объясняет образ Зоара о хлебе Звулуна: он делился с братом по-братски, а не отдавал лишнее.\n\nПолный урок «Зоар, Ваехи: Почему Звулун первым получает благословение»:\nhttps://www.youtube.com/watch?v=qw9qUvdUIKw\n\nОснова: Зоар, Ваехи §675. Сравнение с излишками и остатками — пояснение рава, а не цитата из Зоара.\n\n#Ваехи #Цдака #Звулун #РавЭлиягуБари",
+              "thumbnails": {
+                "default": {
+                  "url": "https://i.ytimg.com/vi/LN3NZZeZBus/default.jpg",
+                  "width": 120,
+                  "height": 90
+                },
+                "medium": {
+                  "url": "https://i.ytimg.com/vi/LN3NZZeZBus/mqdefault.jpg",
+                  "width": 320,
+                  "height": 180
+                },
+                "high": {
+                  "url": "https://i.ytimg.com/vi/LN3NZZeZBus/hqdefault.jpg",
+                  "width": 480,
+                  "height": 360
+                },
+                "standard": {
+                  "url": "https://i.ytimg.com/vi/LN3NZZeZBus/sddefault.jpg",
+                  "width": 640,
+                  "height": 480
+                },
+                "maxres": {
+                  "url": "https://i.ytimg.com/vi/LN3NZZeZBus/maxresdefault.jpg",
+                  "width": 1280,
+                  "height": 720
+                },
+                "shortsAspectRatio": {
+                  "url": "https://i.ytimg.com/vi/LN3NZZeZBus/sardefault.jpg",
+                  "width": 1778,
+                  "height": 3160
+                }
+              },
               "channelTitle": "Rabbi Eliyahu Bari",
               "playlistId": "PLHsnbPMumKio",
               "position": 14,
               "resourceId": {
                 "kind": "youtube#video",
                 "videoId": "LN3NZZeZBus"
-              }
+              },
+              "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+              "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
             },
             "contentDetails": {
-              "videoId": "LN3NZZeZBus"
+              "videoId": "LN3NZZeZBus",
+              "videoPublishedAt": "2026-12-25T14:00:28Z"
             },
             "status": {
-              "privacyStatus": "private"
+              "privacyStatus": "public"
             }
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "11kYLJ4mxW1etd70aZE7aBSp-iM",
+            "etag": "zX_sNsCe-eSX62i9VVqt_1XCPrg",
             "id": "UExIc25iUE11bUtpby5EQUE1NTFDRjcwMDg0NEMz",
             "snippet": {
               "publishedAt": "2026-12-25T02:50:17Z",
               "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
-              "title": "Private video",
-              "description": "This video is private.",
-              "thumbnails": {},
+              "title": "Зора-Ваехи-Как получить награду в двух мирах сразу",
+              "description": "Зоар говорит: тот, кто поддерживает изучающего Тору, удостаивается двух столов. Один — благословенное богатство в этом мире, другой — доля в мире грядущем. Рав Элиягу Бари добавляет: одного богатства мало, важно, чтобы оно было благословенным.\n\nПолный урок «Зоар, Ваехи: Почему Звулун первым получает благословение»:\nhttps://www.youtube.com/watch?v=qw9qUvdUIKw\n\nИсточник: Зоар, Ваехи §675. Мысль о том, что богатство само по себе может не принести добра, — пояснение рава.\n\n#Зоар #Ваехи #Звулун #РавЭлиягуБари",
+              "thumbnails": {
+                "default": {
+                  "url": "https://i.ytimg.com/vi/ktlhgZDyrxI/default.jpg",
+                  "width": 120,
+                  "height": 90
+                },
+                "medium": {
+                  "url": "https://i.ytimg.com/vi/ktlhgZDyrxI/mqdefault.jpg",
+                  "width": 320,
+                  "height": 180
+                },
+                "high": {
+                  "url": "https://i.ytimg.com/vi/ktlhgZDyrxI/hqdefault.jpg",
+                  "width": 480,
+                  "height": 360
+                },
+                "standard": {
+                  "url": "https://i.ytimg.com/vi/ktlhgZDyrxI/sddefault.jpg",
+                  "width": 640,
+                  "height": 480
+                },
+                "maxres": {
+                  "url": "https://i.ytimg.com/vi/ktlhgZDyrxI/maxresdefault.jpg",
+                  "width": 1280,
+                  "height": 720
+                },
+                "shortsAspectRatio": {
+                  "url": "https://i.ytimg.com/vi/ktlhgZDyrxI/sardefault.jpg",
+                  "width": 1778,
+                  "height": 3160
+                }
+              },
               "channelTitle": "Rabbi Eliyahu Bari",
               "playlistId": "PLHsnbPMumKio",
               "position": 15,
               "resourceId": {
                 "kind": "youtube#video",
                 "videoId": "ktlhgZDyrxI"
-              }
+              },
+              "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+              "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
             },
             "contentDetails": {
-              "videoId": "ktlhgZDyrxI"
+              "videoId": "ktlhgZDyrxI",
+              "videoPublishedAt": "2026-12-25T14:15:02Z"
             },
             "status": {
-              "privacyStatus": "private"
+              "privacyStatus": "public"
             }
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "LiR0b8qifsGXkcu5QHz8o80uR4M",
+            "etag": "bLrghPBx2FqawxGypKOwFR9Gt3c",
             "id": "UExIc25iUE11bUtpby41QTY1Q0UxMTVCODczNThE",
             "snippet": {
               "publishedAt": "2026-12-25T02:52:13Z",
               "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
-              "title": "Private video",
-              "description": "This video is private.",
-              "thumbnails": {},
+              "title": "Зора-Ваехи-Скрытая жертва тех, кто работает",
+              "description": "Звулун тоже с удовольствием посидел бы над Торой, но он был на работе. Рав Элиягу Бари обращается к обеим сторонам такого союза. Тот, кто учится, пусть помнит о чужой жертве и принимает её с благодарностью. Тот, кто даёт, пусть знает: его труд стал частью самой Торы.\n\nПолный урок «Зоар, Ваехи: Почему Звулун первым получает благословение»:\nhttps://www.youtube.com/watch?v=qw9qUvdUIKw\n\nОснова: Зоар, Ваехи §675. Пример о восьми часах работы и вывод для нас — пояснение рава, а не цитата из Зоара.\n\n#Ваехи #Благодарность #Звулун #РавЭлиягуБари",
+              "thumbnails": {
+                "default": {
+                  "url": "https://i.ytimg.com/vi/ZcGzheVeUBA/default.jpg",
+                  "width": 120,
+                  "height": 90
+                },
+                "medium": {
+                  "url": "https://i.ytimg.com/vi/ZcGzheVeUBA/mqdefault.jpg",
+                  "width": 320,
+                  "height": 180
+                },
+                "high": {
+                  "url": "https://i.ytimg.com/vi/ZcGzheVeUBA/hqdefault.jpg",
+                  "width": 480,
+                  "height": 360
+                },
+                "standard": {
+                  "url": "https://i.ytimg.com/vi/ZcGzheVeUBA/sddefault.jpg",
+                  "width": 640,
+                  "height": 480
+                },
+                "maxres": {
+                  "url": "https://i.ytimg.com/vi/ZcGzheVeUBA/maxresdefault.jpg",
+                  "width": 1280,
+                  "height": 720
+                },
+                "shortsAspectRatio": {
+                  "url": "https://i.ytimg.com/vi/ZcGzheVeUBA/sardefault.jpg",
+                  "width": 1778,
+                  "height": 3160
+                }
+              },
               "channelTitle": "Rabbi Eliyahu Bari",
               "playlistId": "PLHsnbPMumKio",
               "position": 16,
               "resourceId": {
                 "kind": "youtube#video",
                 "videoId": "ZcGzheVeUBA"
-              }
+              },
+              "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+              "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
             },
             "contentDetails": {
-              "videoId": "ZcGzheVeUBA"
+              "videoId": "ZcGzheVeUBA",
+              "videoPublishedAt": "2026-12-25T14:30:03Z"
             },
             "status": {
-              "privacyStatus": "private"
+              "privacyStatus": "public"
             }
           }
         ],
@@ -28590,7 +28726,7 @@
       },
       {
         "kind": "youtube#playlistItemListResponse",
-        "etag": "gU8__CzBb2Xyd55kWGLDty30zcI",
+        "etag": "yocxlVl_wFtfXWRKSO_UX8gOtq8",
         "prevPageToken": "EAEaH1BUOkNKWUJJaEJGT1RFM1JUQkZNak5GTURORU0wWXo",
         "items": [
           {
@@ -28654,7 +28790,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "0as0BEa5jIq4tZMXe8-t26X4AVM",
+            "etag": "lBj2I-IwhUIQEQxe6-5vwJwvR20",
             "id": "UExFcFhSVGNrdzZndy5BNTRGQTE1QjY2NUE5NTAz",
             "snippet": {
               "publishedAt": "2026-12-25T02:46:19Z",
@@ -28713,102 +28849,238 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "O6gNOELoszM65HAlZpZmicoR42E",
+            "etag": "unasrx9ddDal4wYqTlRwDfnuJ-U",
             "id": "UExFcFhSVGNrdzZndy42NjBGMkRFNDcwMjM2NzYx",
             "snippet": {
               "publishedAt": "2026-12-25T02:47:00Z",
               "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
-              "title": "Private video",
-              "description": "This video is private.",
-              "thumbnails": {},
+              "title": "Зора-Ваехи-Что значит по-настоящему делиться",
+              "description": "Представьте: Звулун заработал хлеб, принёс его и уже готов откусить. И в этот момент отдаёт его брату. Зоар говорит, что Звулун вынул хлеб из собственного рта и дал Иссахару. По объяснению Бааль аСулама, именно за это он назван первым в благословениях.\n\nПолный урок «Зоар, Ваехи: Почему Звулун первым получает благословение»:\nhttps://www.youtube.com/watch?v=qw9qUvdUIKw\n\nИсточники: Зоар, Ваехи §675; Сулам на Зоар, Ваехи §675. Живое описание сцены — рассказ рава Элиягу Бари.\n\n#Зоар #Ваехи #Звулун #Доброта #РавЭлиягуБари",
+              "thumbnails": {
+                "default": {
+                  "url": "https://i.ytimg.com/vi/n3abduMTfUE/default.jpg",
+                  "width": 120,
+                  "height": 90
+                },
+                "medium": {
+                  "url": "https://i.ytimg.com/vi/n3abduMTfUE/mqdefault.jpg",
+                  "width": 320,
+                  "height": 180
+                },
+                "high": {
+                  "url": "https://i.ytimg.com/vi/n3abduMTfUE/hqdefault.jpg",
+                  "width": 480,
+                  "height": 360
+                },
+                "standard": {
+                  "url": "https://i.ytimg.com/vi/n3abduMTfUE/sddefault.jpg",
+                  "width": 640,
+                  "height": 480
+                },
+                "maxres": {
+                  "url": "https://i.ytimg.com/vi/n3abduMTfUE/maxresdefault.jpg",
+                  "width": 1280,
+                  "height": 720
+                },
+                "shortsAspectRatio": {
+                  "url": "https://i.ytimg.com/vi/n3abduMTfUE/sardefault.jpg",
+                  "width": 1778,
+                  "height": 3160
+                }
+              },
               "channelTitle": "Rabbi Eliyahu Bari",
               "playlistId": "PLEpXRTckw6gw",
               "position": 152,
               "resourceId": {
                 "kind": "youtube#video",
                 "videoId": "n3abduMTfUE"
-              }
+              },
+              "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+              "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
             },
             "contentDetails": {
-              "videoId": "n3abduMTfUE"
+              "videoId": "n3abduMTfUE",
+              "videoPublishedAt": "2026-12-25T13:45:34Z"
             },
             "status": {
-              "privacyStatus": "private"
+              "privacyStatus": "public"
             }
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "kad5a0qbg8ZVJEWsZvs__CcW3kE",
+            "etag": "4vk6qmsc1NEtfwn5q_tppZwCYNA",
             "id": "UExFcFhSVGNrdzZndy40NTBGRDE5MDg2Q0NEODI4",
             "snippet": {
               "publishedAt": "2026-12-25T02:48:27Z",
               "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
-              "title": "Private video",
-              "description": "This video is private.",
-              "thumbnails": {},
+              "title": "Зора-Ваехи-Главное правило истинной благотворительности",
+              "description": "Поделиться можно остатками, когда самому уже не нужно. А можно отдать то, что приготовил для себя. Рав Элиягу Бари объясняет образ Зоара о хлебе Звулуна: он делился с братом по-братски, а не отдавал лишнее.\n\nПолный урок «Зоар, Ваехи: Почему Звулун первым получает благословение»:\nhttps://www.youtube.com/watch?v=qw9qUvdUIKw\n\nОснова: Зоар, Ваехи §675. Сравнение с излишками и остатками — пояснение рава, а не цитата из Зоара.\n\n#Ваехи #Цдака #Звулун #РавЭлиягуБари",
+              "thumbnails": {
+                "default": {
+                  "url": "https://i.ytimg.com/vi/LN3NZZeZBus/default.jpg",
+                  "width": 120,
+                  "height": 90
+                },
+                "medium": {
+                  "url": "https://i.ytimg.com/vi/LN3NZZeZBus/mqdefault.jpg",
+                  "width": 320,
+                  "height": 180
+                },
+                "high": {
+                  "url": "https://i.ytimg.com/vi/LN3NZZeZBus/hqdefault.jpg",
+                  "width": 480,
+                  "height": 360
+                },
+                "standard": {
+                  "url": "https://i.ytimg.com/vi/LN3NZZeZBus/sddefault.jpg",
+                  "width": 640,
+                  "height": 480
+                },
+                "maxres": {
+                  "url": "https://i.ytimg.com/vi/LN3NZZeZBus/maxresdefault.jpg",
+                  "width": 1280,
+                  "height": 720
+                },
+                "shortsAspectRatio": {
+                  "url": "https://i.ytimg.com/vi/LN3NZZeZBus/sardefault.jpg",
+                  "width": 1778,
+                  "height": 3160
+                }
+              },
               "channelTitle": "Rabbi Eliyahu Bari",
               "playlistId": "PLEpXRTckw6gw",
               "position": 153,
               "resourceId": {
                 "kind": "youtube#video",
                 "videoId": "LN3NZZeZBus"
-              }
+              },
+              "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+              "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
             },
             "contentDetails": {
-              "videoId": "LN3NZZeZBus"
+              "videoId": "LN3NZZeZBus",
+              "videoPublishedAt": "2026-12-25T14:00:28Z"
             },
             "status": {
-              "privacyStatus": "private"
+              "privacyStatus": "public"
             }
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "EUcvC8BGj7YSOIoL35RMhYhWoBE",
+            "etag": "7ckpUFapXmg4AJ54590lNIxpMeA",
             "id": "UExFcFhSVGNrdzZndy40Q0JERDMxNzcwNTk1M0Y0",
             "snippet": {
               "publishedAt": "2026-12-25T02:50:17Z",
               "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
-              "title": "Private video",
-              "description": "This video is private.",
-              "thumbnails": {},
+              "title": "Зора-Ваехи-Как получить награду в двух мирах сразу",
+              "description": "Зоар говорит: тот, кто поддерживает изучающего Тору, удостаивается двух столов. Один — благословенное богатство в этом мире, другой — доля в мире грядущем. Рав Элиягу Бари добавляет: одного богатства мало, важно, чтобы оно было благословенным.\n\nПолный урок «Зоар, Ваехи: Почему Звулун первым получает благословение»:\nhttps://www.youtube.com/watch?v=qw9qUvdUIKw\n\nИсточник: Зоар, Ваехи §675. Мысль о том, что богатство само по себе может не принести добра, — пояснение рава.\n\n#Зоар #Ваехи #Звулун #РавЭлиягуБари",
+              "thumbnails": {
+                "default": {
+                  "url": "https://i.ytimg.com/vi/ktlhgZDyrxI/default.jpg",
+                  "width": 120,
+                  "height": 90
+                },
+                "medium": {
+                  "url": "https://i.ytimg.com/vi/ktlhgZDyrxI/mqdefault.jpg",
+                  "width": 320,
+                  "height": 180
+                },
+                "high": {
+                  "url": "https://i.ytimg.com/vi/ktlhgZDyrxI/hqdefault.jpg",
+                  "width": 480,
+                  "height": 360
+                },
+                "standard": {
+                  "url": "https://i.ytimg.com/vi/ktlhgZDyrxI/sddefault.jpg",
+                  "width": 640,
+                  "height": 480
+                },
+                "maxres": {
+                  "url": "https://i.ytimg.com/vi/ktlhgZDyrxI/maxresdefault.jpg",
+                  "width": 1280,
+                  "height": 720
+                },
+                "shortsAspectRatio": {
+                  "url": "https://i.ytimg.com/vi/ktlhgZDyrxI/sardefault.jpg",
+                  "width": 1778,
+                  "height": 3160
+                }
+              },
               "channelTitle": "Rabbi Eliyahu Bari",
               "playlistId": "PLEpXRTckw6gw",
               "position": 154,
               "resourceId": {
                 "kind": "youtube#video",
                 "videoId": "ktlhgZDyrxI"
-              }
+              },
+              "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+              "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
             },
             "contentDetails": {
-              "videoId": "ktlhgZDyrxI"
+              "videoId": "ktlhgZDyrxI",
+              "videoPublishedAt": "2026-12-25T14:15:02Z"
             },
             "status": {
-              "privacyStatus": "private"
+              "privacyStatus": "public"
             }
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "WjCjC7t3oFJWMPqajO_1RJfzkR8",
+            "etag": "MasdHqvRXOIki2acNu4--p0c7dU",
             "id": "UExFcFhSVGNrdzZndy4wMTIyMTBBMTA3RDUxNjlD",
             "snippet": {
               "publishedAt": "2026-12-25T02:52:13Z",
               "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
-              "title": "Private video",
-              "description": "This video is private.",
-              "thumbnails": {},
+              "title": "Зора-Ваехи-Скрытая жертва тех, кто работает",
+              "description": "Звулун тоже с удовольствием посидел бы над Торой, но он был на работе. Рав Элиягу Бари обращается к обеим сторонам такого союза. Тот, кто учится, пусть помнит о чужой жертве и принимает её с благодарностью. Тот, кто даёт, пусть знает: его труд стал частью самой Торы.\n\nПолный урок «Зоар, Ваехи: Почему Звулун первым получает благословение»:\nhttps://www.youtube.com/watch?v=qw9qUvdUIKw\n\nОснова: Зоар, Ваехи §675. Пример о восьми часах работы и вывод для нас — пояснение рава, а не цитата из Зоара.\n\n#Ваехи #Благодарность #Звулун #РавЭлиягуБари",
+              "thumbnails": {
+                "default": {
+                  "url": "https://i.ytimg.com/vi/ZcGzheVeUBA/default.jpg",
+                  "width": 120,
+                  "height": 90
+                },
+                "medium": {
+                  "url": "https://i.ytimg.com/vi/ZcGzheVeUBA/mqdefault.jpg",
+                  "width": 320,
+                  "height": 180
+                },
+                "high": {
+                  "url": "https://i.ytimg.com/vi/ZcGzheVeUBA/hqdefault.jpg",
+                  "width": 480,
+                  "height": 360
+                },
+                "standard": {
+                  "url": "https://i.ytimg.com/vi/ZcGzheVeUBA/sddefault.jpg",
+                  "width": 640,
+                  "height": 480
+                },
+                "maxres": {
+                  "url": "https://i.ytimg.com/vi/ZcGzheVeUBA/maxresdefault.jpg",
+                  "width": 1280,
+                  "height": 720
+                },
+                "shortsAspectRatio": {
+                  "url": "https://i.ytimg.com/vi/ZcGzheVeUBA/sardefault.jpg",
+                  "width": 1778,
+                  "height": 3160
+                }
+              },
               "channelTitle": "Rabbi Eliyahu Bari",
               "playlistId": "PLEpXRTckw6gw",
               "position": 155,
               "resourceId": {
                 "kind": "youtube#video",
                 "videoId": "ZcGzheVeUBA"
-              }
+              },
+              "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+              "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
             },
             "contentDetails": {
-              "videoId": "ZcGzheVeUBA"
+              "videoId": "ZcGzheVeUBA",
+              "videoPublishedAt": "2026-12-25T14:30:03Z"
             },
             "status": {
-              "privacyStatus": "private"
+              "privacyStatus": "public"
             }
           }
         ],
@@ -32066,7 +32338,7 @@
       },
       {
         "kind": "youtube#playlistItemListResponse",
-        "etag": "ZYBxYSdUMMbKkaBV4t38iGjfRvI",
+        "etag": "eYdmdZfseVtS6a1WHOizpBgyZMg",
         "prevPageToken": "EAEaHlBUOkNESWlFRGhETlVaQlJUWkNNVFkwT0RFelF6Zw",
         "items": [
           {
@@ -34326,7 +34598,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "uCfbhXYkGMBLWJpExWM3VpkR1i8",
+            "etag": "kvZ6jB_iJrtqAH_kc-eefIki-oQ",
             "id": "UExES2UzaFRDM0lsdWRpYWZ2emVYNWUzMzJ2YzY5eUcwVC5DQjg2RDQyMEVGQkZFOEVF",
             "snippet": {
               "publishedAt": "2026-12-25T02:46:19Z",
@@ -34385,102 +34657,238 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "Hao9BClnWsjLMFeAmUOq2-sqIUY",
+            "etag": "hIMj74c88aKG1ekOfou6iZfXAiU",
             "id": "UExES2UzaFRDM0lsdWRpYWZ2emVYNWUzMzJ2YzY5eUcwVC4yM0EyQ0U1M0I2RkIwNTQ0",
             "snippet": {
               "publishedAt": "2026-12-25T02:47:00Z",
               "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
-              "title": "Private video",
-              "description": "This video is private.",
-              "thumbnails": {},
+              "title": "Зора-Ваехи-Что значит по-настоящему делиться",
+              "description": "Представьте: Звулун заработал хлеб, принёс его и уже готов откусить. И в этот момент отдаёт его брату. Зоар говорит, что Звулун вынул хлеб из собственного рта и дал Иссахару. По объяснению Бааль аСулама, именно за это он назван первым в благословениях.\n\nПолный урок «Зоар, Ваехи: Почему Звулун первым получает благословение»:\nhttps://www.youtube.com/watch?v=qw9qUvdUIKw\n\nИсточники: Зоар, Ваехи §675; Сулам на Зоар, Ваехи §675. Живое описание сцены — рассказ рава Элиягу Бари.\n\n#Зоар #Ваехи #Звулун #Доброта #РавЭлиягуБари",
+              "thumbnails": {
+                "default": {
+                  "url": "https://i.ytimg.com/vi/n3abduMTfUE/default.jpg",
+                  "width": 120,
+                  "height": 90
+                },
+                "medium": {
+                  "url": "https://i.ytimg.com/vi/n3abduMTfUE/mqdefault.jpg",
+                  "width": 320,
+                  "height": 180
+                },
+                "high": {
+                  "url": "https://i.ytimg.com/vi/n3abduMTfUE/hqdefault.jpg",
+                  "width": 480,
+                  "height": 360
+                },
+                "standard": {
+                  "url": "https://i.ytimg.com/vi/n3abduMTfUE/sddefault.jpg",
+                  "width": 640,
+                  "height": 480
+                },
+                "maxres": {
+                  "url": "https://i.ytimg.com/vi/n3abduMTfUE/maxresdefault.jpg",
+                  "width": 1280,
+                  "height": 720
+                },
+                "shortsAspectRatio": {
+                  "url": "https://i.ytimg.com/vi/n3abduMTfUE/sardefault.jpg",
+                  "width": 1778,
+                  "height": 3160
+                }
+              },
               "channelTitle": "Rabbi Eliyahu Bari",
               "playlistId": "PLDKe3hTC3IludiafvzeX5e332vc69yG0T",
               "position": 91,
               "resourceId": {
                 "kind": "youtube#video",
                 "videoId": "n3abduMTfUE"
-              }
+              },
+              "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+              "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
             },
             "contentDetails": {
-              "videoId": "n3abduMTfUE"
+              "videoId": "n3abduMTfUE",
+              "videoPublishedAt": "2026-12-25T13:45:34Z"
             },
             "status": {
-              "privacyStatus": "private"
+              "privacyStatus": "public"
             }
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "hZ-TuSLcjk_ti2eW-MDWu0UwzSU",
+            "etag": "T6CVDKscHqbFGbXK-bvIj7ZLcDs",
             "id": "UExES2UzaFRDM0lsdWRpYWZ2emVYNWUzMzJ2YzY5eUcwVC5ERENFNTk4Q0Q2MTZDMTA5",
             "snippet": {
               "publishedAt": "2026-12-25T02:48:27Z",
               "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
-              "title": "Private video",
-              "description": "This video is private.",
-              "thumbnails": {},
+              "title": "Зора-Ваехи-Главное правило истинной благотворительности",
+              "description": "Поделиться можно остатками, когда самому уже не нужно. А можно отдать то, что приготовил для себя. Рав Элиягу Бари объясняет образ Зоара о хлебе Звулуна: он делился с братом по-братски, а не отдавал лишнее.\n\nПолный урок «Зоар, Ваехи: Почему Звулун первым получает благословение»:\nhttps://www.youtube.com/watch?v=qw9qUvdUIKw\n\nОснова: Зоар, Ваехи §675. Сравнение с излишками и остатками — пояснение рава, а не цитата из Зоара.\n\n#Ваехи #Цдака #Звулун #РавЭлиягуБари",
+              "thumbnails": {
+                "default": {
+                  "url": "https://i.ytimg.com/vi/LN3NZZeZBus/default.jpg",
+                  "width": 120,
+                  "height": 90
+                },
+                "medium": {
+                  "url": "https://i.ytimg.com/vi/LN3NZZeZBus/mqdefault.jpg",
+                  "width": 320,
+                  "height": 180
+                },
+                "high": {
+                  "url": "https://i.ytimg.com/vi/LN3NZZeZBus/hqdefault.jpg",
+                  "width": 480,
+                  "height": 360
+                },
+                "standard": {
+                  "url": "https://i.ytimg.com/vi/LN3NZZeZBus/sddefault.jpg",
+                  "width": 640,
+                  "height": 480
+                },
+                "maxres": {
+                  "url": "https://i.ytimg.com/vi/LN3NZZeZBus/maxresdefault.jpg",
+                  "width": 1280,
+                  "height": 720
+                },
+                "shortsAspectRatio": {
+                  "url": "https://i.ytimg.com/vi/LN3NZZeZBus/sardefault.jpg",
+                  "width": 1778,
+                  "height": 3160
+                }
+              },
               "channelTitle": "Rabbi Eliyahu Bari",
               "playlistId": "PLDKe3hTC3IludiafvzeX5e332vc69yG0T",
               "position": 92,
               "resourceId": {
                 "kind": "youtube#video",
                 "videoId": "LN3NZZeZBus"
-              }
+              },
+              "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+              "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
             },
             "contentDetails": {
-              "videoId": "LN3NZZeZBus"
+              "videoId": "LN3NZZeZBus",
+              "videoPublishedAt": "2026-12-25T14:00:28Z"
             },
             "status": {
-              "privacyStatus": "private"
+              "privacyStatus": "public"
             }
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "MDZzbgu38GFU5pormTmHgzQDHvI",
+            "etag": "1iSoCtOlXQ0WmeZV3yenVFvKroM",
             "id": "UExES2UzaFRDM0lsdWRpYWZ2emVYNWUzMzJ2YzY5eUcwVC41RDUzRjJFQ0Y0MUI3NzU1",
             "snippet": {
               "publishedAt": "2026-12-25T02:50:17Z",
               "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
-              "title": "Private video",
-              "description": "This video is private.",
-              "thumbnails": {},
+              "title": "Зора-Ваехи-Как получить награду в двух мирах сразу",
+              "description": "Зоар говорит: тот, кто поддерживает изучающего Тору, удостаивается двух столов. Один — благословенное богатство в этом мире, другой — доля в мире грядущем. Рав Элиягу Бари добавляет: одного богатства мало, важно, чтобы оно было благословенным.\n\nПолный урок «Зоар, Ваехи: Почему Звулун первым получает благословение»:\nhttps://www.youtube.com/watch?v=qw9qUvdUIKw\n\nИсточник: Зоар, Ваехи §675. Мысль о том, что богатство само по себе может не принести добра, — пояснение рава.\n\n#Зоар #Ваехи #Звулун #РавЭлиягуБари",
+              "thumbnails": {
+                "default": {
+                  "url": "https://i.ytimg.com/vi/ktlhgZDyrxI/default.jpg",
+                  "width": 120,
+                  "height": 90
+                },
+                "medium": {
+                  "url": "https://i.ytimg.com/vi/ktlhgZDyrxI/mqdefault.jpg",
+                  "width": 320,
+                  "height": 180
+                },
+                "high": {
+                  "url": "https://i.ytimg.com/vi/ktlhgZDyrxI/hqdefault.jpg",
+                  "width": 480,
+                  "height": 360
+                },
+                "standard": {
+                  "url": "https://i.ytimg.com/vi/ktlhgZDyrxI/sddefault.jpg",
+                  "width": 640,
+                  "height": 480
+                },
+                "maxres": {
+                  "url": "https://i.ytimg.com/vi/ktlhgZDyrxI/maxresdefault.jpg",
+                  "width": 1280,
+                  "height": 720
+                },
+                "shortsAspectRatio": {
+                  "url": "https://i.ytimg.com/vi/ktlhgZDyrxI/sardefault.jpg",
+                  "width": 1778,
+                  "height": 3160
+                }
+              },
               "channelTitle": "Rabbi Eliyahu Bari",
               "playlistId": "PLDKe3hTC3IludiafvzeX5e332vc69yG0T",
               "position": 93,
               "resourceId": {
                 "kind": "youtube#video",
                 "videoId": "ktlhgZDyrxI"
-              }
+              },
+              "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+              "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
             },
             "contentDetails": {
-              "videoId": "ktlhgZDyrxI"
+              "videoId": "ktlhgZDyrxI",
+              "videoPublishedAt": "2026-12-25T14:15:02Z"
             },
             "status": {
-              "privacyStatus": "private"
+              "privacyStatus": "public"
             }
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "Iv-tLZPPxM33qpEJDTZBkLNa2ng",
+            "etag": "1MeqqX-JhyYgSKa7_a-UPTYKm3k",
             "id": "UExES2UzaFRDM0lsdWRpYWZ2emVYNWUzMzJ2YzY5eUcwVC5FRjdGNDMzN0I2RTI3MDlG",
             "snippet": {
               "publishedAt": "2026-12-25T02:52:13Z",
               "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
-              "title": "Private video",
-              "description": "This video is private.",
-              "thumbnails": {},
+              "title": "Зора-Ваехи-Скрытая жертва тех, кто работает",
+              "description": "Звулун тоже с удовольствием посидел бы над Торой, но он был на работе. Рав Элиягу Бари обращается к обеим сторонам такого союза. Тот, кто учится, пусть помнит о чужой жертве и принимает её с благодарностью. Тот, кто даёт, пусть знает: его труд стал частью самой Торы.\n\nПолный урок «Зоар, Ваехи: Почему Звулун первым получает благословение»:\nhttps://www.youtube.com/watch?v=qw9qUvdUIKw\n\nОснова: Зоар, Ваехи §675. Пример о восьми часах работы и вывод для нас — пояснение рава, а не цитата из Зоара.\n\n#Ваехи #Благодарность #Звулун #РавЭлиягуБари",
+              "thumbnails": {
+                "default": {
+                  "url": "https://i.ytimg.com/vi/ZcGzheVeUBA/default.jpg",
+                  "width": 120,
+                  "height": 90
+                },
+                "medium": {
+                  "url": "https://i.ytimg.com/vi/ZcGzheVeUBA/mqdefault.jpg",
+                  "width": 320,
+                  "height": 180
+                },
+                "high": {
+                  "url": "https://i.ytimg.com/vi/ZcGzheVeUBA/hqdefault.jpg",
+                  "width": 480,
+                  "height": 360
+                },
+                "standard": {
+                  "url": "https://i.ytimg.com/vi/ZcGzheVeUBA/sddefault.jpg",
+                  "width": 640,
+                  "height": 480
+                },
+                "maxres": {
+                  "url": "https://i.ytimg.com/vi/ZcGzheVeUBA/maxresdefault.jpg",
+                  "width": 1280,
+                  "height": 720
+                },
+                "shortsAspectRatio": {
+                  "url": "https://i.ytimg.com/vi/ZcGzheVeUBA/sardefault.jpg",
+                  "width": 1778,
+                  "height": 3160
+                }
+              },
               "channelTitle": "Rabbi Eliyahu Bari",
               "playlistId": "PLDKe3hTC3IludiafvzeX5e332vc69yG0T",
               "position": 94,
               "resourceId": {
                 "kind": "youtube#video",
                 "videoId": "ZcGzheVeUBA"
-              }
+              },
+              "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+              "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
             },
             "contentDetails": {
-              "videoId": "ZcGzheVeUBA"
+              "videoId": "ZcGzheVeUBA",
+              "videoPublishedAt": "2026-12-25T14:30:03Z"
             },
             "status": {
-              "privacyStatus": "private"
+              "privacyStatus": "public"
             }
           }
         ],

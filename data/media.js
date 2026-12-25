@@ -103,6 +103,23 @@
       "sort": 1000000
     },
     {
+      "id": "LN3NZZeZBus",
+      "type": "video",
+      "source": "youtube",
+      "title": "Зора-Ваехи-Главное правило истинной благотворительности",
+      "url": "https://www.youtube.com/watch?v=LN3NZZeZBus",
+      "description": [
+        "Поделиться можно остатками, когда самому уже не нужно. А можно отдать то, что приготовил для себя. Рав Элиягу Бари объясняет образ Зоара о хлебе Звулуна: он делился с братом по-братски, а не отдавал лишнее.\n\nПолный урок «Зоар, Ваехи: Почему Звулун первым получает благословение»:\nhttps://www.youtube.com/watch?v=qw9qUvdUIKw\n\nОснова: Зоар, Ваехи §675. Сравнение с излишками и остатками — пояснение рава, а не цитата из Зоара.\n\n#Ваехи #Цдака #Звулун #РавЭлиягуБари"
+      ],
+      "tags": [
+        "torah",
+        "rbari"
+      ],
+      "thumbnailUrl": "https://i.ytimg.com/vi/LN3NZZeZBus/hqdefault.jpg",
+      "date": "2026-12-25T14:00:28Z",
+      "sort": 1000000
+    },
+    {
       "id": "_4yBjXpGcnw",
       "type": "video",
       "source": "youtube",
@@ -117,6 +134,23 @@
       ],
       "thumbnailUrl": "https://i.ytimg.com/vi/_4yBjXpGcnw/hqdefault.jpg",
       "date": "2026-12-25T12:00:12Z",
+      "sort": 1000000
+    },
+    {
+      "id": "ktlhgZDyrxI",
+      "type": "video",
+      "source": "youtube",
+      "title": "Зора-Ваехи-Как получить награду в двух мирах сразу",
+      "url": "https://www.youtube.com/watch?v=ktlhgZDyrxI",
+      "description": [
+        "Зоар говорит: тот, кто поддерживает изучающего Тору, удостаивается двух столов. Один — благословенное богатство в этом мире, другой — доля в мире грядущем. Рав Элиягу Бари добавляет: одного богатства мало, важно, чтобы оно было благословенным.\n\nПолный урок «Зоар, Ваехи: Почему Звулун первым получает благословение»:\nhttps://www.youtube.com/watch?v=qw9qUvdUIKw\n\nИсточник: Зоар, Ваехи §675. Мысль о том, что богатство само по себе может не принести добра, — пояснение рава.\n\n#Зоар #Ваехи #Звулун #РавЭлиягуБари"
+      ],
+      "tags": [
+        "torah",
+        "rbari"
+      ],
+      "thumbnailUrl": "https://i.ytimg.com/vi/ktlhgZDyrxI/hqdefault.jpg",
+      "date": "2026-12-25T14:15:02Z",
       "sort": 1000000
     },
     {
@@ -168,6 +202,23 @@
       ],
       "thumbnailUrl": "https://i.ytimg.com/vi/PNOQz7HnyzE/hqdefault.jpg",
       "date": "2026-12-25T13:00:28Z",
+      "sort": 1000000
+    },
+    {
+      "id": "ZcGzheVeUBA",
+      "type": "video",
+      "source": "youtube",
+      "title": "Зора-Ваехи-Скрытая жертва тех, кто работает",
+      "url": "https://www.youtube.com/watch?v=ZcGzheVeUBA",
+      "description": [
+        "Звулун тоже с удовольствием посидел бы над Торой, но он был на работе. Рав Элиягу Бари обращается к обеим сторонам такого союза. Тот, кто учится, пусть помнит о чужой жертве и принимает её с благодарностью. Тот, кто даёт, пусть знает: его труд стал частью самой Торы.\n\nПолный урок «Зоар, Ваехи: Почему Звулун первым получает благословение»:\nhttps://www.youtube.com/watch?v=qw9qUvdUIKw\n\nОснова: Зоар, Ваехи §675. Пример о восьми часах работы и вывод для нас — пояснение рава, а не цитата из Зоара.\n\n#Ваехи #Благодарность #Звулун #РавЭлиягуБари"
+      ],
+      "tags": [
+        "torah",
+        "rbari"
+      ],
+      "thumbnailUrl": "https://i.ytimg.com/vi/ZcGzheVeUBA/hqdefault.jpg",
+      "date": "2026-12-25T14:30:03Z",
       "sort": 1000000
     },
     {
@@ -236,6 +287,23 @@
       ],
       "thumbnailUrl": "https://i.ytimg.com/vi/O61Guo5G-w8/hqdefault.jpg",
       "date": "2026-12-25T12:45:09Z",
+      "sort": 1000000
+    },
+    {
+      "id": "n3abduMTfUE",
+      "type": "video",
+      "source": "youtube",
+      "title": "Зора-Ваехи-Что значит по-настоящему делиться",
+      "url": "https://www.youtube.com/watch?v=n3abduMTfUE",
+      "description": [
+        "Представьте: Звулун заработал хлеб, принёс его и уже готов откусить. И в этот момент отдаёт его брату. Зоар говорит, что Звулун вынул хлеб из собственного рта и дал Иссахару. По объяснению Бааль аСулама, именно за это он назван первым в благословениях.\n\nПолный урок «Зоар, Ваехи: Почему Звулун первым получает благословение»:\nhttps://www.youtube.com/watch?v=qw9qUvdUIKw\n\nИсточники: Зоар, Ваехи §675; Сулам на Зоар, Ваехи §675. Живое описание сцены — рассказ рава Элиягу Бари.\n\n#Зоар #Ваехи #Звулун #Доброта #РавЭлиягуБари"
+      ],
+      "tags": [
+        "torah",
+        "rbari"
+      ],
+      "thumbnailUrl": "https://i.ytimg.com/vi/n3abduMTfUE/hqdefault.jpg",
+      "date": "2026-12-25T13:45:34Z",
       "sort": 1000000
     },
     {
@@ -33686,7 +33754,7 @@
   "playlists": [
     {
       "id": "PLHsnbPMumKio",
-      "count": 13
+      "count": 17
     },
     {
       "id": "PLEJWBEko1EVM",
@@ -33838,7 +33906,7 @@
     },
     {
       "id": "PLEpXRTckw6gw",
-      "count": 151
+      "count": 155
     },
     {
       "id": "PLDKe3hTC3Ilv0x0W8KLdXG-kC9M4KEe2v",
@@ -33846,7 +33914,7 @@
     },
     {
       "id": "PLDKe3hTC3IludiafvzeX5e332vc69yG0T",
-      "count": 91
+      "count": 95
     },
     {
       "id": "PLDKe3hTC3IltPlysWnZuLOqA4OjpGokRV",
@@ -34074,7 +34142,7 @@
     },
     {
       "id": "rbari-ru",
-      "count": 330
+      "count": 334
     },
     {
       "id": "PLW_SQs60LLog",
@@ -34178,7 +34246,7 @@
     },
     {
       "id": "rbari",
-      "count": 418
+      "count": 422
     },
     {
       "id": "PLW28qGxPmmboQc5JYgXPQrz0qFsLrYa59",
@@ -34296,7 +34364,7 @@
     },
     {
       "tag": "rbari",
-      "count": 432
+      "count": 436
     },
     {
       "tag": "rkrelin",
@@ -34312,7 +34380,7 @@
     },
     {
       "tag": "torah",
-      "count": 1611
+      "count": 1615
     },
     {
       "tag": "toravedaat",
