@@ -885,7 +885,7 @@
     "pages": [
       {
         "kind": "youtube#playlistItemListResponse",
-        "etag": "MbYeI0eYBzlfeL2soi8Lgm2OjZM",
+        "etag": "X6gAveR8I1csf_g2okUV48z3uAU",
         "items": [
           {
             "kind": "youtube#playlistItem",
@@ -997,7 +997,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "99N-fVv53drz90Y9lLuLCzffjWU",
+            "etag": "Zq1ElrfFEo58dRR5HykBynaeYGQ",
             "id": "UExJN0ROdVZCRXJKYy41NkI0NEY2RDEwNTU3Q0M2",
             "snippet": {
               "publishedAt": "2026-11-23T01:27:29Z",
@@ -1062,7 +1062,7 @@
     "pages": [
       {
         "kind": "youtube#playlistItemListResponse",
-        "etag": "m3J-mFM9ACm3KEfWEincI9exJhk",
+        "etag": "eG5mLD2eKZ54DmWT6-lKFKAk6BE",
         "items": [
           {
             "kind": "youtube#playlistItem",
@@ -1228,7 +1228,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "ZlT6DvdYqjxXyhlJmn5zcJdc7UM",
+            "etag": "Zq2Mjj5tIsHT41iNAwrd0n8m0fc",
             "id": "UExXeEljSXo5Unlpcy41NkI0NEY2RDEwNTU3Q0M2",
             "snippet": {
               "publishedAt": "2026-11-23T01:10:49Z",
@@ -16839,7 +16839,7 @@
       },
       {
         "kind": "youtube#playlistItemListResponse",
-        "etag": "nqKnuvcBX2QQznXFlDwuFuWUdNk",
+        "etag": "0yn1SHwzIWyvVqvY8Vp-6KwbmyQ",
         "prevPageToken": "EAEaHlBUOkNESWlFRFUyUWpRMFJqWkVNVEExTlRkRFF6WQ",
         "items": [
           {
@@ -18572,7 +18572,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "7Kij6QCVN4ODaTb7jSlYJYQ0QIg",
+            "etag": "Q2ygR2wJxNmaGyr3Gx2_EYQ2ioU",
             "id": "UExVSVhRWXgwcGNwTS4yM0EyQ0U1M0I2RkIwNTQ0",
             "snippet": {
               "publishedAt": "2026-11-23T01:10:07Z",
@@ -24699,7 +24699,7 @@
       },
       {
         "kind": "youtube#playlistItemListResponse",
-        "etag": "ugJELtoJxP4lPECE48VO5Rofro4",
+        "etag": "tJnrZFg3ZFop1VAh-LsQzjsCOLs",
         "prevPageToken": "EAEaHlBUOkNHUWlFRGM0TURZd05VSkROamxETmtNeU5UQQ",
         "items": [
           {
@@ -25244,7 +25244,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "BJyNHkJFqzLoHI5udyrdsuDjik4",
+            "etag": "F4UA6xvU7nKSFelIwH42HGDczNs",
             "id": "UExFcFhSVGNrdzZndy4wRkVBNUY4OTkzN0JCNTA2",
             "snippet": {
               "publishedAt": "2026-11-23T01:26:04Z",
