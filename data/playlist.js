@@ -12,6 +12,45 @@
         "items": [],
         "children": [
           {
+            "id": "PLHsnbPMumKio",
+            "title": "[RU] Зоар — Ваехи | Рав Элиягу Бари",
+            "tags": [],
+            "items": [
+              "SJR8Gu7WSdI",
+              "DUX0nei15og",
+              "4OSj9RRqZ8c",
+              "O61Guo5G-w8",
+              "PNOQz7HnyzE",
+              "zkuuENNPm-Y",
+              "312rDVuSi4Y",
+              "NXh6L2gwn20",
+              "jIklpgtowcg",
+              "_4yBjXpGcnw",
+              "7S8E2tN5NkU",
+              "cupwm0Rs34I",
+              "RUiyuYexH3g",
+              "n3abduMTfUE",
+              "LN3NZZeZBus",
+              "ktlhgZDyrxI",
+              "ZcGzheVeUBA"
+            ],
+            "children": []
+          },
+          {
+            "id": "PLEJWBEko1EVM",
+            "title": "[RU] Зоар — Ваехи | Рав Элиягу Бари",
+            "tags": [
+              "torah",
+              "rbari"
+            ],
+            "items": [
+              "hlsJtxk7cSo",
+              "4-QXzw1yGuA",
+              "qw9qUvdUIKw"
+            ],
+            "children": []
+          },
+          {
             "id": "PLa3PJUGRwYmI",
             "title": "[RU] Врата Реинкарнации - Аризаль - короткие выдержки из уроков",
             "tags": [
@@ -613,6 +652,9 @@
               "rbari"
             ],
             "items": [
+              "hlsJtxk7cSo",
+              "4-QXzw1yGuA",
+              "qw9qUvdUIKw",
               "JsR_KVo6LiM",
               "6vAHfw5ezic",
               "eRtxDfQUQwQ",
@@ -748,7 +790,24 @@
               "80l1w0OKEaQ",
               "qSHQsu0zSjc",
               "6VE49soNFLo",
-              "BSgukvt6_1o"
+              "BSgukvt6_1o",
+              "SJR8Gu7WSdI",
+              "DUX0nei15og",
+              "4OSj9RRqZ8c",
+              "O61Guo5G-w8",
+              "PNOQz7HnyzE",
+              "zkuuENNPm-Y",
+              "312rDVuSi4Y",
+              "NXh6L2gwn20",
+              "jIklpgtowcg",
+              "_4yBjXpGcnw",
+              "7S8E2tN5NkU",
+              "cupwm0Rs34I",
+              "RUiyuYexH3g",
+              "n3abduMTfUE",
+              "LN3NZZeZBus",
+              "ktlhgZDyrxI",
+              "ZcGzheVeUBA"
             ],
             "children": []
           },
@@ -780,6 +839,9 @@
               "rbari"
             ],
             "items": [
+              "hlsJtxk7cSo",
+              "4-QXzw1yGuA",
+              "qw9qUvdUIKw",
               "Vu5zzxZvy90",
               "RFUmTdONijY",
               "E6_GpA4T4e4",
@@ -854,7 +916,24 @@
               "GOkbY7J_Fh0",
               "zeVH5dD0TEk",
               "7nK-H-Ou86s",
-              "OUpQ6mK0Bhk"
+              "OUpQ6mK0Bhk",
+              "SJR8Gu7WSdI",
+              "DUX0nei15og",
+              "4OSj9RRqZ8c",
+              "O61Guo5G-w8",
+              "PNOQz7HnyzE",
+              "zkuuENNPm-Y",
+              "312rDVuSi4Y",
+              "NXh6L2gwn20",
+              "jIklpgtowcg",
+              "_4yBjXpGcnw",
+              "7S8E2tN5NkU",
+              "cupwm0Rs34I",
+              "RUiyuYexH3g",
+              "n3abduMTfUE",
+              "LN3NZZeZBus",
+              "ktlhgZDyrxI",
+              "ZcGzheVeUBA"
             ],
             "children": []
           },

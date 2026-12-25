@@ -1,6 +1,168 @@
 [
   {
     "kind": "youtube#playlistItem",
+    "etag": "wYgoJTVEtLKRWjosMqmYoKRMbqg",
+    "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLnF3OXFVdmRVSUt3",
+    "snippet": {
+      "publishedAt": "2026-12-25T02:14:12Z",
+      "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+      "title": "Зоар, Ваехи: Почему Звулун первым получает благословение | Рав Элиягу Бари",
+      "description": "Почему и Яаков, и Моше благословляют торговца Звулуна прежде его брата Иссахара, изучающего Тору? Зоар отвечает образом хлеба, который торговец мог бы съесть сам.\n\nРав Элиягу Бари обращается к рассказу рабби Йеуды об уговоре братьев и к объяснению Бааль аСулама. Что означают два стола, о которых говорит Зоар? Рассказ о дедушке и внуке помогает заметить человека, благодаря которому состоялся вечер учения.\n\nИсточник: Зоар, Ваехи 66:674–675.",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/qw9qUvdUIKw/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/qw9qUvdUIKw/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/qw9qUvdUIKw/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/qw9qUvdUIKw/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/qw9qUvdUIKw/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Rabbi Eliyahu Bari",
+      "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
+      "position": 0,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "qw9qUvdUIKw"
+      },
+      "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+      "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
+    },
+    "contentDetails": {
+      "videoId": "qw9qUvdUIKw",
+      "videoPublishedAt": "2026-12-25T02:14:12Z"
+    },
+    "status": {
+      "privacyStatus": "public"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
+    "etag": "VJohm_0Nh02SM-ZTCo-cpHDdsCc",
+    "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLjQtUVh6dzF5R3VB",
+    "snippet": {
+      "publishedAt": "2026-12-25T02:10:21Z",
+      "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+      "title": "Зоар, Ваехи: Все двенадцать, и каждому своё благословение | Рав Элиягу Бари",
+      "description": "Почему после отдельных слов Яакова каждому сыну Тора вновь собирает вместе все двенадцать колен? Рабби Абба слышит в слове «все» указание на связь с источником благословения.\n\nРав Элиягу Бари разбирает толкование Зоара на Берешит 49:28, объяснение Бааль аСулама о голосе и речи и начало благословения коэнов. Семейная фотография предлагает вопрос к субботнему столу. Кому важно услышать, что он один из нас, и кому нужно слово, обращённое именно к нему?\n\nИсточник: Зоар, Ваехи 77:798–800.",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/4-QXzw1yGuA/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/4-QXzw1yGuA/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/4-QXzw1yGuA/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/4-QXzw1yGuA/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/4-QXzw1yGuA/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Rabbi Eliyahu Bari",
+      "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
+      "position": 1,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "4-QXzw1yGuA"
+      },
+      "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+      "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
+    },
+    "contentDetails": {
+      "videoId": "4-QXzw1yGuA",
+      "videoPublishedAt": "2026-12-25T02:10:21Z"
+    },
+    "status": {
+      "privacyStatus": "public"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
+    "etag": "2BoGdqCbFa96oQ6Fucg1e_u834Y",
+    "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLmhsc0p0eGs3Y1Nv",
+    "snippet": {
+      "publishedAt": "2026-12-25T02:07:05Z",
+      "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+      "title": "Зоар Вайехи: возвращение, истина и милость | Рав Элиягу Бари",
+      "description": "Как оставить человеку путь к возвращению, сохранив и правду, и милость? В полной сводной драше по Зоару Вайехи, глава 3, §§36–38, Рав Элиягу Бари раскрывает связь надежды, прощения и ответственности.\n\nЙосеф слышит о болезни отца и берёт с собой Менаше и Эфраима. Рабби Хизкия и рабби Абба читают эту сцену как образ конца изгнания, высшего Отца, желающего принять детей, и возвращения Шхины. «Сулам» поясняет связь имён сыновей Йосефа с умножением и прощением, а истину Яакова и милость Авраама — с Тиферет и Хесед.\n\nВ уроке сохранены полный финал отрывка, оригиналы цитат с полным переводом и различия между словами Зоара, пояснениями «Сулам» и нашими жизненными примерами. Духовные образы не превращаются в телесное описание Всевышнего или вычисление срока избавления.\n\nПрактический вопрос: как соединить честное исполнение обязанности с конкретным проявлением милости и сделать признание ошибки началом исправления?\n\nИсточник: Зоар Вайехи, глава 3, §§36–38, предоставленные печатные страницы 22–23. Самостоятельная сводная драша; пять отдельных построчных уроков сохранены в той же серии.",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/hlsJtxk7cSo/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/hlsJtxk7cSo/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/hlsJtxk7cSo/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/hlsJtxk7cSo/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/hlsJtxk7cSo/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Rabbi Eliyahu Bari",
+      "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
+      "position": 2,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "hlsJtxk7cSo"
+      },
+      "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+      "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
+    },
+    "contentDetails": {
+      "videoId": "hlsJtxk7cSo",
+      "videoPublishedAt": "2026-12-25T02:07:05Z"
+    },
+    "status": {
+      "privacyStatus": "public"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
     "etag": "rURNrr7IB9OBM2yJqVm0DfVFrPU",
     "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLjE4N2dBdktkVFVV",
     "snippet": {

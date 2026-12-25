@@ -1,13 +1,103 @@
 [
   {
     "kind": "youtube#playlistListResponse",
-    "etag": "OLoMcZdPevG7bT0uCVTy64sSqUo",
+    "etag": "9ewFZQHQQLiiFekFMhs2HkjLky8",
     "nextPageToken": "CDIQAA",
     "pageInfo": {
-      "totalResults": 120,
+      "totalResults": 122,
       "resultsPerPage": 50
     },
     "items": [
+      {
+        "kind": "youtube#playlist",
+        "etag": "YD5pFu-1xa0On_TZ23qQVTTLE-Y",
+        "id": "PLHsnbPMumKio",
+        "snippet": {
+          "publishedAt": "2026-12-25T02:24:04.538554511Z",
+          "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+          "title": "[RU] Зоар — Ваехи | Рав Элиягу Бари",
+          "description": "Уроки Рава Элиягу Бари по Зоару на недельную главу Ваехи.\n\nВозвращение и прощение, истина Яакова и милость Авраама, присутствие Шхины, благословения двенадцати колен и особое место каждого из них. Почему Звулун назван перед Иссахаром и как поддержка изучения Торы соединяет их служение?\n\nПлейлист объединяет три темы главы и связанные с ними построчные уроки. Изучаем текст Зоара с объяснениями Бааль aСулама, раскрывая связь между возвращением, единством и благословением.",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/img/no_thumbnail.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/img/no_thumbnail.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/img/no_thumbnail.jpg",
+              "width": 480,
+              "height": 360
+            }
+          },
+          "channelTitle": "Rabbi Eliyahu Bari",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "[RU] Зоар — Ваехи | Рав Элиягу Бари",
+            "description": "Уроки Рава Элиягу Бари по Зоару на недельную главу Ваехи.\n\nВозвращение и прощение, истина Яакова и милость Авраама, присутствие Шхины, благословения двенадцати колен и особое место каждого из них. Почему Звулун назван перед Иссахаром и как поддержка изучения Торы соединяет их служение?\n\nПлейлист объединяет три темы главы и связанные с ними построчные уроки. Изучаем текст Зоара с объяснениями Бааль aСулама, раскрывая связь между возвращением, единством и благословением."
+          }
+        },
+        "status": {
+          "privacyStatus": "public"
+        },
+        "contentDetails": {
+          "itemCount": 17
+        }
+      },
+      {
+        "kind": "youtube#playlist",
+        "etag": "6_284b-MLB4KEoJdvCsPfzKkM7s",
+        "id": "PLEJWBEko1EVM",
+        "snippet": {
+          "publishedAt": "2026-12-25T02:04:52.454802994Z",
+          "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+          "title": "[RU] Зоар — Ваехи | Рав Элиягу Бари",
+          "description": "Уроки Рава Элиягу Бари по Зоару на недельную главу Ваехи.\n\nВозвращение и прощение, истина Яакова и милость Авраама, присутствие Шхины, благословения двенадцати колен и особое место каждого из них. Почему Звулун назван перед Иссахаром и как поддержка изучения Торы соединяет их служение?\n\nПлейлист объединяет три темы главы и связанные с ними построчные уроки. Изучаем текст Зоара с объяснениями Бааль aСулама, раскрывая связь между возвращением, единством и благословением.",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/hlsJtxk7cSo/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/hlsJtxk7cSo/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/hlsJtxk7cSo/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/hlsJtxk7cSo/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/hlsJtxk7cSo/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Rabbi Eliyahu Bari",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "[RU] Зоар — Ваехи | Рав Элиягу Бари",
+            "description": "Уроки Рава Элиягу Бари по Зоару на недельную главу Ваехи.\n\nВозвращение и прощение, истина Яакова и милость Авраама, присутствие Шхины, благословения двенадцати колен и особое место каждого из них. Почему Звулун назван перед Иссахаром и как поддержка изучения Торы соединяет их служение?\n\nПлейлист объединяет три темы главы и связанные с ними построчные уроки. Изучаем текст Зоара с объяснениями Бааль aСулама, раскрывая связь между возвращением, единством и благословением."
+          }
+        },
+        "status": {
+          "privacyStatus": "public"
+        },
+        "contentDetails": {
+          "itemCount": 3
+        }
+      },
       {
         "kind": "youtube#playlist",
         "etag": "V4BPWJwL_1E4lkDKNwRmgeNz2D4",
@@ -2411,7 +2501,19 @@
         "contentDetails": {
           "itemCount": 6
         }
-      },
+      }
+    ]
+  },
+  {
+    "kind": "youtube#playlistListResponse",
+    "etag": "bR1VZxzhXEBGRcKC9uDrPMbfEDw",
+    "nextPageToken": "CGQQAA",
+    "prevPageToken": "CDIQAQ",
+    "pageInfo": {
+      "totalResults": 122,
+      "resultsPerPage": 50
+    },
+    "items": [
       {
         "kind": "youtube#playlist",
         "etag": "dFbz8uswWXMmQH3TE0o5MBGDT7o",
@@ -2464,7 +2566,7 @@
       },
       {
         "kind": "youtube#playlist",
-        "etag": "jJvD8oL3BZW6xfuDo2FUeprSOck",
+        "etag": "BQuM81pLUbc5FOyhmB94e6ziGe8",
         "id": "PLEpXRTckw6gw",
         "snippet": {
           "publishedAt": "2026-06-15T23:04:55.990129Z",
@@ -2509,21 +2611,9 @@
           "privacyStatus": "public"
         },
         "contentDetails": {
-          "itemCount": 136
+          "itemCount": 156
         }
-      }
-    ]
-  },
-  {
-    "kind": "youtube#playlistListResponse",
-    "etag": "YSk-PHvHUYYooJdx1-P8Lx_ZAWs",
-    "nextPageToken": "CGQQAA",
-    "prevPageToken": "CDIQAQ",
-    "pageInfo": {
-      "totalResults": 120,
-      "resultsPerPage": 50
-    },
-    "items": [
+      },
       {
         "kind": "youtube#playlist",
         "etag": "hamP3W03A0yhkE7oaBetI_39SSw",
@@ -2576,7 +2666,7 @@
       },
       {
         "kind": "youtube#playlist",
-        "etag": "u-gZ_T0fcTjn25FNIOAEIajZIp8",
+        "etag": "w53iDpSXESl4gm5QBzRQQD7DSH4",
         "id": "PLDKe3hTC3IludiafvzeX5e332vc69yG0T",
         "snippet": {
           "publishedAt": "2026-06-12T01:33:43.857992Z",
@@ -2621,7 +2711,7 @@
           "privacyStatus": "public"
         },
         "contentDetails": {
-          "itemCount": 75
+          "itemCount": 95
         }
       },
       {
@@ -4923,7 +5013,18 @@
         "contentDetails": {
           "itemCount": 1
         }
-      },
+      }
+    ]
+  },
+  {
+    "kind": "youtube#playlistListResponse",
+    "etag": "TbAcmF9n9-aBHKHrD0MRqig851I",
+    "prevPageToken": "CGQQAQ",
+    "pageInfo": {
+      "totalResults": 122,
+      "resultsPerPage": 50
+    },
+    "items": [
       {
         "kind": "youtube#playlist",
         "etag": "WpsB-87uVDQKLuKFZh8yF5IXyak",
@@ -5023,18 +5124,7 @@
         "contentDetails": {
           "itemCount": 5
         }
-      }
-    ]
-  },
-  {
-    "kind": "youtube#playlistListResponse",
-    "etag": "rNETzyr9RgWun3dU29quKt9EdwA",
-    "prevPageToken": "CGQQAQ",
-    "pageInfo": {
-      "totalResults": 120,
-      "resultsPerPage": 50
-    },
-    "items": [
+      },
       {
         "kind": "youtube#playlist",
         "etag": "9UNRaZu8rCRKc1ZLrPXlrwY-Wz4",
