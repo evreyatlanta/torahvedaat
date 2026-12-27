@@ -4,11 +4,11 @@
     "pages": [
       {
         "kind": "youtube#playlistItemListResponse",
-        "etag": "3OJHfbkolWnEaqmGawa3VHMKAjI",
+        "etag": "1ZQNF0kAcFMvb1RrEJn5_s9quZU",
         "items": [
           {
             "kind": "youtube#playlistItem",
-            "etag": "_k46E2hbWSzUIloo210umR3ePKc",
+            "etag": "W4c6RKt9Njh-Z4BCI3DIMtXXkcU",
             "id": "UExXMjhxR3hQbW1iclpFbGNhMVN6TERnLUF3cVBDTnhWaC4yQjZFRkExQjFGODk3RUFD",
             "snippet": {
               "publishedAt": "2026-12-24T03:11:50Z",
@@ -234,7 +234,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "CIaiJP-liIBgd80VESu1HhnbhN8",
+            "etag": "MaOzugAqxC3Vg1qJVFiJ1KDrsFA",
             "id": "UExXMjhxR3hQbW1iclpFbGNhMVN6TERnLUF3cVBDTnhWaC45NkVENTkxRDdCQUFBMDY4",
             "snippet": {
               "publishedAt": "2026-11-26T02:40:33Z",
@@ -3563,7 +3563,7 @@
     "pages": [
       {
         "kind": "youtube#playlistItemListResponse",
-        "etag": "KfqIR0SSnZ02ekhNF34oSj1uN_M",
+        "etag": "yjJllTV5z7lLSa0RbDTrEyGNjWM",
         "nextPageToken": "EAAaHlBUOkNESWlFRFJETkVNNFJUUkJSakExUWpFM1F6VQ",
         "items": [
           {
@@ -3740,7 +3740,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "FDkRggla_X0TUsEKS_2fIEf1FVw",
+            "etag": "3JCSliQf117_GEitlUlpXaKd2-U",
             "id": "UExXMjhxR3hQbW1icTRCbUdnbzA1OHJOLXZFdVJxbVlnUi5FRjdGNDMzN0I2RTI3MDlG",
             "snippet": {
               "publishedAt": "2026-11-26T02:20:38Z",
@@ -13356,7 +13356,7 @@
       },
       {
         "kind": "youtube#playlistItemListResponse",
-        "etag": "z-HsBoUqMxMeDpukQGLcyvz_Gjs",
+        "etag": "GsedO_dfmWJGZtsdQrmmzI2c7Ps",
         "prevPageToken": "EAEaHlBUOkNESWlFRE13UkRVd1FqSkZNVVkzT0VORE1VRQ",
         "items": [
           {
@@ -14711,7 +14711,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "KCFZkRRKYqvvgQDf2z4nxwSkLak",
+            "etag": "EnNetvCYJqc88kIcyz7NKvvtsAA",
             "id": "UExXMjhxR3hQbW1icXBHR0xIRlRJZWszVzRvQkllRG1jcC5CMEVBRUJERkUyNTBENTkz",
             "snippet": {
               "publishedAt": "2025-07-16T20:22:52Z",
@@ -19403,7 +19403,7 @@
     "pages": [
       {
         "kind": "youtube#playlistItemListResponse",
-        "etag": "50AEkWoUPv2l4aw5DztfPqIVeu8",
+        "etag": "uSDYyqhMssHxCOPZ37HuxT5kcyw",
         "items": [
           {
             "kind": "youtube#playlistItem",
@@ -20266,7 +20266,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "q7hB_08j1hKqqd6vc1sFS6r3iLo",
+            "etag": "5J_5gvQPfJQAKAI01WeQpx1jDvk",
             "id": "UExXMjhxR3hQbW1icEY5RHp2UXcxbUZMelZFV2RvOWlIQy41QTY1Q0UxMTVCODczNThE",
             "snippet": {
               "publishedAt": "2023-07-09T16:38:01Z",
@@ -53762,7 +53762,7 @@
       },
       {
         "kind": "youtube#playlistItemListResponse",
-        "etag": "j3ps7drQMdUGqZrVD257e6cpQxk",
+        "etag": "RxbfPEr-zt7l5uu_QZRZzIN-9UQ",
         "nextPageToken": "EAAaHlBUOkNHUWlFRFZCTmpWRFJURXhOVUk0TnpNMU9FUQ",
         "prevPageToken": "EAEaHlBUOkNESWlFRVJHUlRKQk16UXpNVEJDTmtJeE5qaw",
         "items": [
@@ -55000,7 +55000,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "CPYDJb3kBGWxYNpsnfPPlLu38P4",
+            "etag": "k_Ol1SmnQnd4NwgL9E853_VHqzA",
             "id": "UExXMjhxR3hQbW1ib1FjNUpZZ1hQUXJ6MHFGc0xyWWE1OS4xOTEzQzhBQzU3MDNDNjcz",
             "snippet": {
               "publishedAt": "2016-12-13T15:46:06Z",
@@ -59379,7 +59379,7 @@
       },
       {
         "kind": "youtube#playlistItemListResponse",
-        "etag": "TuCnXBE01JbK2GoUxLoj6j8kIWo",
+        "etag": "e6YoERSXdZzcwym5uKL0CWLqsVY",
         "nextPageToken": "EAAaHlBUOkNHUWlFRVJFUTBVMU9UaERSRFl4TmtNeE1Eaw",
         "prevPageToken": "EAEaHlBUOkNESWlFRGhETlVaQlJUWkNNVFkwT0RFelF6Zw",
         "items": [
@@ -60528,7 +60528,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "24T2_CqBnvdHAmFSiMI2q2xTBqI",
+            "etag": "t93ciVdM_s5TGD10JHnZg4cyHm8",
             "id": "UExXMjhxR3hQbW1icjF1RUVQcXRicUQta1YtUWhKOS1pRy4wRjhFM0MxMTU1MEUzQ0VB",
             "snippet": {
               "publishedAt": "2018-01-14T23:23:45Z",
@@ -64743,7 +64743,7 @@
       },
       {
         "kind": "youtube#playlistItemListResponse",
-        "etag": "qQcICzFt_HX7m3PjwTgQPJbjD2I",
+        "etag": "70y2wi3krFnK9ImFFiNTbXq4ghQ",
         "nextPageToken": "EAAaH1BUOkNNZ0JJaEE0UTBRME5qTXdSRU16UkVRMVJrRTQ",
         "prevPageToken": "EAEaH1BUOkNKWUJJaEEwTlRCR1JERTVNRGcyUTBORU9ESTQ",
         "items": [
@@ -65274,7 +65274,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "0GlgUdbBRZjIeUS253RzO0CCDlw",
+            "etag": "JTOI0FB80aWfaQ1j-L-wCtG1cLg",
             "id": "UExXMjhxR3hQbW1icjF1RUVQcXRicUQta1YtUWhKOS1pRy5CNzAzQzRDMkI3QThEQzZB",
             "snippet": {
               "publishedAt": "2020-08-12T00:59:07Z",
@@ -83223,7 +83223,7 @@
     "pages": [
       {
         "kind": "youtube#playlistItemListResponse",
-        "etag": "mvBlYQI_DsJ2bYPXjBdPOmHVcqE",
+        "etag": "Y8QlloJMM83ZyIDyR6uhTOyLGns",
         "items": [
           {
             "kind": "youtube#playlistItem",
@@ -84594,7 +84594,7 @@
           },
           {
             "kind": "youtube#playlistItem",
-            "etag": "hm6OCUftfr5MXV4hbY3xghwKWu0",
+            "etag": "bk9ES_CDfenmAL5klTaGG0emTX0",
             "id": "UExXMjhxR3hQbW1ib2hYSlEwV3YxRmM1ZFptdHczbVlSNi43NDhFRTgwOTRERTU4Rjg3",
             "snippet": {
               "publishedAt": "2015-05-22T09:16:58Z",
