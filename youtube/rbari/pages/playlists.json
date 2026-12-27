@@ -1,7 +1,7 @@
 [
   {
     "kind": "youtube#playlistListResponse",
-    "etag": "BEpJO4hcI0DFbeYKs5ubo_QLaAA",
+    "etag": "xWjba0IIfCoFHJ-dTzZbpoCQBNQ",
     "nextPageToken": "CDIQAA",
     "pageInfo": {
       "totalResults": 122,
@@ -65,10 +65,10 @@
       },
       {
         "kind": "youtube#playlist",
-        "etag": "6_284b-MLB4KEoJdvCsPfzKkM7s",
+        "etag": "xj_V6LnnO4n7DK8E1_ILn-5aWek",
         "id": "PLEJWBEko1EVM",
         "snippet": {
-          "publishedAt": "2026-12-25T02:04:52.454802994Z",
+          "publishedAt": "2026-12-25T02:04:52.454802Z",
           "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
           "title": "[RU] Зоар — Ваехи | Рав Элиягу Бари",
           "description": "Уроки Рава Элиягу Бари по Зоару на недельную главу Ваехи.\n\nВозвращение и прощение, истина Яакова и милость Авраама, присутствие Шхины, благословения двенадцати колен и особое место каждого из них. Почему Звулун назван перед Иссахаром и как поддержка изучения Торы соединяет их служение?\n\nПлейлист объединяет три темы главы и связанные с ними построчные уроки. Изучаем текст Зоара с объяснениями Бааль aСулама, раскрывая связь между возвращением, единством и благословением.",
