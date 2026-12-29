@@ -1,6 +1,124 @@
 [
   {
     "kind": "youtube#playlistItem",
+    "etag": "RoLE5Y4JWLh8NnTskJkMd8Dj9oI",
+    "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLlNYMm9qRTFOLUtJ",
+    "snippet": {
+      "publishedAt": "2026-12-29T02:37:42Z",
+      "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+      "title": "Доброта — всегда говорить «да»? | Имя Моше | Шмот | Рав Элиягу Бари",
+      "description": "Всегда говорить «да» — это доброта? А всегда говорить «нет» — сила?\n\nВ главе Шмот дочь фараона называет ребёнка Моше: «Ибо из воды я вытащила его» (Шмот 2:10). Рав Элиягу Бари рассказывает, как это имя объясняют в хасидизме: море скрывает, суша открывает, а в Моше соединяются Хесед и Гвура.\n\nВ конце — вопрос, который стоит задать себе, прежде чем сказать близкому «да» или «нет». Примеры из жизни — наше применение этой мысли.\n\nСтих: Шмот 2:10\nhttps://www.sefaria.org/Exodus.2.10\n\n#Шмот #Моше #Тора #УрокиТоры #РавЭлиягуБари",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/SX2ojE1N-KI/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/SX2ojE1N-KI/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/SX2ojE1N-KI/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/SX2ojE1N-KI/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/SX2ojE1N-KI/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        },
+        "shortsAspectRatio": {
+          "url": "https://i.ytimg.com/vi/SX2ojE1N-KI/sardefault.jpg",
+          "width": 941,
+          "height": 1672
+        }
+      },
+      "channelTitle": "Rabbi Eliyahu Bari",
+      "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
+      "position": 0,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "SX2ojE1N-KI"
+      },
+      "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+      "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
+    },
+    "contentDetails": {
+      "videoId": "SX2ojE1N-KI",
+      "videoPublishedAt": "2026-12-29T02:37:42Z"
+    },
+    "status": {
+      "privacyStatus": "public"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
+    "etag": "LGLbfot-rVaykA_iSqdPSnOuIeA",
+    "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLlBXVllSTDdNNDRJ",
+    "snippet": {
+      "publishedAt": "2026-12-29T02:37:39Z",
+      "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+      "title": "Does Kindness Always Mean Saying Yes? | Moshe’s Name | Shemot | Rav Eliyahu Bari",
+      "description": "Does kindness always mean saying yes? Does strength always mean saying no?\n\nIn Parshat Shemot, Pharaoh’s daughter names the child Moshe: “Because I drew him from the water” (Shemot 2:10). Rav Eliyahu Bari shares a Chassidic teaching on that name: the sea conceals, dry land reveals, and Moshe brings chesed and gevurah together.\n\nThen comes a question to ask yourself before you say yes or no to someone you love. The everyday examples are our application of the teaching.\n\nThe verse: Shemot 2:10\nhttps://www.sefaria.org/Exodus.2.10\n\n#Shemot #Moshe #TorahShorts #JewishWisdom #RavEliyahuBari",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/PWVYRL7M44I/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/PWVYRL7M44I/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/PWVYRL7M44I/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/PWVYRL7M44I/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/PWVYRL7M44I/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        },
+        "shortsAspectRatio": {
+          "url": "https://i.ytimg.com/vi/PWVYRL7M44I/sardefault.jpg",
+          "width": 941,
+          "height": 1672
+        }
+      },
+      "channelTitle": "Rabbi Eliyahu Bari",
+      "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
+      "position": 1,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "PWVYRL7M44I"
+      },
+      "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+      "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
+    },
+    "contentDetails": {
+      "videoId": "PWVYRL7M44I",
+      "videoPublishedAt": "2026-12-29T02:37:39Z"
+    },
+    "status": {
+      "privacyStatus": "public"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
     "etag": "ipjyM3tjdYfDgA2bF_Nzxl3Mj-A",
     "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLlpjR3poZVZlVUJB",
     "snippet": {
