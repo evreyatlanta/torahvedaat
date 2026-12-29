@@ -1,7 +1,7 @@
 [
   {
     "kind": "youtube#playlistItemListResponse",
-    "etag": "RP0TRu85rPma4--v4mtL5hOEQ2Q",
+    "etag": "ULznm5dk0vxMB7tQZ27B_DjatGw",
     "nextPageToken": "EAAaHlBUOkNESWlFRFpDUXpsRE1FUTRSa1EwUmpJMk5qaw",
     "items": [
       {
@@ -620,7 +620,7 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "IGZn0mweHP1Q8uJEWSte3OkiDNU",
+        "etag": "cssOoXBzWPsKNweGKEFyBVTWBFs",
         "id": "VVVqLTJFN2hqS01iODBvVGhDV2pKM0R3Lk12TUxRQjZoRXVz",
         "snippet": {
           "publishedAt": "2026-11-19T05:11:24Z",
