@@ -51269,7 +51269,7 @@
     "pages": [
       {
         "kind": "youtube#playlistItemListResponse",
-        "etag": "wpD9EawFOI-wmfarAHEGELhGSDU",
+        "etag": "sjFyTNFQ2_YIwqDvzGRR0JtmsLA",
         "nextPageToken": "EAAaHlBUOkNESWlFRE13UkRVd1FqSkZNVVkzT0VORE1VRQ",
         "items": [
           {
@@ -53631,13 +53631,13 @@
           }
         ],
         "pageInfo": {
-          "totalResults": 54,
+          "totalResults": 55,
           "resultsPerPage": 50
         }
       },
       {
         "kind": "youtube#playlistItemListResponse",
-        "etag": "idMIZCguGWCKlkVru3xaXOH1_TE",
+        "etag": "GGvo5ds01QbbOJusrsn7HO88Pwo",
         "prevPageToken": "EAEaHlBUOkNESWlFRE13UkRVd1FqSkZNVVkzT0VORE1VRQ",
         "items": [
           {
@@ -53855,10 +53855,64 @@
             "status": {
               "privacyStatus": "public"
             }
+          },
+          {
+            "kind": "youtube#playlistItem",
+            "etag": "yRWt1n1ZCrPYE4FGEsGf0IsLIWE",
+            "id": "UExES2UzaFRDM0lsdFl1LXpLSy1aZVVrejZhRU5HWTZ3SC5CQkEwRDA0MDkwNUM2MDY1",
+            "snippet": {
+              "publishedAt": "2026-12-30T01:33:29Z",
+              "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+              "title": "Врата Реинкарнации  28.1–4 | Тайна корня Каина: спуск Даат | Аризаль | Рав Элиягу Бари",
+              "description": "Почему корень души может быть очень высоким и одновременно нуждаться в глубоком исправлении? В первой части урока по Началу 28 Рав Элиягу Бари разбирает учение Аризаля о спуске Даат после греха Адама и о корнях Каина и Эвеля.\n\nРаздел 28.1 объясняет разделение хасадим и гвурот и два ухудшения корня Каина: ослабление внутреннего свечения и несоответствие между высоким корнем души и её внешним облачением. Раздел 28.2 посвящён добрым делам и будущему восстановлению Даат во дни Машиаха.\n\nВ разделе 28.3 Хаим Виталь сохраняет сомнение относительно будущего внешнего облачения и передаёт объяснение о спуске парцуфа Лея. Раздел 28.4 уточняет связь рабби Акивы с пятой гвурой Даат и близость душ одного корня.\n\nЭто первая из двух частей: только абзацы 1–4. Продолжение, 28.5–7, посвящено падению искр, подъёму рабби Акивы и различиям между душами одного корня.\n\nИсточник урока: «Шаар аГилгулим», Начало 28, разделы 1–4. Урок на русском языке по учению Аризаля.\n\n#ШаарГилгулим #Аризаль #Каббала #КореньДуши #РавЭлиягуБари",
+              "thumbnails": {
+                "default": {
+                  "url": "https://i.ytimg.com/vi/4G8dm16T5cA/default.jpg",
+                  "width": 120,
+                  "height": 90
+                },
+                "medium": {
+                  "url": "https://i.ytimg.com/vi/4G8dm16T5cA/mqdefault.jpg",
+                  "width": 320,
+                  "height": 180
+                },
+                "high": {
+                  "url": "https://i.ytimg.com/vi/4G8dm16T5cA/hqdefault.jpg",
+                  "width": 480,
+                  "height": 360
+                },
+                "standard": {
+                  "url": "https://i.ytimg.com/vi/4G8dm16T5cA/sddefault.jpg",
+                  "width": 640,
+                  "height": 480
+                },
+                "maxres": {
+                  "url": "https://i.ytimg.com/vi/4G8dm16T5cA/maxresdefault.jpg",
+                  "width": 1280,
+                  "height": 720
+                }
+              },
+              "channelTitle": "Rabbi Eliyahu Bari",
+              "playlistId": "PLDKe3hTC3IltYu-zKK-ZeUkz6aENGY6wH",
+              "position": 54,
+              "resourceId": {
+                "kind": "youtube#video",
+                "videoId": "4G8dm16T5cA"
+              },
+              "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+              "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
+            },
+            "contentDetails": {
+              "videoId": "4G8dm16T5cA",
+              "videoPublishedAt": "2026-12-30T01:35:52Z"
+            },
+            "status": {
+              "privacyStatus": "public"
+            }
           }
         ],
         "pageInfo": {
-          "totalResults": 54,
+          "totalResults": 55,
           "resultsPerPage": 50
         }
       }

@@ -1,6 +1,114 @@
 [
   {
     "kind": "youtube#playlistItem",
+    "etag": "_ISn9FpJATx-_UUS0M5pVyQViGI",
+    "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLkVTRkZaRmRSRU5J",
+    "snippet": {
+      "publishedAt": "2026-12-30T03:31:53Z",
+      "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+      "title": "Парадокс Каина: почему путь великих душ труден? · YouTube Shorts",
+      "description": "Парадокс Каина: чрезвычайная высота и одновременно большая повреждённость. Рав Элиягу Бари объясняет, почему из этого корня могут выходить великие души, но их путь часто связан с падением, борьбой и очень тяжёлым исправлением.\n\nПолный урок «Врата Реинкарнации  28.1–4 | Тайна корня Каина: спуск Даат | Аризаль | Рав Элиягу Бари»: https://www.youtube.com/watch?v=4G8dm16T5cA\n\nИсточник: Аризаль, «Врата реинкарнации», Начало 28. Рав Элиягу Бари.\n\n#Аризаль #ВратаРеинкарнации #КореньДуши #Каббала #РавЭлиягуБари",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/ESFFZFdRENI/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/ESFFZFdRENI/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/ESFFZFdRENI/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/ESFFZFdRENI/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/ESFFZFdRENI/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Rabbi Eliyahu Bari",
+      "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
+      "position": 0,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "ESFFZFdRENI"
+      },
+      "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+      "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
+    },
+    "contentDetails": {
+      "videoId": "ESFFZFdRENI",
+      "videoPublishedAt": "2026-12-30T03:31:53Z"
+    },
+    "status": {
+      "privacyStatus": "public"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
+    "etag": "uVLaVTbi8Bx4sUuAkKuIC_I_ckY",
+    "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLjRHOGRtMTZUNWNB",
+    "snippet": {
+      "publishedAt": "2026-12-30T01:35:52Z",
+      "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+      "title": "Врата Реинкарнации  28.1–4 | Тайна корня Каина: спуск Даат | Аризаль | Рав Элиягу Бари",
+      "description": "Почему корень души может быть очень высоким и одновременно нуждаться в глубоком исправлении? В первой части урока по Началу 28 Рав Элиягу Бари разбирает учение Аризаля о спуске Даат после греха Адама и о корнях Каина и Эвеля.\n\nРаздел 28.1 объясняет разделение хасадим и гвурот и два ухудшения корня Каина: ослабление внутреннего свечения и несоответствие между высоким корнем души и её внешним облачением. Раздел 28.2 посвящён добрым делам и будущему восстановлению Даат во дни Машиаха.\n\nВ разделе 28.3 Хаим Виталь сохраняет сомнение относительно будущего внешнего облачения и передаёт объяснение о спуске парцуфа Лея. Раздел 28.4 уточняет связь рабби Акивы с пятой гвурой Даат и близость душ одного корня.\n\nЭто первая из двух частей: только абзацы 1–4. Продолжение, 28.5–7, посвящено падению искр, подъёму рабби Акивы и различиям между душами одного корня.\n\nИсточник урока: «Шаар аГилгулим», Начало 28, разделы 1–4. Урок на русском языке по учению Аризаля.\n\n#ШаарГилгулим #Аризаль #Каббала #КореньДуши #РавЭлиягуБари",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/4G8dm16T5cA/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/4G8dm16T5cA/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/4G8dm16T5cA/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/4G8dm16T5cA/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/4G8dm16T5cA/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Rabbi Eliyahu Bari",
+      "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
+      "position": 1,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "4G8dm16T5cA"
+      },
+      "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+      "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
+    },
+    "contentDetails": {
+      "videoId": "4G8dm16T5cA",
+      "videoPublishedAt": "2026-12-30T01:35:52Z"
+    },
+    "status": {
+      "privacyStatus": "public"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
     "etag": "RoLE5Y4JWLh8NnTskJkMd8Dj9oI",
     "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLlNYMm9qRTFOLUtJ",
     "snippet": {
