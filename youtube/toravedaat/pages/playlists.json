@@ -1,7 +1,7 @@
 [
   {
     "kind": "youtube#playlistListResponse",
-    "etag": "7Ton2UP0ktsfKgZcdNduaexXh9o",
+    "etag": "rnAeSRK0_h1cnQDqeE_SP4f8da0",
     "nextPageToken": "CDIQAA",
     "pageInfo": {
       "totalResults": 56,
@@ -10,7 +10,7 @@
     "items": [
       {
         "kind": "youtube#playlist",
-        "etag": "0_HOT3r00WFkUGRPY5PQyQOvv40",
+        "etag": "a29xMbsokSnxQjyd2i3MijMWTkI",
         "id": "PLW28qGxPmmbrZElca1SzLDg-AwqPCNxVh",
         "snippet": {
           "publishedAt": "2025-11-26T20:58:38.682502Z",
@@ -19,34 +19,19 @@
           "description": "",
           "thumbnails": {
             "default": {
-              "url": "https://i.ytimg.com/vi/YF7LqJBxs9E/default.jpg",
+              "url": "https://i.ytimg.com/vi/xObx-V18iFs/default.jpg",
               "width": 120,
               "height": 90
             },
             "medium": {
-              "url": "https://i.ytimg.com/vi/YF7LqJBxs9E/mqdefault.jpg",
+              "url": "https://i.ytimg.com/vi/xObx-V18iFs/mqdefault.jpg",
               "width": 320,
               "height": 180
             },
             "high": {
-              "url": "https://i.ytimg.com/vi/YF7LqJBxs9E/hqdefault.jpg",
+              "url": "https://i.ytimg.com/vi/xObx-V18iFs/hqdefault.jpg",
               "width": 480,
               "height": 360
-            },
-            "standard": {
-              "url": "https://i.ytimg.com/vi/YF7LqJBxs9E/sddefault.jpg",
-              "width": 640,
-              "height": 480
-            },
-            "maxres": {
-              "url": "https://i.ytimg.com/vi/YF7LqJBxs9E/maxresdefault.jpg",
-              "width": 1280,
-              "height": 720
-            },
-            "fhd": {
-              "url": "https://i.ytimg.com/vi/YF7LqJBxs9E/fhddefault.jpg",
-              "width": 1920,
-              "height": 1080
             }
           },
           "channelTitle": "Тора ве-Даат",
@@ -59,7 +44,7 @@
           "privacyStatus": "public"
         },
         "contentDetails": {
-          "itemCount": 46
+          "itemCount": 47
         }
       },
       {
@@ -113,7 +98,7 @@
       },
       {
         "kind": "youtube#playlist",
-        "etag": "hm3HyTD1uuMDtuFIbttUlhQAETM",
+        "etag": "JG0WDXpNvKrmypk-DjEREARZZ7w",
         "id": "PLW28qGxPmmbq4BmGgo058rN-vEuRqmYgR",
         "snippet": {
           "publishedAt": "2024-08-12T17:44:33.577274Z",
@@ -122,34 +107,19 @@
           "description": "",
           "thumbnails": {
             "default": {
-              "url": "https://i.ytimg.com/vi/b5lLmU71yt4/default.jpg",
+              "url": "https://i.ytimg.com/vi/N-PPi9WkdnI/default.jpg",
               "width": 120,
               "height": 90
             },
             "medium": {
-              "url": "https://i.ytimg.com/vi/b5lLmU71yt4/mqdefault.jpg",
+              "url": "https://i.ytimg.com/vi/N-PPi9WkdnI/mqdefault.jpg",
               "width": 320,
               "height": 180
             },
             "high": {
-              "url": "https://i.ytimg.com/vi/b5lLmU71yt4/hqdefault.jpg",
+              "url": "https://i.ytimg.com/vi/N-PPi9WkdnI/hqdefault.jpg",
               "width": 480,
               "height": 360
-            },
-            "standard": {
-              "url": "https://i.ytimg.com/vi/b5lLmU71yt4/sddefault.jpg",
-              "width": 640,
-              "height": 480
-            },
-            "maxres": {
-              "url": "https://i.ytimg.com/vi/b5lLmU71yt4/maxresdefault.jpg",
-              "width": 1280,
-              "height": 720
-            },
-            "fhd": {
-              "url": "https://i.ytimg.com/vi/b5lLmU71yt4/fhddefault.jpg",
-              "width": 1920,
-              "height": 1080
             }
           },
           "channelTitle": "Тора ве-Даат",
@@ -162,7 +132,7 @@
           "privacyStatus": "public"
         },
         "contentDetails": {
-          "itemCount": 98
+          "itemCount": 99
         }
       },
       {
