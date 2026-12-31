@@ -17,6 +17,39 @@
       "sort": 1000000
     },
     {
+      "id": "xObx-V18iFs",
+      "type": "video",
+      "source": "youtube",
+      "title": "Комментарии для Субботнего Стола - глава \"ШМОТ\"",
+      "url": "https://www.youtube.com/watch?v=xObx-V18iFs",
+      "description": [],
+      "tags": [
+        "torah",
+        "rzelman",
+        "toravedaat"
+      ],
+      "thumbnailUrl": "https://i.ytimg.com/vi/xObx-V18iFs/hqdefault.jpg",
+      "date": "2026-12-31T02:41:20Z",
+      "sort": 1000000
+    },
+    {
+      "id": "04J9pxKRA98",
+      "type": "video",
+      "source": "youtube",
+      "title": "Почему Хаим Виталь признал своё сомнение? · YouTube Shorts",
+      "url": "https://www.youtube.com/watch?v=04J9pxKRA98",
+      "description": [
+        "Почему Хаим Виталь прямо пишет, что не уверен? Рав Элиягу Бари о границах собственного знания: такие вещи требуют абсолютной точности, и иногда приходится признать: «Я не знаю, мне учитель не сказал».\n\nПолный урок «Врата Реинкарнации  28.1–4 | Тайна корня Каина: спуск Даат | Аризаль | Рав Элиягу Бари»: https://www.youtube.com/watch?v=4G8dm16T5cA\n\nИсточник: Аризаль, «Врата реинкарнации», Начало 28. Рав Элиягу Бари.\n\n#Аризаль #ХаимВиталь #ВратаРеинкарнации #Каббала #РавЭлиягуБари"
+      ],
+      "tags": [
+        "torah",
+        "rbari"
+      ],
+      "thumbnailUrl": "https://i.ytimg.com/vi/04J9pxKRA98/hqdefault.jpg",
+      "date": "2026-12-31T03:40:35Z",
+      "sort": 1000000
+    },
+    {
       "id": "4G8dm16T5cA",
       "type": "video",
       "source": "youtube",
@@ -34398,7 +34431,7 @@
     },
     {
       "id": "PLW28qGxPmmbrZElca1SzLDg-AwqPCNxVh",
-      "count": 46
+      "count": 47
     },
     {
       "id": "PLW28qGxPmmbrkawdHttZ2Q4lWNRJnY9zZ",
@@ -34410,7 +34443,7 @@
     },
     {
       "id": "parsha",
-      "count": 93
+      "count": 94
     },
     {
       "id": "PLW28qGxPmmbrr8UGiTTllSVvpOjcwZq-3",
@@ -34426,7 +34459,7 @@
     },
     {
       "id": "rzelman",
-      "count": 1176
+      "count": 1177
     },
     {
       "id": "PLW28qGxPmmbqZ-8rbQJ_u4dgaXKe6Se0E",
@@ -34448,7 +34481,7 @@
     },
     {
       "tag": "rbari",
-      "count": 440
+      "count": 441
     },
     {
       "tag": "rkrelin",
@@ -34456,7 +34489,7 @@
     },
     {
       "tag": "rzelman",
-      "count": 1176
+      "count": 1177
     },
     {
       "tag": "show",
@@ -34464,11 +34497,11 @@
     },
     {
       "tag": "torah",
-      "count": 1620
+      "count": 1622
     },
     {
       "tag": "toravedaat",
-      "count": 1640
+      "count": 1641
     }
   ]
 }

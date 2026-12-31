@@ -1,6 +1,65 @@
 [
   {
     "kind": "youtube#playlistItem",
+    "etag": "eBdjq4XCY8xzaacFW_9Bi1Xu-NE",
+    "id": "VVVqLTJFN2hqS01iODBvVGhDV2pKM0R3LnhPYngtVjE4aUZz",
+    "snippet": {
+      "publishedAt": "2026-12-31T02:41:20Z",
+      "channelId": "UCj-2E7hjKMb80oThCWjJ3Dw",
+      "title": "Комментарии для Субботнего Стола - глава \"ШМОТ\"",
+      "description": "",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/xObx-V18iFs/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/xObx-V18iFs/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/xObx-V18iFs/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/xObx-V18iFs/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/xObx-V18iFs/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        },
+        "fhd": {
+          "url": "https://i.ytimg.com/vi/xObx-V18iFs/fhddefault.jpg",
+          "width": 1920,
+          "height": 1080
+        }
+      },
+      "channelTitle": "Тора ве-Даат",
+      "playlistId": "UUj-2E7hjKMb80oThCWjJ3Dw",
+      "position": 0,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "xObx-V18iFs"
+      },
+      "videoOwnerChannelTitle": "Тора ве-Даат",
+      "videoOwnerChannelId": "UCj-2E7hjKMb80oThCWjJ3Dw"
+    },
+    "contentDetails": {
+      "videoId": "xObx-V18iFs",
+      "videoPublishedAt": "2026-12-31T02:41:20Z"
+    },
+    "status": {
+      "privacyStatus": "public"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
     "etag": "US9r2D6-RKKMSI9MteICd6l8TwM",
     "id": "VVVqLTJFN2hqS01iODBvVGhDV2pKM0R3Lk4tUFBpOVdrZG5J",
     "snippet": {
