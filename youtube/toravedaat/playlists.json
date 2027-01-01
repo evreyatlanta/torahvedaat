@@ -10103,7 +10103,7 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "wzvIId9gg49u7WjYfvNtTlOX6xc",
+        "etag": "-bPksfInIdXxQtpN5Kyma0X72U4",
         "id": "UExXMjhxR3hQbW1icVJyMDRGc3p6SW9YT0R5NHdNa0ZjUS4yMUQyQTQzMjRDNzMyQTMy",
         "snippet": {
           "publishedAt": "2024-04-07T03:00:34Z",
@@ -10157,7 +10157,7 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "Y8oUnLVJ5qVGPbIjN6dDBTXY3OE",
+        "etag": "Sq-I5dO2PzJ1yZkaM-egdB7bUTs",
         "id": "UExXMjhxR3hQbW1icVJyMDRGc3p6SW9YT0R5NHdNa0ZjUS45RTgxNDRBMzUwRjQ0MDhC",
         "snippet": {
           "publishedAt": "2024-04-12T19:05:22Z",
@@ -10189,6 +10189,11 @@
               "url": "https://i.ytimg.com/vi/97D_kr84ej8/maxresdefault.jpg",
               "width": 1280,
               "height": 720
+            },
+            "fhd": {
+              "url": "https://i.ytimg.com/vi/97D_kr84ej8/fhddefault.jpg",
+              "width": 1920,
+              "height": 1080
             }
           },
           "channelTitle": "Тора ве-Даат",
@@ -72913,7 +72918,7 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "DxCYWuubPT6VDkWqZwNKDGNWPTc",
+        "etag": "q3SqGPFvOhUjiCWAAhOgkC6pbGg",
         "id": "UExXMjhxR3hQbW1icjF1RUVQcXRicUQta1YtUWhKOS1pRy5GMERFODY1RUUxNDYwM0VD",
         "snippet": {
           "publishedAt": "2023-06-27T02:57:36Z",
@@ -81202,7 +81207,7 @@
       },
       {
         "kind": "youtube#playlistItem",
-        "etag": "1loZ7r2SyX2DLdf7l9zKwdGpTyg",
+        "etag": "4DjG-l9r1BfnQNa0SOVju0eSEYo",
         "id": "UExXMjhxR3hQbW1icUNYRXBHVlBKT21kd1NmaDJaYnBrRC4zRjM0MkVCRTg0MkYyQTM0",
         "snippet": {
           "publishedAt": "2016-12-14T15:09:57Z",
