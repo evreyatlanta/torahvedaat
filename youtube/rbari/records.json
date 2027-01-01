@@ -1,6 +1,168 @@
 [
   {
     "kind": "youtube#playlistItem",
+    "etag": "XC7PQ81HVFi-tAVb56UMZMEZSOE",
+    "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLlExenRoZTlCajRr",
+    "snippet": {
+      "publishedAt": "2027-01-01T02:08:38Z",
+      "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+      "title": "Зоар Шмот - Чьё стадо пасёт Моше - Рав Элиягу Бари",
+      "description": "Почему в Шмот 3:1 назван хозяин стада? Прежде чем Моше услышит призыв у горящего куста, Зоар ведёт нас к воде, на пастбище и к ягнёнку, которого пастух несёт вслед за матерью.\n\nРав Элиягу Бари разбирает, как Моше и Давид пасли овец. Рабби Йоси спрашивает, почему овцы Итро паслись отдельно от собственных животных Моше. Рабби Танхум вспоминает прежнюю доброту Итро. За субботним столом можно поговорить о том, что когда-то доверили нам самим.\n\nИсточник: Зоар, Шмот 51:371–377 (Sefaria), Zohar.com, Шмот, гл. 54, §§371–377.",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/Q1zthe9Bj4k/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/Q1zthe9Bj4k/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/Q1zthe9Bj4k/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/Q1zthe9Bj4k/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/Q1zthe9Bj4k/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Rabbi Eliyahu Bari",
+      "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
+      "position": 0,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "Q1zthe9Bj4k"
+      },
+      "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+      "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
+    },
+    "contentDetails": {
+      "videoId": "Q1zthe9Bj4k",
+      "videoPublishedAt": "2027-01-01T02:08:38Z"
+    },
+    "status": {
+      "privacyStatus": "public"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
+    "etag": "0ec7M0FUY5PNxfdiCRI8kLACiaM",
+    "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLmswOVZ5bGZrdEhj",
+    "snippet": {
+      "publishedAt": "2027-01-01T02:05:20Z",
+      "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+      "title": "Зоар Шмот - Когда у молитвы нет слов - Рав Элиягу Бари",
+      "description": "Может ли человек молиться, когда губы уже не движутся? Рабби Ицхак различает три выражения в рассказе о рабстве Израиля. Рабби Йеуда слышит вздох, который раздаётся свыше ради народа.\n\nРав Элиягу Бари разбирает Шмот 2:23, ночь пророка Шмуэля после вести о Шауле и слова мудрецов о полной молитве сердца. Вопрос к субботнему столу касается человека, который однажды дал нам время найти слова.\n\nИсточник: Зоар, Шмот 49:353–357 (Sefaria), Zohar.com, Шмот, гл. 52, §§353–357.",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/k09VylfktHc/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/k09VylfktHc/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/k09VylfktHc/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/k09VylfktHc/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/k09VylfktHc/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Rabbi Eliyahu Bari",
+      "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
+      "position": 1,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "k09VylfktHc"
+      },
+      "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+      "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
+    },
+    "contentDetails": {
+      "videoId": "k09VylfktHc",
+      "videoPublishedAt": "2027-01-01T02:05:20Z"
+    },
+    "status": {
+      "privacyStatus": "public"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
+    "etag": "9Jcdr2adi7uN3RwItn-3OovtEXE",
+    "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLkhYNWZ5M3pLeFA4",
+    "snippet": {
+      "publishedAt": "2027-01-01T01:59:51Z",
+      "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+      "title": "Зоар Шмот - имена и свет в изгнании | Рав Элиягу Бари",
+      "description": "Что помогает человеку сохранять направление жизни, когда заботы и обязанности заслоняют всё остальное? Рав Элиягу Бари раскрывает начало Зоара Шмот — §§ 1–5, Зоар II, 2a — в одной полной сводной драше на русском языке.\n\nПочему рядом с именами пришедших в Египет стоят слова Даниэля о сиянии мудрости? Как Древо жизни посреди сада объединяет множество форм жизни? Что означают его плоды, цвета и связь двенадцати колен с духовным корнем?\n\nКомментарий aСулам объясняет сад, Древо и цвета через Малхут, Тиферет, Хесед и Гвуру, а имена Исраэль и Яаков — через разные духовные области раскрытия. Полный финал отрывка возвращает нас к коленам, нисходящим в изгнание со многими высшими станами.\n\nНаши примеры семейного учения, честной работы и заботы о близких помогают спросить, что мы ставим в центр дня. Они отделены от слов Зоара и пояснений aСулама. Цитаты на языке оригинала сопровождаются полными переводами.\n\nИсточник: Зоар Шмот, начало главы 1 «И вот имена», §§ 1–5, Зоар II, 2a; Шмот 1:1 и Даниэль 12:3. Самостоятельная полная драша.",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/HX5fy3zKxP8/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/HX5fy3zKxP8/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/HX5fy3zKxP8/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/HX5fy3zKxP8/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/HX5fy3zKxP8/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "Rabbi Eliyahu Bari",
+      "playlistId": "UUZx3LPbQLbnaVRciUoK2s7g",
+      "position": 2,
+      "resourceId": {
+        "kind": "youtube#video",
+        "videoId": "HX5fy3zKxP8"
+      },
+      "videoOwnerChannelTitle": "Rabbi Eliyahu Bari",
+      "videoOwnerChannelId": "UCZx3LPbQLbnaVRciUoK2s7g"
+    },
+    "contentDetails": {
+      "videoId": "HX5fy3zKxP8",
+      "videoPublishedAt": "2027-01-01T01:59:51Z"
+    },
+    "status": {
+      "privacyStatus": "public"
+    }
+  },
+  {
+    "kind": "youtube#playlistItem",
     "etag": "QVioFkYeFjOzzvdUv-j7aP0AKN4",
     "id": "VVVaeDNMUGJRTGJuYVZSY2lVb0syczdnLjA0SjlweEtSQTk4",
     "snippet": {

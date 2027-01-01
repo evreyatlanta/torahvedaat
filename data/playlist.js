@@ -12,6 +12,20 @@
         "items": [],
         "children": [
           {
+            "id": "PLRsd9GAi4Hxg",
+            "title": "[RU] Зоар — Шмот: Свет в изгнании, молитва и призвание Моше",
+            "tags": [
+              "torah",
+              "rbari"
+            ],
+            "items": [
+              "HX5fy3zKxP8",
+              "k09VylfktHc",
+              "Q1zthe9Bj4k"
+            ],
+            "children": []
+          },
+          {
             "id": "PLHsnbPMumKio",
             "title": "[RU] Зоар — Ваехи | Рав Элиягу Бари",
             "tags": [
@@ -655,6 +669,9 @@
               "rbari"
             ],
             "items": [
+              "HX5fy3zKxP8",
+              "k09VylfktHc",
+              "Q1zthe9Bj4k",
               "hlsJtxk7cSo",
               "DUX0nei15og",
               "4OSj9RRqZ8c",
@@ -842,6 +859,9 @@
               "rbari"
             ],
             "items": [
+              "HX5fy3zKxP8",
+              "k09VylfktHc",
+              "Q1zthe9Bj4k",
               "hlsJtxk7cSo",
               "DUX0nei15og",
               "4OSj9RRqZ8c",

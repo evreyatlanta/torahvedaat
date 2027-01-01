@@ -1,13 +1,63 @@
 [
   {
     "kind": "youtube#playlistListResponse",
-    "etag": "3bZyRb7Bhs9YNCJ6Gn8E_pVxZsY",
+    "etag": "i6XXI2oW0-fNmhn6257w64BOP2w",
     "nextPageToken": "CDIQAA",
     "pageInfo": {
-      "totalResults": 122,
+      "totalResults": 123,
       "resultsPerPage": 50
     },
     "items": [
+      {
+        "kind": "youtube#playlist",
+        "etag": "XnObWeWzLyp9EKJDkwIPiTxaT1A",
+        "id": "PLRsd9GAi4Hxg",
+        "snippet": {
+          "publishedAt": "2027-01-01T01:57:59.067607162Z",
+          "channelId": "UCZx3LPbQLbnaVRciUoK2s7g",
+          "title": "[RU] Зоар — Шмот: Свет в изгнании, молитва и призвание Моше",
+          "description": "Три урока Рава Элиягу Бари по Зоару на недельную главу Шмот с объяснениями Бааль aСулама. Плейлист объединяет начало египетского изгнания, молитву сердца и подготовку Моше к служению народу.\n\n1. «Имена и свет в изгнании» — почему Тора снова перечисляет имена сынов Израиля и почему Зоар начинает рассказ об изгнании с сияния, звёзд и Древа жизни. Разбираем три линии и духовный корень двенадцати колен. Источник: Зоар, Шмот §§1–5.\n\n2. «Когда у молитвы нет слов» — чем различаются вздох, словесная мольба и бессловесный крик сердца; почему такая молитва поднимается без преград и что раскрывает ночь молитвы пророка Шмуэля. Источник: Зоар, Шмот §§353–357.\n\n3. «Чьё стадо пасёт Моше?» — как забота о ягнятах, честность по отношению к чужой собственности и благодарность Итро раскрывают качества будущего руководителя Израиля. Зоар соединяет образ пастуха с заботой Всевышнего о Своём народе. Источник: Зоар, Шмот §§371–377.\n\nЧитаем текст Зоара и объяснения aСулама, сопоставляем их с Раши на Шмот 1:1, Раши на Шмот 2:23 и Шмот Раба 2:2 и прослеживаем связь между светом, молитвой и ответственностью за другого человека. Все уроки этого плейлиста — на русском языке.",
+          "thumbnails": {
+            "default": {
+              "url": "https://i.ytimg.com/vi/HX5fy3zKxP8/default.jpg",
+              "width": 120,
+              "height": 90
+            },
+            "medium": {
+              "url": "https://i.ytimg.com/vi/HX5fy3zKxP8/mqdefault.jpg",
+              "width": 320,
+              "height": 180
+            },
+            "high": {
+              "url": "https://i.ytimg.com/vi/HX5fy3zKxP8/hqdefault.jpg",
+              "width": 480,
+              "height": 360
+            },
+            "standard": {
+              "url": "https://i.ytimg.com/vi/HX5fy3zKxP8/sddefault.jpg",
+              "width": 640,
+              "height": 480
+            },
+            "maxres": {
+              "url": "https://i.ytimg.com/vi/HX5fy3zKxP8/maxresdefault.jpg",
+              "width": 1280,
+              "height": 720
+            }
+          },
+          "channelTitle": "Rabbi Eliyahu Bari",
+          "defaultLanguage": "ru",
+          "localized": {
+            "title": "[RU] Зоар — Шмот: Свет в изгнании, молитва и призвание Моше",
+            "description": "Три урока Рава Элиягу Бари по Зоару на недельную главу Шмот с объяснениями Бааль aСулама. Плейлист объединяет начало египетского изгнания, молитву сердца и подготовку Моше к служению народу.\n\n1. «Имена и свет в изгнании» — почему Тора снова перечисляет имена сынов Израиля и почему Зоар начинает рассказ об изгнании с сияния, звёзд и Древа жизни. Разбираем три линии и духовный корень двенадцати колен. Источник: Зоар, Шмот §§1–5.\n\n2. «Когда у молитвы нет слов» — чем различаются вздох, словесная мольба и бессловесный крик сердца; почему такая молитва поднимается без преград и что раскрывает ночь молитвы пророка Шмуэля. Источник: Зоар, Шмот §§353–357.\n\n3. «Чьё стадо пасёт Моше?» — как забота о ягнятах, честность по отношению к чужой собственности и благодарность Итро раскрывают качества будущего руководителя Израиля. Зоар соединяет образ пастуха с заботой Всевышнего о Своём народе. Источник: Зоар, Шмот §§371–377.\n\nЧитаем текст Зоара и объяснения aСулама, сопоставляем их с Раши на Шмот 1:1, Раши на Шмот 2:23 и Шмот Раба 2:2 и прослеживаем связь между светом, молитвой и ответственностью за другого человека. Все уроки этого плейлиста — на русском языке."
+          }
+        },
+        "status": {
+          "privacyStatus": "public"
+        },
+        "contentDetails": {
+          "itemCount": 3
+        }
+      },
       {
         "kind": "youtube#playlist",
         "etag": "uTRo_exrV3bLqohV6tQVqzCIAkE",
@@ -2466,7 +2516,19 @@
         "contentDetails": {
           "itemCount": 7
         }
-      },
+      }
+    ]
+  },
+  {
+    "kind": "youtube#playlistListResponse",
+    "etag": "1XRUurQR-iOFwrIxstVh2tuhtCI",
+    "nextPageToken": "CGQQAA",
+    "prevPageToken": "CDIQAQ",
+    "pageInfo": {
+      "totalResults": 123,
+      "resultsPerPage": 50
+    },
+    "items": [
       {
         "kind": "youtube#playlist",
         "etag": "dolAZW_u2TvznQosmg2bJLlV2P0",
@@ -2516,19 +2578,7 @@
         "contentDetails": {
           "itemCount": 6
         }
-      }
-    ]
-  },
-  {
-    "kind": "youtube#playlistListResponse",
-    "etag": "bR1VZxzhXEBGRcKC9uDrPMbfEDw",
-    "nextPageToken": "CGQQAA",
-    "prevPageToken": "CDIQAQ",
-    "pageInfo": {
-      "totalResults": 122,
-      "resultsPerPage": 50
-    },
-    "items": [
+      },
       {
         "kind": "youtube#playlist",
         "etag": "dFbz8uswWXMmQH3TE0o5MBGDT7o",
@@ -2581,7 +2631,7 @@
       },
       {
         "kind": "youtube#playlist",
-        "etag": "BQuM81pLUbc5FOyhmB94e6ziGe8",
+        "etag": "nfIhEXESOtRG27-T40Xl0rNa2rk",
         "id": "PLEpXRTckw6gw",
         "snippet": {
           "publishedAt": "2026-06-15T23:04:55.990129Z",
@@ -2626,7 +2676,7 @@
           "privacyStatus": "public"
         },
         "contentDetails": {
-          "itemCount": 156
+          "itemCount": 159
         }
       },
       {
@@ -2681,7 +2731,7 @@
       },
       {
         "kind": "youtube#playlist",
-        "etag": "w53iDpSXESl4gm5QBzRQQD7DSH4",
+        "etag": "fSxOEiBoItdRSAJ1RhAQI9lor5Y",
         "id": "PLDKe3hTC3IludiafvzeX5e332vc69yG0T",
         "snippet": {
           "publishedAt": "2026-06-12T01:33:43.857992Z",
@@ -2726,7 +2776,7 @@
           "privacyStatus": "public"
         },
         "contentDetails": {
-          "itemCount": 95
+          "itemCount": 98
         }
       },
       {
@@ -4978,7 +5028,18 @@
         "contentDetails": {
           "itemCount": 6
         }
-      },
+      }
+    ]
+  },
+  {
+    "kind": "youtube#playlistListResponse",
+    "etag": "881v4Mp3q287Zg0Lk_HcijdTJeA",
+    "prevPageToken": "CGQQAQ",
+    "pageInfo": {
+      "totalResults": 123,
+      "resultsPerPage": 50
+    },
+    "items": [
       {
         "kind": "youtube#playlist",
         "etag": "WyPDUQmHFzHRFKev7y0LqdKsr8Q",
@@ -5028,18 +5089,7 @@
         "contentDetails": {
           "itemCount": 1
         }
-      }
-    ]
-  },
-  {
-    "kind": "youtube#playlistListResponse",
-    "etag": "l_C70N0gJ6TraXCZbAYPeFcxVc8",
-    "prevPageToken": "CGQQAQ",
-    "pageInfo": {
-      "totalResults": 122,
-      "resultsPerPage": 50
-    },
-    "items": [
+      },
       {
         "kind": "youtube#playlist",
         "etag": "WpsB-87uVDQKLuKFZh8yF5IXyak",
